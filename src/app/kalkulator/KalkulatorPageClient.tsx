@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Droplets, Scale, Brain, ArrowRight } from "lucide-react";
+import { Droplets, Scale, Brain, Wind, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { BlurFade } from "@/components/magicui/blur-fade";
@@ -35,6 +35,15 @@ export default function KalkulatorPageClient() {
       icon: <Brain className="w-6 h-6" />,
       color: "bg-sky-500",
       gradient: "from-sky-500/10 to-blue-600/5",
+    },
+    {
+      title: "ROX Index (HFNC)",
+      description:
+        "Prediksi keberhasilan terapi HFNC dari SpO2, FiO2, dan frekuensi napas, dengan riwayat pemantauan serial.",
+      href: "/kalkulator/rox",
+      icon: <Wind className="w-6 h-6" />,
+      color: "bg-rose-500",
+      gradient: "from-rose-500/10 to-red-600/5",
     },
   ];
 
