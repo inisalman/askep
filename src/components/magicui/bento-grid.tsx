@@ -118,7 +118,7 @@ export function FeatureCard({
     >
       {/* Animated gradient background */}
       <div className={cn(
-        "absolute inset-0 opacity-0 group-hover:opacity-100",
+        "absolute inset-0 opacity-10 group-hover:opacity-100",
         "bg-gradient-to-br",
         gradient,
         "transition-opacity duration-500",
@@ -138,7 +138,7 @@ export function FeatureCard({
         "absolute -right-8 -top-8 w-32 h-32 rounded-full",
         "bg-gradient-to-br",
         gradient,
-        "opacity-20 group-hover:opacity-40 group-hover:scale-150",
+        "opacity-35 group-hover:opacity-60 group-hover:scale-150",
         "blur-2xl transition-all duration-500"
       )} />
 
@@ -150,8 +150,8 @@ export function FeatureCard({
             "absolute inset-0 rounded-xl",
             "bg-gradient-to-br",
             gradient,
-            "opacity-50 blur-lg",
-            "group-hover:opacity-80 group-hover:scale-110",
+            "opacity-70 blur-lg",
+            "group-hover:opacity-90 group-hover:scale-110",
             "transition-all duration-300"
           )} />
           <div className={cn(
@@ -186,7 +186,7 @@ export function FeatureCard({
         "absolute bottom-0 left-0 right-0 h-[3px]",
         "bg-gradient-to-r",
         gradient,
-        "opacity-60 group-hover:opacity-100",
+        "opacity-80 group-hover:opacity-100",
         "transform origin-left scale-x-0 group-hover:scale-x-100",
         "transition-transform duration-500"
       )} />
@@ -323,7 +323,7 @@ export function ResultCard({
         "absolute bottom-0 left-0 right-0 h-[3px]",
         "bg-gradient-to-r",
         gradient,
-        "opacity-60 group-hover:opacity-100",
+        "opacity-80 group-hover:opacity-100",
         "transform origin-left scale-x-0 group-hover:scale-x-100",
         "transition-transform duration-500"
       )} />
@@ -408,7 +408,7 @@ export function StepCard({
       <div className={cn(
         "absolute bottom-0 left-0 right-0 h-[3px]",
         "bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500",
-        "opacity-60 group-hover:opacity-100",
+        "opacity-80 group-hover:opacity-100",
         "transform origin-left scale-x-0 group-hover:scale-x-100",
         "transition-transform duration-500"
       )} />

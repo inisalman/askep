@@ -16,7 +16,7 @@ export default function KalkulatorPageClient() {
       href: "/kalkulator/infus",
       icon: <Droplets className="w-6 h-6" />,
       color: "bg-teal-500",
-      gradient: "from-teal-500/10 to-teal-600/5",
+      gradient: "from-teal-500 to-teal-600",
     },
     {
       title: "Indeks Massa Tubuh (IMT)",
@@ -25,7 +25,7 @@ export default function KalkulatorPageClient() {
       href: "/kalkulator/imt",
       icon: <Scale className="w-6 h-6" />,
       color: "bg-amber-500",
-      gradient: "from-amber-500/10 to-orange-600/5",
+      gradient: "from-amber-500 to-orange-500",
     },
     {
       title: "Glasgow Coma Scale (GCS)",
@@ -34,7 +34,7 @@ export default function KalkulatorPageClient() {
       href: "/kalkulator/gcs",
       icon: <Brain className="w-6 h-6" />,
       color: "bg-sky-500",
-      gradient: "from-sky-500/10 to-blue-600/5",
+      gradient: "from-sky-500 to-blue-500",
     },
     {
       title: "ROX Index (HFNC)",
@@ -43,7 +43,7 @@ export default function KalkulatorPageClient() {
       href: "/kalkulator/rox",
       icon: <Wind className="w-6 h-6" />,
       color: "bg-rose-500",
-      gradient: "from-rose-500/10 to-red-600/5",
+      gradient: "from-rose-500 to-red-500",
     },
   ];
 
