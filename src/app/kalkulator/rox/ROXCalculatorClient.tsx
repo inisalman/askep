@@ -500,7 +500,7 @@ export default function ROXCalculatorClient() {
                       {hasil.rox.toFixed(2)}
                     </span>
                     <span className="text-white/80 text-sm">
-                      ({hasil.status.label})
+                      ({statusStyles[hasil.status.level].label})
                     </span>
                   </motion.div>
                   <motion.p
