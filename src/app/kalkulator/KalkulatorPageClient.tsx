@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Droplets, Scale, Brain, Wind, ArrowRight } from "lucide-react";
+import { Droplets, Scale, Brain, Wind, FlaskConical, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { BlurFade } from "@/components/magicui/blur-fade";
@@ -44,6 +44,15 @@ export default function KalkulatorPageClient() {
       icon: <Wind className="w-6 h-6" />,
       color: "bg-rose-500",
       gradient: "from-rose-500 to-red-500",
+    },
+    {
+      title: "Interpretasi AGD",
+      description:
+        "Analisis Gas Darah: gangguan asam-basa, kompensasi, anion gap, oksigenasi, dan rasio P/F.",
+      href: "/kalkulator/agd",
+      icon: <FlaskConical className="w-6 h-6" />,
+      color: "bg-violet-500",
+      gradient: "from-violet-500 to-purple-600",
     },
   ];
 
