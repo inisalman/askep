@@ -5,6 +5,7 @@ import Navigation from "@/components/Navigation";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 const baseUrl = "https://askep.build.web.id";
+const gaMeasurementId = process.env.NEXT_PUBLIC_GA_ID || "G-H519GCRDTG";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -155,6 +156,19 @@ export default function RootLayout({
         />
       </head>
       <body>
+        {/* Google Analytics (GA4) */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${gaMeasurementId}');
+          `}
+        </Script>
         {/* Google AdSense */}
         <Script
           async
