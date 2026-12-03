@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { sopData, getSOPBySlug } from "@/data/sop";
 import SOPDetailClient from "./SOPDetailClient";
 
-const baseUrl = "https://askep.build.web.id";
+const baseUrl = "https://ngaskep.web.id";
 
 // Generate static params for all SOPs
 export async function generateStaticParams() {

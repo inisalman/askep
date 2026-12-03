@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { allDiagnosesData } from "@/data/diagnoses-complete";
 import DiagnosisDetailClient from "./DiagnosisDetailClient";
 
-const baseUrl = "https://askep.build.web.id";
+const baseUrl = "https://ngaskep.web.id";
 
 // Generate static params for all diagnoses
 export async function generateStaticParams() {

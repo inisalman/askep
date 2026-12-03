@@ -4,7 +4,7 @@ import "./globals.css";
 import Navigation from "@/components/Navigation";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
-const baseUrl = "https://askep.build.web.id";
+const baseUrl = "https://ngaskep.web.id";
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_ID || "G-H519GCRDTG";
 
 export const viewport: Viewport = {

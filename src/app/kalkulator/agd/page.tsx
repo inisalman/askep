@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import AGDCalculatorClient from "./AGDCalculatorClient";
 
-const baseUrl = "https://askep.build.web.id";
+const baseUrl = "https://ngaskep.web.id";
 
 export const metadata: Metadata = {
   title: "Kalkulator Interpretasi AGD (Analisis Gas Darah)",

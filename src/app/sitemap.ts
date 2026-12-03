@@ -3,7 +3,7 @@ import { allDiagnosesData } from '@/data/diagnoses-complete';
 import { sopData } from '@/data/sop';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://askep.build.web.id';
+  const baseUrl = 'https://ngaskep.web.id';
 
   // Static pages
   const staticPages: MetadataRoute.Sitemap = [

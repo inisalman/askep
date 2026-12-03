@@ -1,11 +1,11 @@
 # robots.txt for Sobat ASKEP
-# https://askep.build.web.id
+# https://ngaskep.web.id
 
 User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://askep.build.web.id/sitemap.xml
+Sitemap: https://ngaskep.web.id/sitemap.xml
 
 # Crawl-delay (optional, untuk mencegah overloading)
 Crawl-delay: 1

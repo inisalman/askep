@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import IMTCalculatorClient from "./IMTCalculatorClient";
 
-const baseUrl = "https://askep.build.web.id";
+const baseUrl = "https://ngaskep.web.id";
 
 export const metadata: Metadata = {
   title: "Kalkulator Indeks Massa Tubuh (IMT/BMI)",
