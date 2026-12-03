@@ -15,13 +15,6 @@
           "Minat melakukan perawatan diri kurang"
         ]
       },
-      "related_factors": [
-        "Gangguan musculoskeletal",
-        "Gangguan neuromuskuler",
-        "Kelemahan",
-        "Gangguan psikologis dan/atau psikotik",
-        "Penurunan motivasi/minat"
-      ],
       "expected_outcomes": {
         "code": "L.11103",
         "name": "Perawatan diri meningkat",
@@ -149,13 +142,22 @@
               "Berikan bantuan sesuai tingkat kemandirian"
             ],
             "edukasi": [
-              "Jelaskan manfaat mandi dan dampak tidak mandi terhadap  Kesehatan",
+              "Jelaskan manfaat mandi dan dampak tidak mandi terhadap Kesehatan",
               "Ajarkan kepada keluarga cara memandikan pasien, jika perlu"
             ]
           }
         }
       ],
-      "category": "Kebersihan Diri"
+      "category": "Kebersihan Diri",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/defisit-perawatan-diri/",
+      "related_factors": [
+        "Gangguan musculoskeletal",
+        "Gangguan neuromuskuler",
+        "Kelemahan",
+        "Gangguan psikologis dan/atau psikotik",
+        "Penurunan motivasi/minat"
+      ]
     }
   }
 }

@@ -18,20 +18,6 @@
           "Sulit tidur"
         ]
       },
-      "related_factors": [
-        "Krisis situasional",
-        "Kebutuhan tidak terpenuhi",
-        "Krisis maturasional",
-        "Ancaman terhadap konsep diri",
-        "Ancaman terhadap kematian",
-        "Kekhawatiran mengalami kegagalan",
-        "Disfungsi sistem keluarga",
-        "Hubungan orang tua-anak tidak memuaskan",
-        "Faktor keturunan (temperamen mudah teragitasi sejak lahir)",
-        "Penyalahgunaan zat",
-        "Terpapar bahaya lingkungan (mis: toksin, polutan, dan lain-lain)",
-        "Kurang terpapar informasi"
-      ],
       "expected_outcomes": {
         "code": "L.09093",
         "name": "Tingkat ansietas menurun",
@@ -62,17 +48,17 @@
               "Gunakan pendekatan yang tenang dan meyakinkan",
               "Tempatkan barang pribadi yang memberikan kenyamanan",
               "Motivasi mengidentifikasi situasi yang memicu kecemasan",
-              "Latih kegiatan pengalihan untuk mengurangi ketegangan",
-              "Latih penggunaan mekanisme pertahanan diri yang tepat",
-              "Latih Teknik relaksasi"
+              "Diskusikan perencanaan realistis tentang peristiwa yang akan datang"
             ],
             "edukasi": [
-              "Diskusikan perencanaan realistis tentang peristiwa yang akan datang",
               "Jelaskan prosedur, termasuk sensasi yang mungkin dialami",
               "Informasikan secara faktual mengenai diagnosis, pengobatan, dan prognosis",
               "Anjurkan keluarga untuk tetap Bersama pasien, jika perlu",
               "Anjurkan melakukan kegiatan yang tidak kompetitif, sesuai kebutuhan",
-              "Anjurkan mengungkapkan perasaan dan persepsi"
+              "Anjurkan mengungkapkan perasaan dan persepsi",
+              "Latih kegiatan pengalihan untuk mengurangi ketegangan",
+              "Latih penggunaan mekanisme pertahanan diri yang tepat",
+              "Latih Teknik relaksasi"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian obat antiansietas, jika perlu"
@@ -95,20 +81,36 @@
               "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
               "Gunakan pakaian longgar",
               "Gunakan nada suara lembut dengan irama lambat dan berirama",
-              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
               "Jelaskan secara rinci intervensi relaksasi yang dipilih",
               "Anjurkan mengambil posisi nyaman",
               "Anjurkan rileks dan merasakan sensasi relaksasi",
-              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ansietas/",
+      "related_factors": [
+        "Krisis situasional",
+        "Kebutuhan tidak terpenuhi",
+        "Krisis maturasional",
+        "Ancaman terhadap konsep diri",
+        "Ancaman terhadap kematian",
+        "Kekhawatiran mengalami kegagalan",
+        "Disfungsi sistem keluarga",
+        "Hubungan orang tua-anak tidak memuaskan",
+        "Faktor keturunan (temperamen mudah teragitasi sejak lahir)",
+        "Penyalahgunaan zat",
+        "Terpapar bahaya lingkungan (mis: toksin, polutan, dan lain-lain)",
+        "Kurang terpapar informasi"
+      ]
     },
     "D.0081": {
       "code": "D.0081",
@@ -127,12 +129,6 @@
           "Tidak mampu berkonsentrasi"
         ]
       },
-      "related_factors": [
-        "Kematian keluarga atau orang yang berarti",
-        "Antisipasi kematian keluarga atau orang yang berarti",
-        "Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)",
-        "Antisipasi kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)"
-      ],
       "expected_outcomes": {
         "code": "L.09094",
         "name": "Tingkat berduka menurun",
@@ -160,12 +156,12 @@
             "terapeutik": [
               "Tunjukan sikap menerima dan empati",
               "Motivasi agar mau mengungkapkan perasaan kehilangan",
-              "Motivasi untuk menguatkan dukungan  keluarga atau orang terdekat",
+              "Motivasi untuk menguatkan dukungan keluarga atau orang terdekat",
               "Fasilitasi melakukan kebiasaan sesuai dengan budaya, agama, dan norma sosial",
-              "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)"
+              "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)",
+              "Diskusikan strategi koping yang dapat digunakan"
             ],
             "edukasi": [
-              "Diskusikan strategi koping yang dapat digunakan",
               "Jelaskan kepada pasien dan keluarga bahwa sikap mengingkari, marah, tawar menawar, depresi, dan menerima adalah wajar dalam menghadapi kehilangan",
               "Anjurkan mengidentifikasi ketakutan terbesar pada kehilangan",
               "Anjurkan mengekspresikan perasaan tentang kehilangan",
@@ -186,19 +182,29 @@
               "Buat pernyataan suportif atau empati selama fase berduka",
               "Lakukan sentuhan untuk memberikan dukungan (mis: merangkul, menepuk-nepuk)",
               "Tetap Bersama pasien dan pastikan keamanan selama ansietas, jika perlu",
-              "Kurangi tuntutan berpikir saat sakit atau lelah",
-              "Rujuk untuk konseling, jika perlu"
+              "Kurangi tuntutan berpikir saat sakit atau lelah"
             ],
             "edukasi": [
               "Jelaskan konsekuensi tidak menghadapi rasa bersalah dan malu",
               "Anjurkan mengungkapkan perasaan yang dialami (mis: ansietas, marah, sedih)",
               "Anjurkan mengungkapkan pengalaman emosional sebelumnya dan pola respons yang biasa digunakan",
               "Ajarkan penggunaan mekanisme pertahanan yang tepat"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling, jika perlu"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/berduka/",
+      "related_factors": [
+        "Kematian keluarga atau orang yang berarti",
+        "Antisipasi kematian keluarga atau orang yang berarti",
+        "Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)",
+        "Antisipasi kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)"
+      ]
     },
     "D.0082": {
       "code": "D.0082",
@@ -215,18 +221,6 @@
           "Marah pada Tuhan"
         ]
       },
-      "related_factors": [
-        "Menjelang ajal",
-        "Kondisi penyakit kronis",
-        "Kematian orang terdekat",
-        "Perubahan pola hidup",
-        "Kesepian",
-        "Pengasingan diri",
-        "Pengasingan sosial",
-        "Gangguan sosio-kultural",
-        "Peningkatan ketergantungan dengan orang lain",
-        "Kejadian hidup yang tidak diharapkan"
-      ],
       "expected_outcomes": {
         "code": "L.09091",
         "name": "Status spiritual membaik",
@@ -245,23 +239,25 @@
           "tindakan": {
             "observasi": [
               "Identifikasi perasaan khawatir, kesepian, dan ketidakberdayaan",
-              "Identifikasi pandangan tentang hubungan antara spiritual dan  Kesehatan",
+              "Identifikasi pandangan tentang hubungan antara spiritual dan Kesehatan",
               "Identifikasi harapan dan kekuatan pasien",
               "Identifikasi ketaatan dalam beragama"
             ],
             "terapeutik": [
               "Berikan kesempatan mengekspresikan perasaan tentang penyakit dan kematian",
               "Berikan kesempatan mengekspresikan dan meredakan marah secara tepat",
-              "Yakinkan bahwa  perawat bersedia mendukung selama masa ketidakberdayaan",
+              "Yakinkan bahwa perawat bersedia mendukung selama masa ketidakberdayaan",
               "Sediakan privasi dan waktu tentang untuk aktivitas spiritual",
-              "Fasilitasi melakukan kegiatan ibadah",
-              "Atur kunjungan dengan rohaniawan (mis: uztadz, pendeta, romo, biksu)"
+              "Diskusikan keyakinan tentang makna dan tujuan hidup, jika perlu",
+              "Fasilitasi melakukan kegiatan ibadah"
             ],
             "edukasi": [
-              "Diskusikan keyakinan tentang makna dan tujuan hidup, jika perlu",
               "Anjurkan berinteraksi dengan keluarga, teman, dan/atau orang lain",
               "Anjurkan berpartisipasi dalam kelompok pendukung",
               "Ajarkan metode relaksasi, meditasi, dan imajinasi terbimbing"
+            ],
+            "kolaborasi": [
+              "Atur kunjungan dengan rohaniawan (mis: uztadz, pendeta, romo, biksu)"
             ]
           }
         },
@@ -272,14 +268,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -290,28 +291,37 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/distres-spiritual/",
+      "related_factors": [
+        "Menjelang ajal",
+        "Kondisi penyakit kronis",
+        "Kematian orang terdekat",
+        "Perubahan pola hidup",
+        "Kesepian",
+        "Pengasingan diri",
+        "Pengasingan sosial",
+        "Gangguan sosio-kultural",
+        "Peningkatan ketergantungan dengan orang lain",
+        "Kejadian hidup yang tidak diharapkan"
+      ]
     },
     "D.0083": {
       "code": "D.0083",
@@ -326,15 +336,6 @@
           "Fungsi/struktur tubuh berubah/hilang"
         ]
       },
-      "related_factors": [
-        "Perubahan struktur/bentuk tubuh (mis: amputasi, trauma, luka bakar, obesitas, jerawat)",
-        "Perubahan fungsi tubuh (mis: proses penyakit, kehamilan, kelumpuhan)",
-        "Perubahan fungsi kognitif",
-        "Ketidaksesuaian budaya, keyakinan, atau sistem nilai",
-        "Transisi perkembangan",
-        "Gangguan psikososial",
-        "Efek Tindakan/pengobatan (mis: pembedahan, kemoterapi, terapi radiasi)"
-      ],
       "expected_outcomes": {
         "code": "L.09067",
         "name": "Citra tubuh meningkat",
@@ -358,21 +359,21 @@
               "Monitor apakah pasien bisa melihat bagian tubuh yang berubah"
             ],
             "terapeutik": [
-              "Latih fungsi tubuh yang dimiliki",
-              "Latih peningkatan penampilan diri (mis: berdandan)",
-              "Latih pengungkapan kemampuan diri kepada orang lain maupun kelompok"
-            ],
-            "edukasi": [
               "Diskusikan perubahan tubuh dan fungsinya",
               "Diskusikan perbedaan penampilan fisik terhadap harga diri",
               "Diskusikan perubahan akibat pubertas, kehamilan, dan penuaan",
               "Diskusikan kondisi stress yang mempengaruhi citra tubuh (mis: luka, penyakit, pembedahan)",
               "Diskusikan cara mengembangkan harapan citra tubuh secara realistis",
-              "Diskusikan persepsi pasien dan keluarga tentang perubahan citra tubuh",
+              "Diskusikan persepsi pasien dan keluarga tentang perubahan citra tubuh"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga tentang perawatan perubahan citra tubuh",
               "Anjurkan mengungkapkan gambaran diri sendiri terhadap citra tubuh",
               "Anjurkan menggunakan alat bantu (mis: pakaian, wig, kosmetik)",
-              "Anjurkan mengikuti kelompok pendukung (mis: kelompok sebaya)"
+              "Anjurkan mengikuti kelompok pendukung (mis: kelompok sebaya)",
+              "Latih fungsi tubuh yang dimiliki",
+              "Latih peningkatan penampilan diri (mis: berdandan)",
+              "Latih pengungkapan kemampuan diri kepada orang lain maupun kelompok"
             ]
           }
         },
@@ -383,14 +384,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -401,28 +407,34 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-citra-tubuh/",
+      "related_factors": [
+        "Perubahan struktur/bentuk tubuh (mis: amputasi, trauma, luka bakar, obesitas, jerawat)",
+        "Perubahan fungsi tubuh (mis: proses penyakit, kehamilan, kelumpuhan)",
+        "Perubahan fungsi kognitif",
+        "Ketidaksesuaian budaya, keyakinan, atau sistem nilai",
+        "Transisi perkembangan",
+        "Gangguan psikososial",
+        "Efek Tindakan/pengobatan (mis: pembedahan, kemoterapi, terapi radiasi)"
+      ]
     },
     "D.0084": {
       "code": "D.0084",
@@ -441,12 +453,6 @@
           "Penampilan peran tidak efektif"
         ]
       },
-      "related_factors": [
-        "Gangguan peran sosial",
-        "Tidak terpenuhinya tugas perkembangan",
-        "Gangguan neurologis",
-        "Ketidakadekuatan stimulasi sensori"
-      ],
       "expected_outcomes": {
         "code": "L.09070",
         "name": "Identitas diri membaik",
@@ -499,14 +505,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -516,7 +521,8 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         },
@@ -527,14 +533,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -545,28 +556,31 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-identitas-diri/",
+      "related_factors": [
+        "Gangguan peran sosial",
+        "Tidak terpenuhinya tugas perkembangan",
+        "Gangguan neurologis",
+        "Ketidakadekuatan stimulasi sensori"
+      ]
     },
     "D.0085": {
       "code": "D.0085",
@@ -583,16 +597,6 @@
           "Bersikap seolah melihat, mendengar, mengecap, meraba, atau mencium sesuatu"
         ]
       },
-      "related_factors": [
-        "Gangguan penglihatan",
-        "Gangguan pendengaran",
-        "Gangguan penghiduan",
-        "Gangguan perabaan",
-        "Hipoksia serebral",
-        "Penyalahgunaan zat",
-        "Usia lanjut",
-        "Pemajanan toksin lingkungan"
-      ],
       "expected_outcomes": {
         "code": "L.09083",
         "name": "Persepsi sensori membaik",
@@ -620,10 +624,10 @@
             "terapeutik": [
               "Pertahankan lingkungan yang aman",
               "Lakukan Tindakan keselamatan Ketika tidak dapat mengontrol perilaku (mis: limit setting, pembatasan wilayah, pengekangan fisik, seklusi)",
+              "Diskusikan perasaan dan respons terhadap halusinasi",
               "Hindari perdebatan tentang validitas halusinasi"
             ],
             "edukasi": [
-              "Diskusikan perasaan dan respons terhadap halusinasi",
               "Anjurkan memonitor sendiri situasi terjadinya halusinasi",
               "Anjurkan bicara pada orang yang dipercaya untuk memberi dukungan dan umpan balik korektif terhadap halusinasi",
               "Anjurkan melakukan distraksi (mis: mendengarkan music, melakukan aktivitas dan Teknik relaksasi)",
@@ -642,12 +646,12 @@
               "Periksa status mental, status sensori, dan tingkat kenyamanan (mis: nyeri, kelelahan)"
             ],
             "terapeutik": [
+              "Diskusikan tingkat toleransi terhadap beban sensori (mis: bising, terlalu terang)",
               "Batasi stimulus lingkungan (mis: cahaya, suara, aktivitas)",
               "Jadwalkan aktivitas harian dan waktu istirahat",
               "Kombinasikan prosedur/Tindakan dalam satu waktu, sesuai kebutuhan"
             ],
             "edukasi": [
-              "Diskusikan tingkat toleransi terhadap beban sensori (mis: bising, terlalu terang)",
               "Ajarkan cara meminimalisasi stimulus (mis: mengatur pencahayaan ruangan, mengurangi kebisingan, membatasi kunjungan)"
             ],
             "kolaborasi": [
@@ -671,11 +675,11 @@
               "Lakukan supervisi dan survelensi dalam memonitor Tindakan",
               "Beri posisi nyaman untuk mencegah aspirasi dan kerusakan kulit",
               "Ubah posisi tubuh secara periodik",
-              "Latih rentang gerak sendi sesuai kondisi pasien"
+              "Libatkan pasien dan/atau keluarga dalam membuat keputusan"
             ],
             "edukasi": [
-              "Libatkan pasien dan/atau keluarga dalam membuat keputusan",
-              "Jelaskan tujuan dan prosedur pengekangan"
+              "Jelaskan tujuan dan prosedur pengekangan",
+              "Latih rentang gerak sendi sesuai kondisi pasien"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian agen psikotropika untuk pengekangan kimiawi"
@@ -683,7 +687,19 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-persepsi-sensori/",
+      "related_factors": [
+        "Gangguan penglihatan",
+        "Gangguan pendengaran",
+        "Gangguan penghiduan",
+        "Gangguan perabaan",
+        "Hipoksia serebral",
+        "Penyalahgunaan zat",
+        "Usia lanjut",
+        "Pemajanan toksin lingkungan"
+      ]
     },
     "D.0086": {
       "code": "D.0086",
@@ -705,15 +721,6 @@
           "Postur tubuh menunduk"
         ]
       },
-      "related_factors": [
-        "Terpapar situasi traumatis",
-        "Kegagalan berulang",
-        "Kurangnya pengakuan dari orang lain",
-        "Ketidakefektifan mengatasi masalah kehilangan",
-        "Gangguan psikiatri",
-        "Penguatan negatif berulang",
-        "Ketidaksesuaian budaya"
-      ],
       "expected_outcomes": {
         "code": "L.09069",
         "name": "Harga diri meningkat",
@@ -739,6 +746,7 @@
               "Identifikasi harapan untuk mengendalikan perilaku"
             ],
             "terapeutik": [
+              "Diskusikan tanggung jawab terhadap perilaku",
               "Jadwalkan kegiatan terstruktur",
               "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
               "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -753,7 +761,6 @@
               "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
             ],
             "edukasi": [
-              "Diskusikan tanggung jawab terhadap perilaku",
               "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
             ]
           }
@@ -770,14 +777,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -785,12 +784,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -801,14 +808,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -819,28 +831,34 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/harga-diri-rendah-kronis/",
+      "related_factors": [
+        "Terpapar situasi traumatis",
+        "Kegagalan berulang",
+        "Kurangnya pengakuan dari orang lain",
+        "Ketidakefektifan mengatasi masalah kehilangan",
+        "Gangguan psikiatri",
+        "Penguatan negatif berulang",
+        "Ketidaksesuaian budaya"
+      ]
     },
     "D.0087": {
       "code": "D.0087",
@@ -860,16 +878,6 @@
           "Postur tubuh menunduk"
         ]
       },
-      "related_factors": [
-        "Perubahan pada citra tubuh",
-        "Perubahan peran sosial",
-        "Ketidakadekuatan pemahaman",
-        "Perilaku tidak konsisten dengan nilai",
-        "Kegagalan hidup berulang",
-        "Riwayat kehilangan",
-        "Riwayat penolakan",
-        "Transisi perkembangan"
-      ],
       "expected_outcomes": {
         "code": "L.09069",
         "name": "Harga diri meningkat",
@@ -893,6 +901,7 @@
               "Identifikasi harapan untuk mengendalikan perilaku"
             ],
             "terapeutik": [
+              "Diskusikan tanggung jawab terhadap perilaku",
               "Jadwalkan kegiatan terstruktur",
               "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
               "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -907,7 +916,6 @@
               "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
             ],
             "edukasi": [
-              "Diskusikan tanggung jawab terhadap perilaku",
               "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
             ]
           }
@@ -924,14 +932,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -939,12 +939,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -955,14 +963,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -973,28 +986,35 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/harga-diri-rendah-situasional/",
+      "related_factors": [
+        "Perubahan pada citra tubuh",
+        "Perubahan peran sosial",
+        "Ketidakadekuatan pemahaman",
+        "Perilaku tidak konsisten dengan nilai",
+        "Kegagalan hidup berulang",
+        "Riwayat kehilangan",
+        "Riwayat penolakan",
+        "Transisi perkembangan"
+      ]
     },
     "D.0088": {
       "code": "D.0088",
@@ -1008,14 +1028,6 @@
           "Berperilaku pasif"
         ]
       },
-      "related_factors": [
-        "Stres jangka Panjang",
-        "Penurunan kondisi fisiologis",
-        "Kehilangan kepercayaan pada kekuatan spiritual",
-        "Kehilangan kepercayaan pada nilai-nilai penting",
-        "Pembatasan aktivitas jangka Panjang",
-        "Pengasingan"
-      ],
       "expected_outcomes": {
         "code": "L.09068",
         "name": "Harapan meningkat",
@@ -1039,14 +1051,16 @@
               "Buat pernyataan suportif atau empati selama fase berduka",
               "Lakukan sentuhan untuk memberikan dukungan (mis: merangkul, menepuk-nepuk)",
               "Tetap Bersama pasien dan pastikan keamanan selama ansietas, jika perlu",
-              "Kurangi tuntutan berpikir saat sakit atau lelah",
-              "Rujuk untuk konseling, jika perlu"
+              "Kurangi tuntutan berpikir saat sakit atau lelah"
             ],
             "edukasi": [
               "Jelaskan konsekuensi tidak menghadapi rasa bersalah dan malu",
               "Anjurkan mengungkapkan perasaan yang dialami (mis: ansietas, marah, sedih)",
               "Anjurkan mengungkapkan pengalaman emosional sebelumnya dan pola respons yang biasa digunakan",
               "Ajarkan penggunaan mekanisme pertahanan yang tepat"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling, jika perlu"
             ]
           }
         },
@@ -1060,18 +1074,18 @@
             "terapeutik": [
               "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
               "Pandu mengingat Kembali kenangan yang menyenangkan",
+              "Libatkan pasien secara aktif dalam perawatan",
               "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
               "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+            ],
+            "edukasi": [
+              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
               "Latih menyusun tujuan yang sesuai dengan harapan",
               "Latih cara mengembangkan spiritual diri",
               "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-            ],
-            "edukasi": [
-              "Libatkan pasien secara aktif dalam perawatan",
-              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
             ]
           }
         },
@@ -1082,14 +1096,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1100,28 +1119,33 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/keputusasaan/",
+      "related_factors": [
+        "Stres jangka Panjang",
+        "Penurunan kondisi fisiologis",
+        "Kehilangan kepercayaan pada kekuatan spiritual",
+        "Kehilangan kepercayaan pada nilai-nilai penting",
+        "Pembatasan aktivitas jangka Panjang",
+        "Pengasingan"
+      ]
     },
     "D.0089": {
       "code": "D.0089",
@@ -1131,12 +1155,8 @@
         "subjective": [
           "Mengekspresikan keinginan untuk meningkatkan konsep diri",
           "Mengekspresikan kepuasan dengan diri, harga diri, penampulan peran, citra tubuh, dan identitas pribadi"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.09076",
         "name": "Konsep diri membaik",
@@ -1161,14 +1181,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -1176,12 +1188,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -1194,14 +1214,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -1211,7 +1230,8 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         },
@@ -1222,14 +1242,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1240,28 +1265,25 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-konsep-diri/"
     },
     "D.0090": {
       "code": "D.0090",
@@ -1271,12 +1293,8 @@
         "subjective": [
           "Anggota keluarga menetapkan tujuan untuk meningkatkan gaya hidup sehat",
           "Anggota keluarga menetapkan sasaran untuk meningkatkan kesehatan"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.09089",
         "name": "Status koping keluarga membaik",
@@ -1301,7 +1319,8 @@
             "terapeutik": [
               "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
               "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
-              "Fasilitasi pengungkapan perasaan antara pasien dan  keluarga atau antar anggota keluarga",
+              "Diskusikan rencana medis dan perawatan",
+              "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
               "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
               "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
               "Fasilitasi pemenuhan kebutuhan dasar keluarga (mis: tempat tinggal, makanan, pakaian)",
@@ -1309,13 +1328,14 @@
               "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
               "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
               "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-              "Berikan kesempatan berkunjung bagi anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Berikan kesempatan berkunjung bagi anggota keluarga"
             ],
             "edukasi": [
-              "Diskusikan rencana medis dan perawatan",
               "Informasikan kemajuan pasien secara berkala",
-              "Informasikan fasilitas perawatan  Kesehatan yang tersedia"
+              "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -1328,11 +1348,11 @@
             ],
             "terapeutik": [
               "Ciptakan hubungan terapeutik pasien dengan keluarga dalam perawatan",
+              "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
               "Motivasi keluarga mengembangkan aspek positif rencana perawatan",
               "Fasilitasi keluarga membuat keputusan perawatan"
             ],
             "edukasi": [
-              "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
               "Jelaskan kondisi pasien kepada keluarga",
               "Informasikan tingkat ketergantungan pasien kepada keluarga",
               "Informasikan harapan pasien kepada keluarga",
@@ -1348,14 +1368,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1366,28 +1391,25 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-koping-keluarga/"
     },
     "D.0091": {
       "code": "D.0091",
@@ -1402,7 +1424,6 @@
           "Terdapat sumber-sumber daya yang adekuat untuk mengatasi stresor"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.09089",
         "name": "Status koping komunitas membaik",
@@ -1434,6 +1455,7 @@
               "Buat aturan dan norma dalam kelompok, terutama kerahasiaan dalam kelompok",
               "Sepakati jumlah sesi yang diperlukan dalam kelompok",
               "Bangun rasa tanggung jawab dalam kelompok",
+              "Diskusikan penyelesaian masalah dalam kelompok",
               "Berikan kesempatan individu untuk berhenti sejenak saat merasa distres akibat topik tertentu sampai mampu berpartisipasi Kembali",
               "Berikan kesempatan istirahat di setiap sesi untuk memfasilitasi percakapan individual dalam kelompok",
               "Berikan kesempatan saling mendukung dalam kelompok terkait masalah dan penyelesaian masalah",
@@ -1444,7 +1466,6 @@
               "Akhiri kegiatan sesuai sesi yang disepakati"
             ],
             "edukasi": [
-              "Diskusikan penyelesaian masalah dalam kelompok",
               "Anjurkan anggota kelompok mendengarkan dan memberi dukungan saat mendiskusikan masalah dan perasaan",
               "Anjurkan bersikap jujur dalam menceritakan perasaan dan masalah",
               "Anjurkan setiap anggota kelompok mengemukakan ketidakpuasan, keluhan, kritik dalam kelompok dengan cara santun",
@@ -1466,22 +1487,24 @@
               "Berikan dukungan dan caring dalam pelayanan",
               "Motivasi berpartisipasi dalam kegiatan sosial dan masyarakat",
               "Motivasi membina hubungan dengan pihak yang memiliki kebutuhan yang sama",
-              "Rujuk ke kelompok swadaya"
+              "Libatkan keluarga, orang penting, dan teman dalam perawatan"
             ],
             "edukasi": [
-              "Libatkan keluarga, orang penting, dan teman dalam perawatan",
               "Jelaskan hambatan pada sistem pendukung",
               "Informasikan jaringan sosial yang tersedia",
               "Informasikan tingkat sistem pendukung (mis: keluarga, teman, dan masyarakat)",
               "Anjurkan keluarga terlibat dalam perawatan"
             ],
             "kolaborasi": [
+              "Rujuk ke kelompok swadaya",
               "Kolaborasi dengan program pencegahan atau pengobatan berbasis masyarakat, jika perlu"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-koping-komunitas/"
     },
     "D.0092": {
       "code": "D.0092",
@@ -1495,11 +1518,6 @@
           "Bergantung pada orang lain"
         ]
       },
-      "related_factors": [
-        "Program perawatan/pengobatan yang kompleks atau jangka Panjang",
-        "Lingkungan tidak mendukung perawatan/pengobatan",
-        "Interaksi interpersonal tidak memuaskan"
-      ],
       "expected_outcomes": {
         "code": "L.09071",
         "name": "Keberdayaan meningkat",
@@ -1520,18 +1538,18 @@
             "terapeutik": [
               "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
               "Pandu mengingat Kembali kenangan yang menyenangkan",
+              "Libatkan pasien secara aktif dalam perawatan",
               "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
               "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+            ],
+            "edukasi": [
+              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
               "Latih menyusun tujuan yang sesuai dengan harapan",
               "Latih cara mengembangkan spiritual diri",
               "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-            ],
-            "edukasi": [
-              "Libatkan pasien secara aktif dalam perawatan",
-              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
             ]
           }
         },
@@ -1542,14 +1560,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1560,28 +1583,30 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketidakberdayaan/",
+      "related_factors": [
+        "Program perawatan/pengobatan yang kompleks atau jangka Panjang",
+        "Lingkungan tidak mendukung perawatan/pengobatan",
+        "Interaksi interpersonal tidak memuaskan"
+      ]
     },
     "D.0093": {
       "code": "D.0093",
@@ -1597,12 +1622,6 @@
           "Mengabaikan anggota keluarga"
         ]
       },
-      "related_factors": [
-        "Hubungan keluarga ambivalen",
-        "Pola koping yang berbeda diantara klien dan orang terdekat",
-        "Resistensi keluarga terhadap perawatan/pengobatan yang kompleks",
-        "Ketidakmampuan orang terdekat mengungkapkan perasaan"
-      ],
       "expected_outcomes": {
         "code": "L.09088",
         "name": "Status koping keluarga membaik",
@@ -1625,11 +1644,12 @@
               "Identifikasi respons emosional terhadap kondisi saat ini",
               "Identifikasi beban prognosis secara psikologis",
               "Identifikasi pemahaman tentang keputusan perawatan setelah pulang",
-              "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga  kesehatan"
+              "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga kesehatan"
             ],
             "terapeutik": [
               "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
               "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+              "Diskusikan rencana medis dan perawatan",
               "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
               "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
               "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -1638,13 +1658,14 @@
               "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
               "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
               "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-              "Berikan kesempatan berkunjung bagi anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Berikan kesempatan berkunjung bagi anggota keluarga"
             ],
             "edukasi": [
-              "Diskusikan rencana medis dan perawatan",
               "Informasikan kemajuan pasien secara berkala",
               "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -1655,14 +1676,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1673,28 +1699,31 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketidakmampuan-koping-keluarga/",
+      "related_factors": [
+        "Hubungan keluarga ambivalen",
+        "Pola koping yang berbeda diantara klien dan orang terdekat",
+        "Resistensi keluarga terhadap perawatan/pengobatan yang kompleks",
+        "Ketidakmampuan orang terdekat mengungkapkan perasaan"
+      ]
     },
     "D.0094": {
       "code": "D.0094",
@@ -1711,16 +1740,6 @@
           "Hipersensitif terhadap kritik"
         ]
       },
-      "related_factors": [
-        "Konflik antara persepsi diri dan sistem nilai",
-        "Takut mengalami kegagalan",
-        "Takut mengalami penghinaan",
-        "Takut terhadap dampak situasi yang dihadapi",
-        "Kurangnya rasa percaya kepada orang lain",
-        "Kurangnya kepercayaan diri",
-        "Kurangnya dukungan sistem pendukung (support system)",
-        "Harapan yang tidak realistis"
-      ],
       "expected_outcomes": {
         "code": "L.09086",
         "name": "Status koping membaik",
@@ -1749,14 +1768,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -1764,12 +1775,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -1782,14 +1801,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -1799,7 +1817,8 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         },
@@ -1810,14 +1829,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1828,28 +1852,35 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/koping-defensif/",
+      "related_factors": [
+        "Konflik antara persepsi diri dan sistem nilai",
+        "Takut mengalami kegagalan",
+        "Takut mengalami penghinaan",
+        "Takut terhadap dampak situasi yang dihadapi",
+        "Kurangnya rasa percaya kepada orang lain",
+        "Kurangnya kepercayaan diri",
+        "Kurangnya dukungan sistem pendukung (support system)",
+        "Harapan yang tidak realistis"
+      ]
     },
     "D.0095": {
       "code": "D.0095",
@@ -1865,13 +1896,6 @@
           "Insiden masalah masyarakat tinggi (mis: pembunuhan, pengrusakan, terorisme, perampokan, pelecehan, pengangguran, kemiskinan, penyakit mental)"
         ]
       },
-      "related_factors": [
-        "Paparan bencana (alam atau buatan manusia)",
-        "Riwayat bencana (alam atau buatan manusia)",
-        "Ketidakadekuatan sumber daya untuk memecahkan masalah",
-        "Ketidakcukupan sumber daya masyarakat (mis: istirahat, rekreasi, dukungan sosial)",
-        "Tidak adanya sistem masyarakat"
-      ],
       "expected_outcomes": {
         "code": "L.09089",
         "name": "Status koping komunitas membaik",
@@ -1894,7 +1918,7 @@
               "Identifikasi faktor-faktor yang dapat meningkatkan dan menurunkan motivasi perilaku hidup bersih dan sehat"
             ],
             "terapeutik": [
-              "Sediakan materi dan media Pendidikan  Kesehatan",
+              "Sediakan materi dan media Pendidikan Kesehatan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan untuk bertanya"
             ],
@@ -1910,15 +1934,15 @@
           "name": "Manajemen Lingkungan Komunitas",
           "tindakan": {
             "observasi": [
+              "Lakukan skrining risiko gangguan Kesehatan lingkungan",
               "Identifikasi faktor risiko Kesehatan yang diketahui"
             ],
             "terapeutik": [
-              "Lakukan skrining risiko gangguan Kesehatan lingkungan",
-              "Libatkan partisipasi masyarakat dalam memelihara keamanan lingkungan",
-              "Promosikan kebijakan pemerintah untuk mengurangi risiko penyakit",
-              "Berikan Pendidikan Kesehatan untuk kelompok risiko"
+              "Libatkan partisipasi masyarakat dalam memelihara keamanan lingkungan"
             ],
             "edukasi": [
+              "Promosikan kebijakan pemerintah untuk mengurangi risiko penyakit",
+              "Berikan Pendidikan Kesehatan untuk kelompok risiko",
               "Informasikan layanan Kesehatan ke individu, keluarga, kelompok berisiko dan masyarakat"
             ],
             "kolaborasi": [
@@ -1956,7 +1980,16 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/koping-komunitas-tidak-efektif/",
+      "related_factors": [
+        "Paparan bencana (alam atau buatan manusia)",
+        "Riwayat bencana (alam atau buatan manusia)",
+        "Ketidakadekuatan sumber daya untuk memecahkan masalah",
+        "Ketidakcukupan sumber daya masyarakat (mis: istirahat, rekreasi, dukungan sosial)",
+        "Tidak adanya sistem masyarakat"
+      ]
     },
     "D.0096": {
       "code": "D.0096",
@@ -1971,18 +2004,6 @@
           "Menggunakan mekanisme koping yang tidak sesuai"
         ]
       },
-      "related_factors": [
-        "Ketidakpercayaan terhadap kemampuan diri mengatasi masalah",
-        "Ketidakadekuatan sistem pendukung",
-        "Ketidakadekuatan strategi koping",
-        "Ketidakteraturan atau kekacauan lingkungan",
-        "Ketidakcukupan persiapan untuk menghadapi stresor",
-        "Disfungsi sistem keluarga",
-        "Krisis situasional",
-        "Krisis maturasional",
-        "Kerentanan personalitas",
-        "Ketidakpastian"
-      ],
       "expected_outcomes": {
         "code": "L.09086",
         "name": "Status koping membaik",
@@ -2008,17 +2029,17 @@
             ],
             "terapeutik": [
               "Fasilitasi mengklarifikasi nilai dan harapan yang membantu membuat pilihan",
+              "Diskusikan kelebihan dan kekurangan dari setiap solusi",
               "Fasilitasi melihat situasi secara realistic",
               "Motivasi mengungkapkan tujuan perawatan yang diharapkan",
               "Fasilitasi pengambilan keputusan secara kolaboratif",
               "Hormati hak pasien untuk menerima atau menolak informasi",
               "Fasilitasi menjelaskan keputusan kepada orang lain, jika perlu",
-              "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya",
-              "Berikan informasi yang diminta pasien"
+              "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya"
             ],
             "edukasi": [
-              "Diskusikan kelebihan dan kekurangan dari setiap solusi",
-              "Jelaskan alternatif solusi secara jelas"
+              "Jelaskan alternatif solusi secara jelas",
+              "Berikan informasi yang diminta pasien"
             ],
             "kolaborasi": [
               "Kolaborasi dengan tenaga Kesehatan lain dalam memfasilitasi pengambilan keputusan"
@@ -2040,8 +2061,7 @@
               "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
               "Fasilitasi diskusi tentang peran orang tua, jika perlu",
               "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-              "Rujuk dalam kelompok untuk mempelajari peran baru"
+              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
             ],
             "edukasi": [
               "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -2049,6 +2069,9 @@
               "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
               "Diskusikan strategi positif untuk mengelola perubahan peran",
               "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+            ],
+            "kolaborasi": [
+              "Rujuk dalam kelompok untuk mempelajari peran baru"
             ]
           }
         },
@@ -2059,14 +2082,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -2077,28 +2105,37 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/koping-tidak-efektif/",
+      "related_factors": [
+        "Ketidakpercayaan terhadap kemampuan diri mengatasi masalah",
+        "Ketidakadekuatan sistem pendukung",
+        "Ketidakadekuatan strategi koping",
+        "Ketidakteraturan atau kekacauan lingkungan",
+        "Ketidakcukupan persiapan untuk menghadapi stresor",
+        "Disfungsi sistem keluarga",
+        "Krisis situasional",
+        "Krisis maturasional",
+        "Kerentanan personalitas",
+        "Ketidakpastian"
+      ]
     },
     "D.0097": {
       "code": "D.0097",
@@ -2113,21 +2150,6 @@
           "Terbatasnya komunikasi orang terdekat dengan klien"
         ]
       },
-      "related_factors": [
-        "Situasi penyerta yang mempengaruhi orang terdekat",
-        "Krisis perkembangan yang dihadapi orang terdekat",
-        "Kelelahan orang terdekat dalam memberikan dukungan",
-        "Disorganisasi keluarga",
-        "Perubahan peran keluarga",
-        "Tidak tersedianya informasi bagi orang terdekat",
-        "Kurangnya saling mendukung",
-        "Tidak cukupnya dukungan yang diberikan  klien pada orang terdekat",
-        "Orang terdekat kurang terpapar informasi",
-        "Salahnya/tidak pahamnya informasi yang didapatkan orang terdekat",
-        "Orang terdekat terlalu focus pada kondisi di luar keluarga",
-        "Penyakit kronis yang menghabiskan kemampuan dukungan orang terdekat",
-        "Krisis situasional yang dialami orang terdekat"
-      ],
       "expected_outcomes": {
         "code": "L.09088",
         "name": "Status koping keluarga membaik",
@@ -2155,6 +2177,7 @@
             "terapeutik": [
               "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
               "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+              "Diskusikan rencana medis dan perawatan",
               "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
               "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
               "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -2163,13 +2186,14 @@
               "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
               "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
               "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-              "Berikan kesempatan berkunjung bagi anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Berikan kesempatan berkunjung bagi anggota keluarga"
             ],
             "edukasi": [
-              "Diskusikan rencana medis dan perawatan",
               "Informasikan kemajuan pasien secara berkala",
               "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -2180,14 +2204,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -2198,28 +2227,40 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/penurunan-koping-keluarga/",
+      "related_factors": [
+        "Situasi penyerta yang mempengaruhi orang terdekat",
+        "Krisis perkembangan yang dihadapi orang terdekat",
+        "Kelelahan orang terdekat dalam memberikan dukungan",
+        "Disorganisasi keluarga",
+        "Perubahan peran keluarga",
+        "Tidak tersedianya informasi bagi orang terdekat",
+        "Kurangnya saling mendukung",
+        "Tidak cukupnya dukungan yang diberikan  klien pada orang terdekat",
+        "Orang terdekat kurang terpapar informasi",
+        "Salahnya/tidak pahamnya informasi yang didapatkan orang terdekat",
+        "Orang terdekat terlalu focus pada kondisi di luar keluarga",
+        "Penyakit kronis yang menghabiskan kemampuan dukungan orang terdekat",
+        "Krisis situasional yang dialami orang terdekat"
+      ]
     },
     "D.0098": {
       "code": "D.0098",
@@ -2233,15 +2274,6 @@
           "Menunda mencari pertolongan pelayanan kesehatan"
         ]
       },
-      "related_factors": [
-        "Kecemasan",
-        "Ketakutan terhadap kematian",
-        "Ketakutan mengalami kehilangan kemandirian",
-        "Ketakutan terhadap perpisahan",
-        "Ketidakefektifan strategi koping",
-        "Ketidakpercayaan terhadap kemampuan mengatasi masalah",
-        "Ancaman terhadap realitas yang tidak menyenangkan"
-      ],
       "expected_outcomes": {
         "code": "L.09082",
         "name": "Penerimaan meningkat",
@@ -2262,14 +2294,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -2279,7 +2310,8 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         },
@@ -2290,14 +2322,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -2308,52 +2345,46 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/penyangkalan-tidak-efektif/",
+      "related_factors": [
+        "Kecemasan",
+        "Ketakutan terhadap kematian",
+        "Ketakutan mengalami kehilangan kemandirian",
+        "Ketakutan terhadap perpisahan",
+        "Ketidakefektifan strategi koping",
+        "Ketidakpercayaan terhadap kemampuan mengatasi masalah",
+        "Ancaman terhadap realitas yang tidak menyenangkan"
+      ]
     },
     "D.0099": {
       "code": "D.0099",
       "name": "Perilaku Kesehatan Cenderung Berisiko",
       "definition": "Hambatan kemampuan dalam mengubah gaya hidup/perilaku untuk memperbaiki status Kesehatan",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Menunjukkan penolakan terhadap perubahan status Kesehatan",
           "Gagal melakukan Tindakan pencegahan masalah Kesehatan",
           "Menunjukkan upaya peningkatan status Kesehatan yang minimal"
         ]
       },
-      "related_factors": [
-        "Kurang terpapar informasi",
-        "Ketidakadekuatan dukungan sosial",
-        "Self efficacy yang rendah",
-        "Status sosio ekonomi rendah",
-        "Stresor berlebihan",
-        "Sikap negatif terhadap pelayanan Kesehatan",
-        "Pemilihan gaya hidup yang tidak sehat (mis: merokok, konsumsi alkohol berlebihan)"
-      ],
       "expected_outcomes": {
         "code": "L.12107",
         "name": "Perilaku Kesehatan membaik",
@@ -2390,36 +2421,23 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/perilaku-kesehatan-cenderung-berisiko/",
+      "related_factors": [
+        "Kurang terpapar informasi",
+        "Ketidakadekuatan dukungan sosial",
+        "Self efficacy yang rendah",
+        "Status sosio ekonomi rendah",
+        "Stresor berlebihan",
+        "Sikap negatif terhadap pelayanan Kesehatan",
+        "Pemilihan gaya hidup yang tidak sehat (mis: merokok, konsumsi alkohol berlebihan)"
+      ]
     },
     "D.0100": {
       "code": "D.0100",
-      "name": "Risko Distres Spiritual",
+      "name": "Risiko Distres Spiritual",
       "definition": "Berisiko mengalami gangguan keyakinan atau sistem nilai pada individu atau kelompok berupa kekuatan, harapan, dan makna hidup",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Perubahan hidup",
-        "Perubahan lingkungan",
-        "Bencana alam",
-        "Sakit kronis",
-        "Sakit fisik",
-        "Penyalahgunaan zat",
-        "Kecemasan",
-        "Perubahan dalam ritual agama",
-        "Perubahan dalam praktik spiritual",
-        "Konflik spiritual",
-        "Depresi",
-        "Ketidakmampuan memaafkan",
-        "Kehilangan",
-        "Harga diri rendah",
-        "Hubungan buruk",
-        "Konflik rasial",
-        "Berpisah dengan sistem pendukung",
-        "Stres"
-      ],
       "expected_outcomes": {
         "code": "L.09091",
         "name": "Status spiritual membaik",
@@ -2441,13 +2459,15 @@
               "Fasilitasi mengidentifikasi masalah spiritual",
               "Fasilitasi mengidentifikasi hambatan dalam pengenalan diri",
               "Fasilitasi mengeksplorasi keyakinan terkait pemulihan tubuh, pikiran, dan jiwa",
-              "Fasilitasi hubungan persahabatan dengan orang lain dan pelayanan keagamaan",
-              "Rujuk pada pemuka agama/kelompok agama, jika perlu",
-              "Rujuk kepada kelompok pendukung, swabantu, atau program  spiritual, jika perlu"
+              "Fasilitasi hubungan persahabatan dengan orang lain dan pelayanan keagamaan"
             ],
             "edukasi": [
               "Anjurkan membuat komitmen spiritual berdasarkan keyakinan dan nilai",
               "Anjurkan berpartisipasi dalam kegiatan ibadah (hari raya, ritual) dan meditasi"
+            ],
+            "kolaborasi": [
+              "Rujuk pada pemuka agama/kelompok agama, jika perlu",
+              "Rujuk kepada kelompok pendukung, swabantu, atau program spiritual, jika perlu"
             ]
           }
         },
@@ -2482,29 +2502,34 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-distres-spiritual/",
+      "risk_factors": [
+        "Perubahan hidup",
+        "Perubahan lingkungan",
+        "Bencana alam",
+        "Sakit kronis",
+        "Sakit fisik",
+        "Penyalahgunaan zat",
+        "Kecemasan",
+        "Perubahan dalam ritual agama",
+        "Perubahan dalam praktik spiritual",
+        "Konflik spiritual",
+        "Depresi",
+        "Ketidakmampuan memaafkan",
+        "Kehilangan",
+        "Harga diri rendah",
+        "Hubungan buruk",
+        "Konflik rasial",
+        "Berpisah dengan sistem pendukung",
+        "Stres"
+      ]
     },
     "D.0101": {
       "code": "D.0101",
       "name": "Risiko Harga Diri Rendah Kronis",
       "definition": "Berisiko mengalami evaluasi atau perasaan negatif terhadap diri sendiri atau kemampuan klien yang berlangsung dalam waktu lama dan terus menerus",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Gangguan psikiatrik",
-        "Kegagalan berulang",
-        "Ketidaksesuaian budaya",
-        "Ketidaksesuaian spiritual",
-        "Ketidakefektifan koping terhadap kehilangan",
-        "Kurang mendapat kasih saying",
-        "Kurang keterlibatan dalam kelompok/masyarakat",
-        "Kurang penghargaan dari orang lain",
-        "Ketidakmampuan menunjukkan perasaan",
-        "Perasaan kurang didukung orang lain",
-        "Pengalaman traumatik"
-      ],
       "expected_outcomes": {
         "code": "L.09069",
         "name": "Harga diri meningkat",
@@ -2534,14 +2559,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -2549,12 +2566,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -2565,14 +2590,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -2583,23 +2613,18 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         },
@@ -2616,51 +2641,45 @@
               "Motivasi kesabaran dalam mengembangkan suatu hubungan",
               "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
               "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-              "Berikan umpan balik positif dalam perawatan diri",
-              "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-              "Latih mengekspresikan marah dengan tepat"
-            ],
-            "edukasi": [
               "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
               "Diskusikan perencanaan kegiatan di masa depan",
+              "Berikan umpan balik positif dalam perawatan diri",
+              "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+            ],
+            "edukasi": [
               "Anjurkan berinteraksi dengan orang lain secara bertahap",
               "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
               "Anjurkan berbagi pengalaman dengan orang lain",
               "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
               "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+              "Latih mengekspresikan marah dengan tepat"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-harga-diri-rendah-kronis/",
+      "risk_factors": [
+        "Gangguan psikiatrik",
+        "Kegagalan berulang",
+        "Ketidaksesuaian budaya",
+        "Ketidaksesuaian spiritual",
+        "Ketidakefektifan koping terhadap kehilangan",
+        "Kurang mendapat kasih saying",
+        "Kurang keterlibatan dalam kelompok/masyarakat",
+        "Kurang penghargaan dari orang lain",
+        "Ketidakmampuan menunjukkan perasaan",
+        "Perasaan kurang didukung orang lain",
+        "Pengalaman traumatik"
+      ]
     },
     "D.0102": {
       "code": "D.0102",
       "name": "Risiko Harga Diri Rendah Situasional",
       "definition": "Berisiko mengalami evaluasi atau perasaan negatif terhadap diri sendiri atau kemampuan klien sebagai respon terhadap situasi saat ini",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Gangguan gambaran diri",
-        "Gangguan fungsi",
-        "Gangguan peran sosial",
-        "Harapan tidak realistis",
-        "Kurang pemahaman terhadap situasi",
-        "Penurunan control terhadap lingkungan",
-        "Penyakit fisik",
-        "Perilaku tidak sesuai dengan nilai setempat",
-        "Kegagalan",
-        "Perasaan tidak berdaya",
-        "Riwayat kehilangan",
-        "Riwayat pengabaian",
-        "Riwayat penolakan",
-        "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
-        "Transisi perkembangan"
-      ],
       "expected_outcomes": {
         "code": "L.09069",
         "name": "Harga diri meningkat",
@@ -2693,8 +2712,7 @@
               "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
               "Fasilitasi diskusi tentang peran orang tua, jika perlu",
               "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-              "Rujuk dalam kelompok untuk mempelajari peran baru"
+              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
             ],
             "edukasi": [
               "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -2702,6 +2720,9 @@
               "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
               "Diskusikan strategi positif untuk mengelola perubahan peran",
               "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+            ],
+            "kolaborasi": [
+              "Rujuk dalam kelompok untuk mempelajari peran baru"
             ]
           }
         },
@@ -2717,14 +2738,6 @@
             "terapeutik": [
               "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
               "Motivasi menerima tantangan atau hal baru",
-              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-              "Latih peningkatan tanggung jawab untuk diri sendiri",
-              "Latih pernyataan/kemampuan positif diri",
-              "Latih cara berfikir dan berperilaku positif",
-              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-            ],
-            "edukasi": [
               "Diskusikan pernyataan tentang harga diri",
               "Diskusikan kepercayaan terhadap penilaian diri",
               "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -2732,12 +2745,20 @@
               "Diskusikan alasan mengkritik diri atau rasa bersalah",
               "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
               "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+              "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+              "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+            ],
+            "edukasi": [
               "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
               "Anjurkan mengidentifikasi kekuatan yang dimiliki",
               "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
               "Anjurkan membuka diri terhadap kritik negatif",
               "Anjurkan mengevaluasi perilaku",
-              "Ajarkan cara mengatasi bullying"
+              "Ajarkan cara mengatasi bullying",
+              "Latih peningkatan tanggung jawab untuk diri sendiri",
+              "Latih pernyataan/kemampuan positif diri",
+              "Latih cara berfikir dan berperilaku positif",
+              "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
             ]
           }
         },
@@ -2750,14 +2771,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -2767,34 +2787,37 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-harga-diri-rendah-situasional/",
+      "risk_factors": [
+        "Gangguan gambaran diri",
+        "Gangguan fungsi",
+        "Gangguan peran sosial",
+        "Harapan tidak realistis",
+        "Kurang pemahaman terhadap situasi",
+        "Penurunan control terhadap lingkungan",
+        "Penyakit fisik",
+        "Perilaku tidak sesuai dengan nilai setempat",
+        "Kegagalan",
+        "Perasaan tidak berdaya",
+        "Riwayat kehilangan",
+        "Riwayat pengabaian",
+        "Riwayat penolakan",
+        "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
+        "Transisi perkembangan"
+      ]
     },
     "D.0103": {
       "code": "D.0103",
       "name": "Risiko Ketidakberdayaan",
       "definition": "Berisiko mengalami persepsi bahwa tindakan seseorang tidak akan mempengaruhi hasil secara signifikan; persepsi kurang kontrol pada situasi saat ini atau yang akan datang",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Perjalanan penyakit yang berlangsung lama atau tidak dapat diprediksi",
-        "Harga diri rendah yang berlangsung lama",
-        "Status ekonomi rendah",
-        "Ketidakmampuan mengatasi masalah",
-        "Kurang dukungan sosial",
-        "Penyakit yang melemahkan secara progresif",
-        "Marginalisasi sosial",
-        "Kondisi terstigma",
-        "Penyakit terstigma",
-        "Kurang terpapar informasi",
-        "Kecemasan"
-      ],
       "expected_outcomes": {
         "code": "L.09071",
         "name": "Keberdayaan meningkat",
@@ -2815,18 +2838,18 @@
             "terapeutik": [
               "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
               "Pandu mengingat Kembali kenangan yang menyenangkan",
+              "Libatkan pasien secara aktif dalam perawatan",
               "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
               "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+              "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+            ],
+            "edukasi": [
+              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
               "Latih menyusun tujuan yang sesuai dengan harapan",
               "Latih cara mengembangkan spiritual diri",
               "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-            ],
-            "edukasi": [
-              "Libatkan pasien secara aktif dalam perawatan",
-              "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-              "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-              "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
             ]
           }
         },
@@ -2837,14 +2860,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -2855,28 +2883,38 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-ketidakberdayaan/",
+      "risk_factors": [
+        "Perjalanan penyakit yang berlangsung lama atau tidak dapat diprediksi",
+        "Harga diri rendah yang berlangsung lama",
+        "Status ekonomi rendah",
+        "Ketidakmampuan mengatasi masalah",
+        "Kurang dukungan sosial",
+        "Penyakit yang melemahkan secara progresif",
+        "Marginalisasi sosial",
+        "Kondisi terstigma",
+        "Penyakit terstigma",
+        "Kurang terpapar informasi",
+        "Kecemasan"
+      ]
     },
     "D.0104": {
       "code": "D.0104",
@@ -2895,13 +2933,6 @@
           "Menghindari aktivitas, tempat, atau orang yang membangkitkan kejadian trauma"
         ]
       },
-      "related_factors": [
-        "Bencana",
-        "Peperangan",
-        "Riwayat korban perilaku kekerasan",
-        "Kecelakaan",
-        "Saksi pembunuhan"
-      ],
       "expected_outcomes": {
         "code": "L.09073",
         "name": "Ketahanan personal meningkat",
@@ -2931,10 +2962,10 @@
               "Motivasi agar mau mengungkapkan perasaan kehilangan",
               "Motivasi untuk menguatkan dukungan keluarga atau orang terdekat",
               "Fasilitasi melakukan kebiasaan sesuai dengan budaya, agama, dan norma sosial",
-              "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)"
+              "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)",
+              "Diskusikan strategi koping yang dapat digunakan"
             ],
             "edukasi": [
-              "Diskusikan strategi koping yang dapat digunakan",
               "Jelaskan kepada pasien dan keluarga bahwa sikap mengingkari, marah, tawar menawar, depresi, dan menerima adalah wajar dalam menghadapi kehilangan",
               "Anjurkan mengidentifikasi ketakutan terbesar pada kehilangan",
               "Anjurkan mengekspresikan perasaan tentang kehilangan",
@@ -2959,17 +2990,17 @@
               "Gunakan pendekatan yang tenang dan meyakinkan",
               "Tempatkan barang pribadi yang memberikan kenyamanan",
               "Motivasi mengidentifikasi situasi yang memicu kecemasan",
-              "Latih kegiatan pengalihan untuk mengurangi ketegangan",
-              "Latih penggunaan mekanisme pertahanan diri yang tepat",
-              "Latih Teknik relaksasi"
+              "Diskusikan perencanaan realistis tentang peristiwa yang akan datang"
             ],
             "edukasi": [
-              "Diskusikan perencanaan realistis tentang peristiwa yang akan datang",
               "Jelaskan prosedur, termasuk sensasi yang mungkin dialami",
               "Informasikan secara faktual mengenai diagnosis, pengobatan, dan prognosis",
               "Anjurkan keluarga untuk tetap Bersama pasien, jika perlu",
               "Anjurkan melakukan kegiatan yang tidak kompetitif, sesuai kebutuhan",
-              "Anjurkan mengungkapkan perasaan dan persepsi"
+              "Anjurkan mengungkapkan perasaan dan persepsi",
+              "Latih kegiatan pengalihan untuk mengurangi ketegangan",
+              "Latih penggunaan mekanisme pertahanan diri yang tepat",
+              "Latih Teknik relaksasi"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian obat antiansietas, jika perlu"
@@ -2977,7 +3008,16 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/sindrom-pasca-trauma/",
+      "related_factors": [
+        "Bencana",
+        "Peperangan",
+        "Riwayat korban perilaku kekerasan",
+        "Kecelakaan",
+        "Saksi pembunuhan"
+      ]
     },
     "D.0105": {
       "code": "D.0105",
@@ -2993,12 +3033,6 @@
           "Isi pembicaraan sulit dimengerti"
         ]
       },
-      "related_factors": [
-        "Faktor biologis: kelainan genetik/keturunan, kelainan neurologis (mis: gangguan sistem limbik, gangguan ganglia basalis, tumor otak)",
-        "Faktor psikodinamik (mis: isolasi sosial, hipersensitif)",
-        "Maladaptasi",
-        "Stres berlebihan"
-      ],
       "expected_outcomes": {
         "code": "L.09090",
         "name": "Status orientasi membaik",
@@ -3022,17 +3056,17 @@
             "terapeutik": [
               "Bina hubungan interpersonal saling percaya",
               "Tunjukkan sikap tidak menghakimi secara konsisten",
+              "Diskusikan waham dengan berfokus pada perasaan yang mendasari waham (“Anda terlihat seperti sedang merasa ketakutan”)",
               "Hindari perdebatan tentang keyakinan yang keliru, nyatakan keraguan sesuai fakta",
               "Hindari memperkuat gagasan waham",
               "Sediakan lingkungan aman dan nyaman",
               "Berikan aktivitas rekreasi dan pengalihan sesuai kebutuhan",
-              "Lakukan intervensi pengontrolan perilaku waham (Mis: limit setting, pembatasan wilayah, pengekangan fisik, atau seklusi)",
-              "Latih manajemen stres"
+              "Lakukan intervensi pengontrolan perilaku waham (Mis: limit setting, pembatasan wilayah, pengekangan fisik, atau seklusi)"
             ],
             "edukasi": [
-              "Diskusikan waham dengan berfokus pada perasaan yang mendasari waham (“Anda terlihat seperti sedang merasa ketakutan”)",
               "Anjurkan mengungkapkan dan memvalidasi waham (uji realitas) dengan orang yang dipercaya (pemberi asuhan/keluarga)",
               "Anjurkan melakukan rutinitas harian secara konsisten",
+              "Latih manajemen stres",
               "Jelaskan tentang waham serta penyakit terkait (mis: delirium, skizofrenia, atau depresi), cara mengatasi dan obat yang diberikan"
             ],
             "kolaborasi": [
@@ -3067,7 +3101,15 @@
           }
         }
       ],
-      "category": "Integritas ego"
+      "category": "Integritas ego",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/waham/",
+      "related_factors": [
+        "Faktor biologis: kelainan genetik/keturunan, kelainan neurologis (mis: gangguan sistem limbik, gangguan ganglia basalis, tumor otak)",
+        "Faktor psikodinamik (mis: isolasi sosial, hipersensitif)",
+        "Maladaptasi",
+        "Stres berlebihan"
+      ]
     }
   }
 }

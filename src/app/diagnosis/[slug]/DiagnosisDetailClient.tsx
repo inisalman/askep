@@ -17,150 +17,117 @@ import {
   Users,
 } from "lucide-react";
 import { useState } from "react";
-import type { Diagnosis } from "@/data/diagnosis";
+import type { Diagnosis, Intervensi } from "@/data/diagnosis";
+import ImplementationDraft from "./ImplementationDraft";
 import AdBanner from "@/components/AdBanner";
 
-// Component untuk menampilkan detail intervensi
+const actionGroups = [
+  { key: "observasi", label: "Observasi", icon: Eye, style: "bg-blue-500/10" },
+  { key: "terapeutik", label: "Terapeutik", icon: HeartPulse, style: "bg-green-500/10" },
+  { key: "edukasi", label: "Edukasi", icon: GraduationCap, style: "bg-purple-500/10" },
+  { key: "kolaborasi", label: "Kolaborasi", icon: Users, style: "bg-amber-500/10" },
+] as const;
+
 function IntervensiDetail({
   intervensi,
   isExpanded,
   onToggle,
 }: {
-  intervensi: {
-    kode: string;
-    nama: string;
-    definisi?: string;
-    tindakan?: {
-      observasi?: string[];
-      terapeutik?: string[];
-      edukasi?: string[];
-      kolaborasi?: string[];
-    };
-  };
+  intervensi: Intervensi;
   isExpanded: boolean;
   onToggle: () => void;
 }) {
-  const hasTindakan =
-    intervensi.tindakan &&
-    ((intervensi.tindakan.observasi &&
-      intervensi.tindakan.observasi.length > 0) ||
-      (intervensi.tindakan.terapeutik &&
-        intervensi.tindakan.terapeutik.length > 0) ||
-      (intervensi.tindakan.edukasi && intervensi.tindakan.edukasi.length > 0) ||
-      (intervensi.tindakan.kolaborasi &&
-        intervensi.tindakan.kolaborasi.length > 0));
+  const hasTindakan = Object.values(intervensi.tindakan ?? {}).some((items) => items.length);
+  const detailId = `intervensi-${intervensi.kode}`;
+  const Chevron = isExpanded ? ChevronUp : ChevronDown;
 
   return (
-    <div className="border border-border rounded-lg overflow-hidden bg-card">
+    <div className="rounded-lg border border-border bg-card">
       <button
+        type="button"
         onClick={onToggle}
-        className="w-full flex items-center justify-between p-4 hover:bg-muted/50 transition-colors"
+        aria-expanded={isExpanded}
+        aria-controls={detailId}
+        className="flex min-h-11 w-full items-center justify-between gap-3 rounded-lg p-4 text-left hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       >
-        <div className="flex items-center gap-3">
-          <span className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0" />
-          <span className="text-sm font-medium text-card-foreground">
-            {intervensi.nama}
-          </span>
-          <span className="text-xs text-muted-foreground">
-            ({intervensi.kode})
-          </span>
-        </div>
-        {hasTindakan &&
-          (isExpanded ? (
-            <ChevronUp className="w-4 h-4 text-muted-foreground" />
-          ) : (
-            <ChevronDown className="w-4 h-4 text-muted-foreground" />
-          ))}
+        <span className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
+          <span className="text-sm font-medium text-card-foreground">{intervensi.nama}</span>
+          <span className="text-xs text-muted-foreground">{intervensi.kode}</span>
+        </span>
+        <Chevron aria-hidden="true" className="h-4 w-4 shrink-0 text-muted-foreground" />
       </button>
-
-      {isExpanded && hasTindakan && (
-        <div className="border-t border-border bg-muted/30 p-4 space-y-4">
-          {intervensi.definisi && (
-            <p className="text-sm text-muted-foreground italic">
-              {intervensi.definisi}
-            </p>
-          )}
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {intervensi.tindakan?.observasi &&
-              intervensi.tindakan.observasi.length > 0 && (
-                <div className="bg-blue-500/10 rounded-lg p-4">
-                  <h5 className="text-sm font-semibold text-blue-600 dark:text-blue-400 mb-2 flex items-center gap-2">
-                    <Eye className="w-4 h-4" /> Observasi
-                  </h5>
-                  <ul className="space-y-1.5">
-                    {intervensi.tindakan.observasi.map((item, i) => (
-                      <li
-                        key={i}
-                        className="text-sm text-card-foreground pl-2 border-l-2 border-blue-500/50"
-                      >
-                        {item}
-                      </li>
-                    ))}
+      <div id={detailId} hidden={!isExpanded} className="space-y-4 border-t border-border bg-muted/30 p-4">
+        {intervensi.definisi && <p className="text-sm text-muted-foreground">{intervensi.definisi}</p>}
+        {hasTindakan ? (
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {actionGroups.map(({ key, label, icon: Icon, style }) => {
+              const actions = intervensi.tindakan?.[key];
+              if (!actions?.length) return null;
+              return (
+                <div key={key} className={`rounded-lg p-4 ${style}`}>
+                  <h3 className="mb-2 flex items-center gap-2 text-sm font-semibold">
+                    <Icon aria-hidden="true" className="h-4 w-4" /> {label}
+                  </h3>
+                  <ul className="list-disc space-y-1.5 pl-4 text-sm text-card-foreground">
+                    {actions.map((item, index) => <li key={index}>{item}</li>)}
                   </ul>
                 </div>
-              )}
-
-            {intervensi.tindakan?.terapeutik &&
-              intervensi.tindakan.terapeutik.length > 0 && (
-                <div className="bg-green-500/10 rounded-lg p-4">
-                  <h5 className="text-sm font-semibold text-green-600 dark:text-green-400 mb-2 flex items-center gap-2">
-                    <HeartPulse className="w-4 h-4" /> Terapeutik
-                  </h5>
-                  <ul className="space-y-1.5">
-                    {intervensi.tindakan.terapeutik.map((item, i) => (
-                      <li
-                        key={i}
-                        className="text-sm text-card-foreground pl-2 border-l-2 border-green-500/50"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-            {intervensi.tindakan?.edukasi &&
-              intervensi.tindakan.edukasi.length > 0 && (
-                <div className="bg-purple-500/10 rounded-lg p-4">
-                  <h5 className="text-sm font-semibold text-purple-600 dark:text-purple-400 mb-2 flex items-center gap-2">
-                    <GraduationCap className="w-4 h-4" /> Edukasi
-                  </h5>
-                  <ul className="space-y-1.5">
-                    {intervensi.tindakan.edukasi.map((item, i) => (
-                      <li
-                        key={i}
-                        className="text-sm text-card-foreground pl-2 border-l-2 border-purple-500/50"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-            {intervensi.tindakan?.kolaborasi &&
-              intervensi.tindakan.kolaborasi.length > 0 && (
-                <div className="bg-amber-500/10 rounded-lg p-4">
-                  <h5 className="text-sm font-semibold text-amber-600 dark:text-amber-400 mb-2 flex items-center gap-2">
-                    <Users className="w-4 h-4" /> Kolaborasi
-                  </h5>
-                  <ul className="space-y-1.5">
-                    {intervensi.tindakan.kolaborasi.map((item, i) => (
-                      <li
-                        key={i}
-                        className="text-sm text-card-foreground pl-2 border-l-2 border-amber-500/50"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+              );
+            })}
           </div>
-        </div>
-      )}
+        ) : (
+          <p className="text-sm text-muted-foreground">Rincian tindakan belum terverifikasi.</p>
+        )}
+      </div>
     </div>
+  );
+}
+
+function DiagnosticSigns({
+  diagnosis,
+  field,
+}: {
+  diagnosis: Diagnosis;
+  field: "subjektif" | "objektif";
+}) {
+  const isSubjective = field === "subjektif";
+  const Icon = isSubjective ? MessageSquare : Eye;
+  const data = diagnosis.tandaGejala?.[field];
+  const groups = diagnosis.tandaGejala?.kelompok;
+  const entries = groups
+    ? groups.map((group) => ({ label: group.nama, items: group[field] })).filter(({ items }) => items?.length)
+    : [{ label: "", items: data }];
+  const status = diagnosis.tipe === "Risiko"
+    ? "Bagian ini tidak berlaku untuk diagnosis risiko."
+    : data === null
+      ? "Tidak ada pada rujukan."
+      : "Data belum terverifikasi.";
+
+  return (
+    <section className="rounded-xl border border-border bg-card p-6">
+      <div className="mb-4 flex items-center gap-3">
+        <div className={`flex h-10 w-10 items-center justify-center rounded-xl ${isSubjective ? "bg-violet-500/10 text-violet-500" : "bg-cyan-500/10 text-cyan-500"}`}>
+          <Icon aria-hidden="true" className="h-5 w-5" />
+        </div>
+        <h2 className="text-lg font-semibold text-foreground">
+          {isSubjective ? "Data Subjektif (DS)" : "Data Objektif (DO)"}
+        </h2>
+      </div>
+      {data?.length ? (
+        <div className="space-y-4">
+          {entries.map(({ label, items }) => (
+            <div key={label}>
+              {label && <h3 className="mb-1 text-sm font-medium text-foreground">{label}</h3>}
+              <ul className="list-disc space-y-1.5 pl-5 text-sm text-card-foreground">
+                {items?.map((item, index) => <li key={index}>{item}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p className="text-sm text-muted-foreground">{status}</p>
+      )}
+    </section>
   );
 }
 
@@ -173,16 +140,8 @@ export default function DiagnosisDetailClient({ diagnosis }: DiagnosisDetailClie
     null,
   );
 
-  // Check if data exists for each section
-  const hasDataSubjektif =
-    diagnosis.tandaGejala?.subjektif &&
-    diagnosis.tandaGejala.subjektif.length > 0;
-  const hasDataObjektif =
-    diagnosis.tandaGejala?.objektif &&
-    diagnosis.tandaGejala.objektif.length > 0;
-  const hasEtiologi =
-    (diagnosis.faktorRisiko && diagnosis.faktorRisiko.length > 0) ||
-    (diagnosis.faktorTerkait && diagnosis.faktorTerkait.length > 0);
+  const isRisk = diagnosis.tipe === "Risiko";
+  const factors = isRisk ? diagnosis.faktorRisiko : diagnosis.faktorTerkait;
   const hasLuaran =
     diagnosis.slki?.kriteria && diagnosis.slki.kriteria.length > 0;
   const hasIntervensi = diagnosis.siki && diagnosis.siki.length > 0;
@@ -255,121 +214,30 @@ export default function DiagnosisDetailClient({ diagnosis }: DiagnosisDetailClie
 
         {/* Section Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Data Subjektif */}
-          <div className="bg-card border border-border rounded-xl p-6">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-violet-500/10 flex items-center justify-center">
-                <MessageSquare className="w-5 h-5 text-violet-500" />
+          <DiagnosticSigns diagnosis={diagnosis} field="subjektif" />
+          <DiagnosticSigns diagnosis={diagnosis} field="objektif" />
+
+          <section className="rounded-xl border border-border bg-card p-6">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/10">
+                <AlertTriangle aria-hidden="true" className="h-5 w-5 text-amber-500" />
               </div>
               <h2 className="text-lg font-semibold text-foreground">
-                Data Subjektif
+                {isRisk ? "Faktor Risiko" : "Etiologi"}
               </h2>
             </div>
-            {hasDataSubjektif ? (
-              <ul className="space-y-2">
-                {diagnosis.tandaGejala?.subjektif?.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex items-start gap-3 text-sm text-card-foreground"
-                  >
-                    <span className="w-1.5 h-1.5 bg-violet-500 rounded-full mt-2 flex-shrink-0" />
-                    {item}
-                  </li>
-                ))}
+            {factors?.length ? (
+              <ul className="list-disc space-y-2 pl-5 text-sm text-card-foreground">
+                {factors.map((item, index) => <li key={index}>{item}</li>)}
               </ul>
             ) : (
-              <p className="text-sm text-muted-foreground italic">
-                Data subjektif belum tersedia
+              <p className="text-sm text-muted-foreground">
+                {diagnosis.tipe === "Promosi Kesehatan"
+                  ? "Diagnosis promosi kesehatan menggunakan tanda dan gejala sebagai indikator diagnostik."
+                  : "Data belum terverifikasi."}
               </p>
             )}
-          </div>
-
-          {/* Data Objektif */}
-          <div className="bg-card border border-border rounded-xl p-6">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-cyan-500/10 flex items-center justify-center">
-                <Eye className="w-5 h-5 text-cyan-500" />
-              </div>
-              <h2 className="text-lg font-semibold text-foreground">
-                Data Objektif
-              </h2>
-            </div>
-            {hasDataObjektif ? (
-              <ul className="space-y-2">
-                {diagnosis.tandaGejala?.objektif?.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex items-start gap-3 text-sm text-card-foreground"
-                  >
-                    <span className="w-1.5 h-1.5 bg-cyan-500 rounded-full mt-2 flex-shrink-0" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="text-sm text-muted-foreground italic">
-                Data objektif belum tersedia
-              </p>
-            )}
-          </div>
-
-          {/* Etiologi */}
-          <div className="bg-card border border-border rounded-xl p-6">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center">
-                <AlertTriangle className="w-5 h-5 text-amber-500" />
-              </div>
-              <h2 className="text-lg font-semibold text-foreground">
-                Etiologi
-              </h2>
-            </div>
-            {hasEtiologi ? (
-              <div className="space-y-4">
-                {diagnosis.faktorRisiko &&
-                  diagnosis.faktorRisiko.length > 0 && (
-                    <div className="bg-amber-500/10 rounded-lg p-4">
-                      <h3 className="text-sm font-semibold text-amber-600 dark:text-amber-400 mb-3">
-                        Faktor Risiko
-                      </h3>
-                      <ul className="space-y-2">
-                        {diagnosis.faktorRisiko.map((item, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-3 text-sm text-card-foreground"
-                          >
-                            <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-2 flex-shrink-0" />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                {diagnosis.faktorTerkait &&
-                  diagnosis.faktorTerkait.length > 0 && (
-                    <div className="bg-orange-500/10 rounded-lg p-4">
-                      <h3 className="text-sm font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                        Faktor Terkait
-                      </h3>
-                      <ul className="space-y-2">
-                        {diagnosis.faktorTerkait.map((item, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-3 text-sm text-card-foreground"
-                          >
-                            <span className="w-1.5 h-1.5 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-              </div>
-            ) : (
-              <p className="text-sm text-muted-foreground italic">
-                Data etiologi belum tersedia
-              </p>
-            )}
-          </div>
+          </section>
 
           {/* SLKI - Luaran */}
           <div className="bg-card border border-border rounded-xl p-6">
@@ -428,7 +296,7 @@ export default function DiagnosisDetailClient({ diagnosis }: DiagnosisDetailClie
               <div className="space-y-3">
                 {diagnosis.siki.map((intervensi, index) => (
                   <IntervensiDetail
-                    key={index}
+                    key={intervensi.kode}
                     intervensi={intervensi}
                     isExpanded={expandedIntervensi === index}
                     onToggle={() =>
@@ -446,6 +314,16 @@ export default function DiagnosisDetailClient({ diagnosis }: DiagnosisDetailClie
             )}
           </div>
         </div>
+
+        <ImplementationDraft key={diagnosis.kode} diagnosis={diagnosis} />
+
+        {diagnosis.sumber && (
+          <p className="mt-4 text-sm text-muted-foreground">
+            <a href={diagnosis.sumber} className="underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ring">
+              Rujukan diagnosis di Perawat.org
+            </a>
+          </p>
+        )}
 
         {/* Keywords */}
         {diagnosis.keluhan.length > 0 && (

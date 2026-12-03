@@ -41,6 +41,7 @@ export function SearchBar() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchResult[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
 
   // Close on click outside
@@ -57,8 +58,10 @@ export function SearchBar() {
   // Close on Escape key
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (!containerRef.current?.getClientRects().length) return;
+      if (e.key === 'Escape' && isOpen) {
         setIsOpen(false);
+        triggerRef.current?.focus();
       }
       // Open search with Ctrl+K or Cmd+K
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
@@ -69,7 +72,7 @@ export function SearchBar() {
     };
     document.addEventListener('keydown', handleKeyDown);
     return () => document.removeEventListener('keydown', handleKeyDown);
-  }, []);
+  }, [isOpen]);
 
   // Search function
   useEffect(() => {
@@ -84,6 +87,7 @@ export function SearchBar() {
     // Search diagnosis
     allDiagnosesData.forEach(d => {
       if (
+        d.kode.toLowerCase() === lowerQuery.trim() ||
         d.nama.toLowerCase().includes(lowerQuery) ||
         d.keluhan.some(k => k.toLowerCase().includes(lowerQuery)) ||
         d.definisi.toLowerCase().includes(lowerQuery)
@@ -160,14 +164,18 @@ export function SearchBar() {
   };
 
   return (
-    <div ref={containerRef} className="relative">
+    <div ref={containerRef} className="md:relative">
       {/* Search Button */}
       <button
+        ref={triggerRef}
+        type="button"
+        aria-label="Cari di Sobat ASKEP"
+        aria-expanded={isOpen}
         onClick={() => setIsOpen(true)}
-        className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-card border border-border text-sm text-muted-foreground hover:text-foreground transition-all duration-200 w-48 md:w-56"
+        className="flex h-11 w-11 items-center justify-center gap-2 rounded-lg border border-border bg-card text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:w-40 md:justify-start md:px-3 lg:w-56"
       >
-        <Search className="w-4 h-4" />
-        <span className="truncate">Cari...</span>
+        <Search aria-hidden="true" className="w-4 h-4" />
+        <span className="hidden truncate md:inline">Cari...</span>
         <kbd className="hidden md:inline-flex ml-auto text-xs bg-muted px-1.5 py-0.5 rounded border border-border">
           ⌘K
         </kbd>
@@ -181,7 +189,7 @@ export function SearchBar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.15 }}
-            className="absolute top-full right-0 mt-2 w-80 md:w-96 border border-border rounded-xl shadow-xl overflow-hidden z-50 backdrop-blur-none search-modal-bg"
+            className="search-modal-bg absolute inset-x-4 top-full z-50 mt-2 overflow-hidden rounded-xl border border-border shadow-xl backdrop-blur-none md:left-auto md:right-0 md:w-96"
           >
             {/* Search Input */}
             <div className="flex items-center gap-2 p-3 border-b border-border">
@@ -189,10 +197,11 @@ export function SearchBar() {
               <input
                 ref={inputRef}
                 type="text"
+                aria-label="Cari diagnosis, kalkulator, atau SOP"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Cari diagnosis, kalkulator, SOP..."
-                className="flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+                className="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
                 autoFocus
               />
               {query && (

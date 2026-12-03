@@ -7,7 +7,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "bersihan-jalan-napas-tidak-efektif",
   "kode": "D.0001",
   "nama": "Bersihan Jalan Napas Tidak Efektif",
-  "definisi": "ketidakmampuan membersihkan sekret atau obstruksi jalan nafas untuk mempertahankan jalan nafas tetap paten",
+  "definisi": "Bersihan jalan napas tidak efektif adalah ketidakmampuan membersihkan sekret atau obstruksi jalan nafas untuk mempertahankan jalan nafas",
   "kategori": "Respirasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -20,7 +20,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "sekre"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Batuk tidak efektif",
       "Tidak mampu batuk",
@@ -42,16 +42,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek agen farmakologis (mis. Anestesi)",
     "Merokok aktif",
     "Merokok pasif",
-    "Terpajan polutan",
-    "Merokok",
-    "Infeksi",
-    "Faktor patogen (penyakit)",
-    "Stres oksidatif",
-    "Anafilaksis yang dimediasi IgE",
-    "Mekanisme non-alergi yang dipicu oleh faktor mekanis (yaitu, intubasi orotrakeal),",
-    "Diinduksi oleh obat (yaitu, atracurium, morfin dan meperidine)",
-    "Bronkospasme pada pasien dengan jalan napas hiper-reaktif"
+    "Terpajan polutan"
   ],
+  "sumber": "https://perawat.org/bersihan-jalan-napas-tidak-efektif/",
   "slki": {
     "kode": "L.01002",
     "nama": "Bersihan Jalan Napas Meningkat",
@@ -77,13 +70,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Atur posisi semi-fowler dan fowler",
           "Pasang perlak dan bengkok di pangkuan pasien",
-          "Buang sekret pada tempat sputum",
-          "Anjutkan batuk dengan kuat langsung setelah Tarik napas dalam yang ke-3"
+          "Buang sekret pada tempat sputum"
         ],
         "edukasi": [
           "Jelaskan tujuan dan prosedur batuk efektif",
           "Anjurkan Tarik napas dalam melalui hidung selama 4 detik, ditahan selama 2 detik, kemudian keluarkan dari mulut dengan bibir mencucu (dibulatkan) selama 8 detik",
-          "Anjurkan mengulangi Tarik napas dalam hingga 3 kali"
+          "Anjurkan mengulangi Tarik napas dalam hingga 3 kali",
+          "Anjutkan batuk dengan kuat langsung setelah Tarik napas dalam yang ke-3"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian mukolitik atau ekspektoran, jika perlu."
@@ -151,7 +144,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-penyapihan-ventilator",
   "kode": "D.0002",
   "nama": "Gangguan Penyapihan Ventilator",
-  "definisi": "ketidakmampuan beradaptasi dengan pengurangan bantuan ventilator mekanik yang dapat menghambat dan memperlama proses penyapihan",
+  "definisi": "Ketidakmampuan menyesuaikan diri saat bantuan ventilator mekanik dikurangi sehingga proses penyapihan dapat terhambat atau lebih lama.",
   "kategori": "Respirasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -161,7 +154,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "nafas cepat"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Frekuensi napas meningkat",
       "Penggunaan otot bantu napas",
@@ -185,6 +178,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Riwayat kegagalan berulang dalam upaya penyapihan",
     "Riwayat ketergantungan ventilator > 4 hari"
   ],
+  "sumber": "https://perawat.org/gangguan-penyapihan-ventilator/",
   "slki": {
     "kode": "L.01002",
     "nama": "Penyapihan ventilator meningkat",
@@ -229,7 +223,28 @@ export const allDiagnosesData: Diagnosis[] = [
     {
       "kode": "I.01014",
       "nama": "Pemantauan Respirasi",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor frekuensi, irama, kedalaman dan upaya napas",
+          "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+          "Monitor kemampuan batuk efektif",
+          "Monitor adanya produksi sputum",
+          "Monitor adanya sumbatan jalan napas",
+          "Palpasi kesimetrisan ekspansi paru",
+          "Auskultasi bunyi napas",
+          "Monitor saturasi oksigen",
+          "Monitor nilai analisa gas darah",
+          "Monitor hasil x-ray thoraks"
+        ],
+        "terapeutik": [
+          "Atur interval pemantauan respirasi sesuai kondisi pasien",
+          "Dokumentasikan hasil pemantauan"
+        ],
+        "edukasi": [
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Informasikan hasil pemantauan, jika perlu."
+        ]
+      }
     }
   ]
 },
@@ -238,7 +253,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-pertukaran-gas",
   "kode": "D.0003",
   "nama": "Gangguan Pertukaran Gas",
-  "definisi": "kelebihan atau kekurangan oksigenasi dan/atau eliminasi karbondioksida pada membran alveolus-kapiler",
+  "definisi": "Gangguan pertukaran gas adalah kelebihan atau kekurangan oksigenasi dan/atau eliminasi karbondioksida pada membran alveolus-kapiler.",
   "kategori": "Respirasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -249,7 +264,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "spO2"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Mengeluh sesak"
+    ],
     "objektif": [
       "PCO2 meningkat/menurun",
       "PO2 menurun",
@@ -262,6 +279,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakseimbangan ventilasi-perfusi",
     "Perubahan membran alveolus-kapiler"
   ],
+  "sumber": "https://perawat.org/gangguan-pertukaran-gas/",
   "slki": {
     "kode": "L.01003",
     "nama": "Pertukaran gas meningkat",
@@ -278,12 +296,60 @@ export const allDiagnosesData: Diagnosis[] = [
     {
       "kode": "I.01014",
       "nama": "Pemantauan Respirasi",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor frekuensi, irama, kedalaman dan upaya napas",
+          "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+          "Monitor kemampuan batuk efektif",
+          "Monitor adanya produksi sputum",
+          "Monitor adanya sumbatan jalan napas",
+          "Palpasi kesimetrisan ekspansi paru",
+          "Auskultasi bunyi napas",
+          "Monitor saturasi oksigen",
+          "Monitor nilai analisa gas darah",
+          "Monitor hasil x-ray thoraks"
+        ],
+        "terapeutik": [
+          "Atur interval pemantauan respirasi sesuai kondisi pasien",
+          "Dokumentasikan hasil pemantauan"
+        ],
+        "edukasi": [
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Informasikan hasil pemantauan, jika perlu."
+        ]
+      }
     },
     {
       "kode": "I.01026",
       "nama": "Terapi Oksigen",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Pantau laju aliran oksigen.",
+          "Periksa posisi perangkat pemberian oksigen.",
+          "Periksa aliran secara berkala dan pastikan fraksi oksigen yang diberikan memadai.",
+          "Bila diperlukan, nilai efektivitas terapi dengan oksimetri atau analisis gas darah.",
+          "Pantau kemampuan pasien melepas oksigen ketika makan.",
+          "Amati adanya tanda hipoventilasi.",
+          "Pantau gejala toksisitas oksigen dan tanda atelektasis.",
+          "Nilai kecemasan pasien selama terapi.",
+          "Periksa kondisi mukosa hidung di sekitar perangkat oksigen."
+        ],
+        "terapeutik": [
+          "Bila perlu, bersihkan sekret dari mulut, hidung, dan trakea.",
+          "Jaga jalan napas tetap terbuka.",
+          "Persiapkan dan atur perangkat terapi oksigen.",
+          "Berikan oksigen tambahan bila dibutuhkan.",
+          "Lanjutkan oksigen selama pemindahan pasien.",
+          "Sesuaikan perangkat pemberian oksigen dengan mobilitas pasien."
+        ],
+        "edukasi": [
+          "Latih pasien dan keluarganya menggunakan alat oksigen di rumah."
+        ],
+        "kolaborasi": [
+          "Tentukan dosis oksigen bersama tim yang berwenang.",
+          "Koordinasikan penggunaan oksigen ketika pasien beraktivitas atau tidur."
+        ]
+      }
     }
   ]
 },
@@ -292,7 +358,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-ventilasi-spontan",
   "kode": "D.0004",
   "nama": "Gangguan Ventilasi Spontan",
-  "definisi": "Penurunan cadangan energi yang mengakibatkan individu tidak mampu bernapas secara adekuat",
+  "definisi": "Gangguan ventilasi spontan adalah penurunan cadangan energi yang mengakibatkan individu tidak mampu bernapas secara adekuat.",
   "kategori": "Respirasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -301,7 +367,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "ventilasi"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Mengeluh sesak (dispnea)"
+    ],
     "objektif": [
       "Penggunaan otot bantu napas meningkat",
       "Volume tidak menurun",
@@ -314,6 +382,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan metabolisme",
     "Kelelahan otot pernapasan"
   ],
+  "sumber": "https://perawat.org/gangguan-ventilasi-spontan/",
   "slki": {
     "kode": "L.01007",
     "nama": "Ventilasi spontan meningkat",
@@ -386,7 +455,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "pola-napas-tidak-efektif",
   "kode": "D.0005",
   "nama": "Pola Napas Tidak Efektif",
-  "definisi": "Inspirasi dan/atau ekspirasi yang tidak memberikan ventilasi adekuat",
+  "definisi": "Inspirasi, ekspirasi, atau keduanya tidak menghasilkan ventilasi yang memadai.",
   "kategori": "Respirasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -396,7 +465,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "pernapasan"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Mengeluh sesak (dispnea)"
+    ],
     "objektif": [
       "Penggunaan otot bantu pernapasan",
       "Fase ekspirasi memanjang",
@@ -421,6 +492,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek agen farmakologis",
     "Kecemasan"
   ],
+  "sumber": "https://perawat.org/pola-napas-tidak-efektif/",
   "slki": {
     "kode": "L.01004",
     "nama": "Pola napas membaik",
@@ -436,12 +508,56 @@ export const allDiagnosesData: Diagnosis[] = [
     {
       "kode": "I.01011",
       "nama": "Manajemen Jalan Napas",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor pola napas (frekuensi, kedalaman, usaha napas)",
+          "Monitor bunyi napas tambahan (misalnya: gurgling, mengi, wheezing, ronchi kering)",
+          "Monitor sputum (jumlah, warna, aroma)"
+        ],
+        "terapeutik": [
+          "Pertahankan kepatenan jalan napas dengan head-tilt dan chin-lift (jaw thrust jika curiga trauma fraktur servikal)",
+          "Posisikan semi-fowler atau fowler",
+          "Berikan minum hangat",
+          "Lakukan fisioterapi dada, jika perlu",
+          "Lakukan penghisapan lendir kurang dari 15 detik",
+          "Lakukan hiperoksigenasi sebelum penghisapan endotrakeal",
+          "Keluarkan sumbatan benda padat dengan forsep McGill",
+          "Berikan oksigen, jika perlu"
+        ],
+        "edukasi": [
+          "Anjurkan asupan cairan 2000 ml/hari, jika tidak ada kontraindikasi",
+          "Ajarkan Teknik batuk efektif"
+        ],
+        "kolaborasi": [
+          "Kolaborasi pemberian bronkodilator, ekspektoran, mukolitik, jika perlu."
+        ]
+      }
     },
     {
       "kode": "I.01014",
       "nama": "Pemantauan Respirasi",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor frekuensi, irama, kedalaman dan upaya napas",
+          "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+          "Monitor kemampuan batuk efektif",
+          "Monitor adanya produksi sputum",
+          "Monitor adanya sumbatan jalan napas",
+          "Palpasi kesimetrisan ekspansi paru",
+          "Auskultasi bunyi napas",
+          "Monitor saturasi oksigen",
+          "Monitor nilai analisa gas darah",
+          "Monitor hasil x-ray thoraks"
+        ],
+        "terapeutik": [
+          "Atur interval pemantauan respirasi sesuai kondisi pasien",
+          "Dokumentasikan hasil pemantauan"
+        ],
+        "edukasi": [
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Informasikan hasil pemantauan, jika perlu."
+        ]
+      }
     }
   ]
 },
@@ -450,19 +566,15 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-aspirasi",
   "kode": "D.0006",
   "nama": "Risiko Aspirasi",
-  "definisi": "Risiko mengalami masuknya sekresi gastrointestinal, sekresi orofaring, benda cair atau padat ke dalam saluran trakeobronkhial akibat disfungsi mekanisme protektif saluran napas",
+  "definisi": "Risiko masuknya sekresi saluran cerna atau orofaring, cairan, atau benda padat ke saluran trakeobronkial akibat gangguan mekanisme perlindungan jalan napas.",
   "kategori": "Respirasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "aspirasi",
     "tersedak",
     "menelan"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Penurunan tingkat kesadaran",
     "Penurunan refleks muntah dan/atau batuk",
     "Gangguan menelan",
@@ -479,6 +591,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek agen farmakologis",
     "Ketidakmatangan koordinasi menghisap, menelan, dan bernapas"
   ],
+  "sumber": "https://perawat.org/risiko-aspirasi/",
   "slki": {
     "kode": "L.01006",
     "nama": "Tingkat aspirasi menurun",
@@ -494,12 +607,62 @@ export const allDiagnosesData: Diagnosis[] = [
     {
       "kode": "I.01011",
       "nama": "Manajemen Jalan Napas",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor pola napas (frekuensi, kedalaman, usaha napas)",
+          "Monitor bunyi napas tambahan (misalnya: gurgling, mengi, wheezing, ronchi kering)",
+          "Monitor sputum (jumlah, warna, aroma)"
+        ],
+        "terapeutik": [
+          "Pertahankan kepatenan jalan napas dengan head-tilt dan chin-lift (jaw thrust jika curiga trauma fraktur servikal)",
+          "Posisikan semi-fowler atau fowler",
+          "Berikan minum hangat",
+          "Lakukan fisioterapi dada, jika perlu",
+          "Lakukan penghisapan lendir kurang dari 15 detik",
+          "Lakukan hiperoksigenasi sebelum penghisapan endotrakeal",
+          "Keluarkan sumbatan benda padat dengan forsep McGill",
+          "Berikan oksigen, jika perlu"
+        ],
+        "edukasi": [
+          "Anjurkan asupan cairan 2000 ml/hari, jika tidak ada kontraindikasi",
+          "Ajarkan Teknik batuk efektif"
+        ],
+        "kolaborasi": [
+          "Kolaborasi pemberian bronkodilator, ekspektoran, mukolitik, jika perlu."
+        ]
+      }
     },
     {
       "kode": "I.01018",
       "nama": "Pencegahan Aspirasi",
-      "tindakan": {}
+      "tindakan": {
+        "observasi": [
+          "Monitor tingkat kesadaran, batuk, muntah, dan kemampuan menelan",
+          "Monitor status pernapasan",
+          "Monitor bunyi napas, terutama setelah makan/minum",
+          "Periksa residu gaster sebelum memberi asupan oral",
+          "Periksa kepatenan selang nasogastric sebelum memberi asupan oral"
+        ],
+        "terapeutik": [
+          "Posisikan semi fowler (30 – 45 derajat) 30 menit sebelum memberi asupan oral",
+          "Pertahankan posisi semi fowler (30 – 45 derajat) pada pasien tidak sadar",
+          "Pertahankan kepatenan jalan napas (mis. Teknik head-tilt chin-lift, jaw thrust, in line)",
+          "Pertahankan pengembangan balon endotracheal tube (ETT)",
+          "Lakukan penghisapan jalan napas, jika produksi sekret meningkat",
+          "Sediakan suction di ruangan",
+          "Hindari memberi makan melalui selang gastrointestinal, jika residu banyak",
+          "Berikan makanan dengan ukuran kecil dan lunak",
+          "Berikan obat oral dalam bentuk cair"
+        ],
+        "edukasi": [
+          "Ajarkan makan secara perlahan",
+          "Ajarkan strategi mencegah aspirasi",
+          "Ajarkan Teknik mengunyah atau menelan, jika perlu"
+        ],
+        "kolaborasi": [
+          "Kolaborasi pemberian bronkodilator, jika perlu"
+        ]
+      }
     }
   ]
 },
@@ -508,7 +671,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-sirkulasi-spontan",
   "kode": "D.0007",
   "nama": "Gangguan Sirkulasi Spontan",
-  "definisi": "ketidakmampuan untuk mempertahankan sirkulasi yang adekuat untuk menunjang kehidupan",
+  "definisi": "Diagnosis gangguan sirkulasi spontan adalah ketidakmampuan untuk mempertahankan sirkulasi yang adekuat untuk menunjang kehidupan.",
   "kategori": "Sirkulasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -518,7 +681,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "tekanan darah"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Tidak berespon (unrespon)"
+    ],
     "objektif": [
       "Frekuensi nadi < 50 kali/menit atau > 150 kali/menit",
       "Tekanan darah sistolik < 60 mmHg atau > 200 mmHg",
@@ -531,6 +696,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Abnormalitas struktur jantung",
     "Penurunan fungsi ventrikel"
   ],
+  "sumber": "https://perawat.org/gangguan-sirkulasi-spontan/",
   "slki": {
     "kode": "L.02015",
     "nama": "Sirkulasi spontan meningkat",
@@ -640,7 +806,14 @@ export const allDiagnosesData: Diagnosis[] = [
     "palpitasi"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Palpitasi (dada terasa berdebar kencang)",
+      "Lelah",
+      "Dispnea (sesak napas)",
+      "Paroxysmal nocturnal dyspnea (PND)",
+      "Ortopnea",
+      "Batuk"
+    ],
     "objektif": [
       "Bradikardia/takikardia",
       "Gambaran EKG Aritmia atau gangguan konduksi",
@@ -653,11 +826,57 @@ export const allDiagnosesData: Diagnosis[] = [
       "Capillary refill time (CRT) > 3 detik",
       "Oliguria",
       "Warna kulit pucat dan/atau sianosis",
-      "Paroxysmal nocturnal dyspnea (PND)",
-      "Ortopnea",
-      "Batuk",
       "Terdengar suara jantung S3 dan/atau S4",
       "Ejection fraction (EF) menurun"
+    ],
+    "kelompok": [
+      {
+        "nama": "Perubahan Irama Jantung",
+        "subjektif": [
+          "Palpitasi (dada terasa berdebar kencang)"
+        ],
+        "objektif": [
+          "Bradikardia/takikardia",
+          "Gambaran EKG Aritmia atau gangguan konduksi"
+        ]
+      },
+      {
+        "nama": "Perubahan Preload",
+        "subjektif": [
+          "Lelah"
+        ],
+        "objektif": [
+          "Edema",
+          "Distensi vena jugularis",
+          "Central venous pressure (CVP) meningkat/menurun",
+          "Hepatomegali"
+        ]
+      },
+      {
+        "nama": "Perubahan Afterload",
+        "subjektif": [
+          "Dispnea (sesak napas)"
+        ],
+        "objektif": [
+          "Tekanan darah meningkat/menurun",
+          "Nadi perifer teraba lemah",
+          "Capillary refill time (CRT) > 3 detik",
+          "Oliguria",
+          "Warna kulit pucat dan/atau sianosis"
+        ]
+      },
+      {
+        "nama": "Penurunan Kontraktilitas",
+        "subjektif": [
+          "Paroxysmal nocturnal dyspnea (PND)",
+          "Ortopnea",
+          "Batuk"
+        ],
+        "objektif": [
+          "Terdengar suara jantung S3 dan/atau S4",
+          "Ejection fraction (EF) menurun"
+        ]
+      }
     ]
   },
   "faktorTerkait": [
@@ -666,6 +885,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan afterload",
     "Perubahan kontraktilitas"
   ],
+  "sumber": "https://perawat.org/penurunan-curah-jantung/",
   "slki": {
     "kode": "L.02008",
     "nama": "Curah jantung meningkat",
@@ -718,8 +938,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
           "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
           "Berikan dukungan emosional dan spiritual",
-          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-          "Rujuk ke program rehabilitasi jantung"
+          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
         ],
         "edukasi": [
           "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -729,7 +948,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
         ],
         "kolaborasi": [
-          "Kolaborasi pemberian antiaritmia, jika perlu"
+          "Kolaborasi pemberian antiaritmia, jika perlu",
+          "Rujuk ke program rehabilitasi jantung"
         ]
       }
     },
@@ -779,7 +999,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "perfusi-perifer-tidak-efektif",
   "kode": "D.0009",
   "nama": "Perfusi Perifer Tidak Efektif",
-  "definisi": "Penurunan sirkulasi darah pada level kapiler yang dapat mengganggu metabolisme tubuh",
+  "definisi": "Perfusi perifer tidak efektif adalah penurunan sirkulasi darah pada level kapiler yang dapat mengganggu metabolisme tubuh.",
   "kategori": "Sirkulasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -789,7 +1009,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "nadi lemah"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Pengisian kapiler (cappilary refill) >3 detik",
       "Nadi perifer menurun atau tidak teraba",
@@ -808,6 +1028,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurang terpapar informasi tentang proses penyakit (mis. diabetes melitus, hiperlipidemia)",
     "Kurang aktivitas fisik"
   ],
+  "sumber": "https://perawat.org/perfusi-perifer-tidak-efektif/",
   "slki": {
     "kode": "L.02011",
     "nama": "Perfusi perifer meningkat",
@@ -886,20 +1107,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-gangguan-sirkulasi-spontan",
   "kode": "D.0010",
   "nama": "Risiko Gangguan Sirkulasi Spontan",
-  "definisi": "Risiko mengalami ketidakmampuan untuk mempertahankan sirkulasi yang adekuat untuk menunjang kehidupan",
+  "definisi": "Risiko gangguan sirkulasi spontan didefinisikan sebagai risiko mengalami ketidakmampuan untuk mempertahankan sirkulasi yang adekuat",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "sirkulasi",
     "jantung",
     "nadi",
     "tekanan darah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kekurangan volume cairan",
     "Hipoksia",
     "Hipotermia",
@@ -912,6 +1129,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trombosis Jantung",
     "Trombosis Paru (Emboli Paru)"
   ],
+  "sumber": "https://perawat.org/risiko-gangguan-sirkulasi-spontan/",
   "slki": {
     "kode": "L.02015",
     "nama": "Sirkulasi spontan meningkat",
@@ -961,7 +1179,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Kolaborasi pemberian antianginal (mis: nitrogliserin, beta blocker, calcium channel blocker)",
           "Kolaborasi pemberian morfin, jika perlu",
           "Kolaborasi pemberian inotropic, jika perlu",
-          "Kolaborasi pemberian  obat untuk mencegah manuver Valsava (mis: pelunak tinja, antiemetik)",
+          "Kolaborasi pemberian obat untuk mencegah manuver Valsava (mis: pelunak tinja, antiemetik)",
           "Kolaborasi pencegahan trombus dengan antikoagulan, jika perlu",
           "Kolaborasi pemeriksaan x-ray dada, jika perlu"
         ]
@@ -1002,24 +1220,21 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Penurunan Curah Jantung",
   "definisi": "Risiko mengalami pemompaan jantung yang tidak adekuat untuk memenuhi kebutuhan metabolisme tubuh",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "jantung",
     "curah jantung",
     "gagal jantung",
     "palpitasi"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Perubahan afterload",
     "Perubahan frekuensi jantung",
     "Perubahan irama jantung",
     "Perubahan kontraktilitas",
     "Perubahan preload"
   ],
+  "sumber": "https://perawat.org/risiko-penurunan-curah-jantung/",
   "slki": {
     "kode": "L.02008",
     "nama": "Curah jantung meningkat",
@@ -1072,8 +1287,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
           "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
           "Berikan dukungan emosional dan spiritual",
-          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-          "Rujuk ke program rehabilitasi jantung"
+          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
         ],
         "edukasi": [
           "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -1083,7 +1297,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
         ],
         "kolaborasi": [
-          "Kolaborasi pemberian antiaritmia, jika perlu"
+          "Kolaborasi pemberian antiaritmia, jika perlu",
+          "Rujuk ke program rehabilitasi jantung"
         ]
       }
     },
@@ -1133,20 +1348,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-perdarahan",
   "kode": "D.0012",
   "nama": "Risiko Perdarahan",
-  "definisi": "Berisiko mengalami kehilangan darah baik internal maupun eksternal",
+  "definisi": "Risiko perdarahan adalah diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami kehilangan darah baik internal maupun eksternal",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perdarahan",
     "darah",
     "hemoragi",
     "Hb"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Aneurisma",
     "Gangguan gastrointestinal (misalnya ulkus lambung, polip, varises)",
     "Gangguan fungsi hati (misalnya sirosis hepatis)",
@@ -1159,6 +1370,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurang terpapar informasi tentang pencegahan perdarahan",
     "Proses keganasan"
   ],
+  "sumber": "https://perawat.org/risiko-perdarahan/",
   "slki": {
     "kode": "L.02017",
     "nama": "Tingkat perdarahan menurun",
@@ -1211,20 +1423,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-perfusi-gastrointestinal-tidak-efektif",
   "kode": "D.0013",
   "nama": "Risiko Perfusi Gastrointestinal Tidak Efektif",
-  "definisi": "Berisiko mengalami penurunan sirkulasi gastrointestinal",
+  "definisi": "Risiko perfusi gastrointestinal tidak efektif adalah didefinisikan sebagai berisiko mengalami penurunan sirkulasi gastrointestinal.",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perfusi",
     "pucat",
     "dingin",
     "nadi lemah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Varises gastroesofagus",
     "Aneurisma aorta abdomen",
     "Diabetes melitus",
@@ -1242,6 +1450,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trauma abdomen",
     "Anemia"
   ],
+  "sumber": "https://perawat.org/risiko-perfusi-gastrointestinal-tidak-efektif/",
   "slki": {
     "kode": "L.02010",
     "nama": "Perfusi gastrointestinal meningkat",
@@ -1300,12 +1509,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sepakati lama waktu pemberian konseling",
           "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
           "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan  gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-          "Rujuk pada ahli gizi, jika perlu"
+          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
         ],
         "edukasi": [
           "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
           "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+        ],
+        "kolaborasi": [
+          "Rujuk pada ahli gizi, jika perlu"
         ]
       }
     }
@@ -1318,18 +1529,14 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Perfusi Miokard Tidak Efektif",
   "definisi": "Berisiko mengalami penurunan sirkulasi arteri koroner yang dapat mengganggu metabolisme miokard",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perfusi",
     "pucat",
     "dingin",
     "nadi lemah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Hipertensi",
     "Hiperlipidemia",
     "Hiperglikemia",
@@ -1345,6 +1552,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Riwayat penyakit kardiovaskuler pada keluarga",
     "Kurang terpapar informasi tentang faktor risiko yang dapat diubah (misalnya merokok, gaya hidup kurang gerak, obesitas)"
   ],
+  "sumber": "https://perawat.org/risiko-perfusi-miokard-tidak-efektif/",
   "slki": {
     "kode": "L.02011",
     "nama": "Perfusi miokard meningkat",
@@ -1369,8 +1577,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor keluhan nyeri dada (intensitas, lokasi, faktor pencetus, dan faktor Pereda)",
           "Monitor respon hemodinamik akibat aritmia",
           "Monitor saturasi oksigen",
-          "Monitor kadar elektrolit",
-          "Periksa interval QT sebelum dan sesudah pemberian obat yang dapat memperpanjang interval QT"
+          "Monitor kadar elektrolit"
         ],
         "terapeutik": [
           "Berikan lingkungan yang tenang",
@@ -1378,6 +1585,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pasang akses intravena",
           "Pasang monitor jantung",
           "Rekam EKG 12 sadapan",
+          "Periksa interval QT sebelum dan sesudah pemberian obat yang dapat memperpanjang interval QT",
           "Lakukan maneuver valsava",
           "Lakukan masase karotis unilateral",
           "Berikan oksigen, sesuai indikasi",
@@ -1482,8 +1690,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
           "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
           "Berikan dukungan emosional dan spiritual",
-          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-          "Rujuk ke program rehabilitasi jantung"
+          "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
         ],
         "edukasi": [
           "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -1493,7 +1700,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
         ],
         "kolaborasi": [
-          "Kolaborasi pemberian antiaritmia, jika perlu"
+          "Kolaborasi pemberian antiaritmia, jika perlu",
+          "Rujuk ke program rehabilitasi jantung"
         ]
       }
     }
@@ -1506,18 +1714,14 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Perfusi Perifer Tidak Efektif",
   "definisi": "Berisiko mengalami penurunan sirkulasi darah pada level kapiler yang dapat mengganggu metabolisme tubuh",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perfusi",
     "pucat",
     "dingin",
     "nadi lemah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Hiperglikemia",
     "Gaya hidup kurang gerak",
     "Hipertensi",
@@ -1526,6 +1730,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trauma",
     "Kurang terpapat informasi tentang faktor pemberat (misalnya merokok, gaya hidup kurang gerak, obesitas, imobilitas)"
   ],
+  "sumber": "https://perawat.org/risiko-perfusi-perifer-tidak-efektif/",
   "slki": {
     "kode": "L.02011",
     "nama": "Perfusi perifer meningkat",
@@ -1608,20 +1813,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-perfusi-renal-tidak-efektif",
   "kode": "D.0016",
   "nama": "Risiko Perfusi Renal Tidak Efektif",
-  "definisi": "Berisiko mengalami penurunan sirkulasi darah ke ginjal",
+  "definisi": "Risiko perfusi renal tidak efektif didefinisikan sebagai berisiko mengalami penurunan sirkulasi darah ke ginjal.",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perfusi",
     "pucat",
     "dingin",
     "nadi lemah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kekurangan volume cairan",
     "Embolisme vaskuler",
     "Vaskulitis",
@@ -1643,6 +1844,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Merokok",
     "Penyalahgunaan zat"
   ],
+  "sumber": "https://perawat.org/risiko-perfusi-renal-tidak-efektif/",
   "slki": {
     "kode": "L.02012",
     "nama": "Perfusi renal meningkat",
@@ -1727,20 +1929,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-perfusi-serebral-tidak-efektif",
   "kode": "D.0017",
   "nama": "Risiko Perfusi Serebral Tidak Efektif",
-  "definisi": "Berisiko mengalami penurunan sirkulasi darah ke otak",
+  "definisi": "Risiko perfusi serebral tidak efektif didefinisikan sebagai berisiko mengalami penurunan sirkulasi darah ke otak.",
   "kategori": "Sirkulasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perfusi",
     "pucat",
     "dingin",
     "nadi lemah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Keabnormalan masa protrombin dan/atau masa protrombin parsial",
     "Penurunan kinerja ventrikel kiri",
     "Aterosklerosis aorta",
@@ -1767,6 +1965,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Terapi trombolitik",
     "Penyalahgunaan zat"
   ],
+  "sumber": "https://perawat.org/risiko-perfusi-serebral-tidak-efektif/",
   "slki": {
     "kode": "L.02014",
     "nama": "Perfusi serebral meningkat",
@@ -1857,7 +2056,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "IMT > 25 kg/m² (pada dewasa)",
       "Berat dan panjang badan lebih dari presentil 95 (pada anak < 2 tahun)",
@@ -1879,6 +2078,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
     "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
   ],
+  "sumber": "https://perawat.org/berat-badan-lebih/",
   "slki": {
     "kode": "L.03018",
     "nama": "Berat badan membaik",
@@ -1903,12 +2103,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sepakati lama waktu pemberian konseling",
           "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
           "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan  gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-          "Rujuk pada ahli gizi, jika perlu"
+          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
         ],
         "edukasi": [
           "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
           "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+        ],
+        "kolaborasi": [
+          "Rujuk pada ahli gizi, jika perlu"
         ]
       }
     },
@@ -1920,7 +2122,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi kondisi Kesehatan pasien yang dapat mempengaruhi berat badan"
         ],
         "terapeutik": [
-          "Hitung berat badan ideal pasien (LIHAT: kalkulator berat badan ideal)",
+          "Hitung berat badan ideal pasien (lihat kalkulator berat badan ideal)",
           "Hitung persentase lemak dan otot pasien",
           "Fasilitasi menentukan target berat badan yang realistis"
         ],
@@ -1953,10 +2155,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi dalam menjadwalkan periode regular Latihan rutin mingguan",
           "Fasilitasi dalam mempertahankan kemajuan program Latihan",
           "Lakukan aktivitas olahraga Bersama pasien, jika perlu",
+          "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
           "Berikan umpan balik positif terhadap segala upaya yang dijalankan pasien"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
           "Jelaskan manfaat Kesehatan dan efek fisiologis olahraga",
           "Jelaskan jenis Latihan yang sesuai dengan kondisi Kesehatan",
           "Jelaskan frekuensi, durasi, dan intensitas program Latihan yang diinginkan",
@@ -1976,7 +2178,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "defisit-nutrisi",
   "kode": "D.0019",
   "nama": "Defisit Nutrisi",
-  "definisi": "Asupan nutrisi tidak cukup untuk memenuhi kebutuhan metabolisme",
+  "definisi": "Defisit nutrisi merupakan diagnosis keperawatan yang didefinisikan sebagai asupan nutrisi tidak cukup untuk memenuhi kebutuhan metabolisme. ",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -1986,7 +2188,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "gizi"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Berat badan menurun minimal 10% dibawah rentang ideal."
     ]
@@ -1999,6 +2201,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Faktor ekonomi (mis: finansial tidak mencukupi)",
     "Faktor psikologis (mis:  stres, keengganan untuk makan)"
   ],
+  "sumber": "https://perawat.org/defisit-nutrisi/",
   "slki": {
     "kode": "L.03030",
     "nama": "Status nutrisi membaik",
@@ -2025,7 +2228,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Lakukan oral hygiene sebelum makan, jika perlu",
-          "Fasilitasi menentukan pedoman diet (mis: piramida  makanan)",
+          "Fasilitasi menentukan pedoman diet (mis: piramida makanan)",
           "Sajikan makanan secara menarik dan suhu yang sesuai",
           "Berikan makanan tinggi serat untuk mencegah konstipasi",
           "Berikan makanan tinggi kalori dan tinggi protein",
@@ -2038,7 +2241,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "kolaborasi": [
           "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-          "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+          "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
         ]
       }
     },
@@ -2073,7 +2276,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "diare",
   "kode": "D.0020",
   "nama": "Diare",
-  "definisi": "Pengeluaran feses yang sering, lunak, dan tidak berbentuk",
+  "definisi": "Diare adalah diagnosis keperawatan yang didefinisikan sebagai pengeluaran feses yang sering, lunak, dan tidak berbentuk.",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -2082,7 +2285,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "BAB"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Defekasi lebih dari tiga kali dalam 24 jam",
       "Feses lembek atau cair"
@@ -2103,6 +2306,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan air dan makanan",
     "Bakteri pada air"
   ],
+  "sumber": "https://perawat.org/diare/",
   "slki": {
     "kode": "L.04033",
     "nama": "Eliminasi fekal membaik",
@@ -2150,7 +2354,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03101",
+      "kode": "I.03121",
       "nama": "Pemantauan Cairan",
       "tindakan": {
         "observasi": [
@@ -2170,11 +2374,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -2185,7 +2389,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "disfungsi-motilitas-gastrointestinal",
   "kode": "D.0021",
   "nama": "Disfungsi Motilitas Gastrointestinal",
-  "definisi": "Peningkatan, penurunan, tidak efektif atau kurangnya aktivitas peristaltik gastrointestinal",
+  "definisi": "Disfungsi motilitas gastrointestinal adalah peningkatan, penurunan, tidak efektif atau kurangnya aktivitas peristaltik gastrointestinal.",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -2214,6 +2418,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Proses penuaan",
     "Kecemasan"
   ],
+  "sumber": "https://perawat.org/disfungsi-motilitas-gastrointestinal/",
   "slki": {
     "kode": "L.03023",
     "nama": "Motilitas gastrointestinal membaik",
@@ -2260,12 +2465,12 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "kolaborasi": [
           "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-          "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+          "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
         ]
       }
     },
     {
-      "kode": "I.01018",
+      "kode": "I.14551",
       "nama": "Pengontrolan Infeksi",
       "tindakan": {
         "observasi": [
@@ -2320,6 +2525,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan aliran balik vena",
     "Efek agen farmakologis (mis: kortikosteroid, chlorpropamide, tolbutamide, vincristine, tryptilinescarbamazepine)"
   ],
+  "sumber": "https://perawat.org/hipervolemia/",
   "slki": {
     "kode": "L.03020",
     "nama": "Keseimbangan cairan meningkat",
@@ -2370,7 +2576,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03101",
+      "kode": "I.03121",
       "nama": "Pemantauan Cairan",
       "tindakan": {
         "observasi": [
@@ -2390,11 +2596,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -2414,7 +2620,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "cairan kurang"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Frekuensi nadi meningkat",
       "Nadi teraba lemah",
@@ -2433,6 +2639,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kekurangan intake cairan",
     "Evaporasi"
   ],
+  "sumber": "https://perawat.org/hipovolemia/",
   "slki": {
     "kode": "L.03028",
     "nama": "Status cairan membaik",
@@ -2480,7 +2687,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03116",
+      "kode": "I.02050",
       "nama": "Manajemen Syok Hipovolemik",
       "tindakan": {
         "observasi": [
@@ -2524,7 +2731,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "bilirubin"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Profil darah abnormal (hemolisis, bilirubin serum total > 2 mg/dL, bilirubin serum total pada rentang risiko tinggi menurut usia pada normogram spesifik waktu)",
       "Membran mukosa kuning",
@@ -2539,6 +2746,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Usia kurang dari 7 hari",
     "Keterlambatan pengeluaran feses (mekonium)"
   ],
+  "sumber": "https://perawat.org/ikterik-neonatus/",
   "slki": {
     "kode": "L.14125",
     "nama": "Integritas kulit dan jaringan meningkat",
@@ -2553,10 +2761,10 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Fototerapi Neonatus",
       "tindakan": {
         "observasi": [
-          "Monitor ikterik pada sklera dan kulit  bayi",
+          "Monitor ikterik pada sklera dan kulit bayi",
           "Identifikasi kebutuhan cairan sesuai dengan usia gestasi dan berat badan",
           "Monitor suhu dan tanda vital setiap 4 jam sekali",
-          "Monitor efek samping fototerapi (mis: hipertermi, diare, rush pada kulit, penurunan berat badan lebih dari  8 – 10%"
+          "Monitor efek samping fototerapi (mis: hipertermi, diare, rush pada kulit, penurunan berat badan lebih dari 8 – 10%"
         ],
         "terapeutik": [
           "Siapkan lampu fototerapi dan incubator atau kotak bayi",
@@ -2607,9 +2815,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "kesiapan-peningkatan-keseimbangan-cairan",
   "kode": "D.0025",
   "nama": "Kesiapan Peningkatan Keseimbangan Cairan",
-  "definisi": "Pola ekuilibrium antara volume cairan dan komposisi kimia cairan tubuh yang cukup untuk memenuhi kebutuhan fisik dan dapat ditingkatkan",
+  "definisi": "Keseimbangan volume dan komposisi kimia cairan tubuh yang mencukupi kebutuhan fisik serta masih dapat ditingkatkan.",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "cairan",
     "hidrasi",
@@ -2617,7 +2825,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "edema"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Mengekspresikan keinginan untuk meningkatkan cairan"
+    ],
     "objektif": [
       "Membran mukosa lembab",
       "Asupan makanan dan cairan adekuat untuk kebutuhan harian",
@@ -2625,7 +2835,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Tidak ada tanda edema atau dehidrasi"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-keseimbangan-cairan/",
   "slki": {
     "kode": "L.03020",
     "nama": "Keseimbangan cairan meningkat",
@@ -2666,7 +2876,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03101",
+      "kode": "I.03121",
       "nama": "Pemantauan Cairan",
       "tindakan": {
         "observasi": [
@@ -2686,11 +2896,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -2701,9 +2911,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "kesiapan-peningkatan-nutrisi",
   "kode": "D.0026",
   "nama": "Kesiapan Peningkatan Nutrisi",
-  "definisi": "Pola asupan nutrisi yang cukup untuk memenuhi kebutuhan metabolisme dan dapat ditingkatkan",
+  "definisi": "Kesiapan peningkatan nutrisi adalah pola asupan nutrisi yang cukup untuk memenuhi kebutuhan metabolisme dan dapat ditingkatkan.",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "nutrisi",
     "makan",
@@ -2711,10 +2921,14 @@ export const allDiagnosesData: Diagnosis[] = [
     "gizi"
   ],
   "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
+    "subjektif": [
+      "Mengekspresikan keinginan untuk meningkatkan nutrisi"
+    ],
+    "objektif": [
+      "Makan teratur dan adekuat"
+    ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-nutrisi/",
   "slki": {
     "kode": "L.03030",
     "nama": "Status nutrisi membaik",
@@ -2736,16 +2950,16 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Persiapkan materi dan media seperti jenis-jenis nutrisi, tabel makanan penukar, cara mengelola, cara menakar makanan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-          "Berikan kesempatan untuk bertanya",
-          "Demonstrasikan cara membersihkan mulut",
-          "Demonstrasikan cara mengatur posisi saat makan"
+          "Berikan kesempatan untuk bertanya"
         ],
         "edukasi": [
           "Jelaskan kepada pasien dan keluarga alergi makanan, makanan yang harus di hindari, kebutuhan jumlah kalori, jenis makanan yang dibutuhkan pasien",
           "Ajarkan cara melaksanakan diet sesuai program (mis: makanan tinggi protein, rendah garam, rendah kalori)",
           "Jelaskan hal-hal yang dilakukan sebelum memberikan makan (mis: perawatan mulut, penggunaan gigi palsu, obat-obat yang harus diberikan sebelum makan)",
-          "Ajarkan pasien/keluarga memonitor asupan kalori dan  makanan (mis: menggunakan buku harian)",
-          "Ajarkan pasien dan keluarga memantau kondisi kekurangan  nutrisi",
+          "Demonstrasikan cara membersihkan mulut",
+          "Demonstrasikan cara mengatur posisi saat makan",
+          "Ajarkan pasien/keluarga memonitor asupan kalori dan makanan (mis: menggunakan buku harian)",
+          "Ajarkan pasien dan keluarga memantau kondisi kekurangan nutrisi",
           "Anjurkan mendemonstrasikan cara memberi makan, menghitung kalori, menyiapkan makanan sesuai program diet"
         ]
       }
@@ -2764,12 +2978,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sepakati lama waktu pemberian konseling",
           "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
           "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-          "Rujuk pada ahli gizi, jika perlu"
+          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
         ],
         "edukasi": [
           "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
           "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+        ],
+        "kolaborasi": [
+          "Rujuk pada ahli gizi, jika perlu"
         ]
       }
     }
@@ -2780,7 +2996,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "ketidakstabilan-kadar-glukosa-darah",
   "kode": "D.0027",
   "nama": "Ketidakstabilan Kadar Glukosa Darah",
-  "definisi": "Variasi kadar glukosa darah naik atau turun dari rentang normal",
+  "definisi": "Ketidakstabilan kadar glukosa darah adalah variasi kadar glukosa darah naik atau turun dari rentang normal.",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -2790,14 +3006,36 @@ export const allDiagnosesData: Diagnosis[] = [
   ],
   "tandaGejala": {
     "subjektif": [
-      "Lelah atau lesu"
+      "Lelah atau lesu",
+      "Mengantuk",
+      "Pusing"
     ],
     "objektif": [
       "Kadar glukosa dalam darah/urin tinggi",
-      "Mengantuk",
-      "Pusing",
       "Gangguan koordinasi",
       "Kadar glukosa dalam darah/urin rendah"
+    ],
+    "kelompok": [
+      {
+        "nama": "Hiperglikemia",
+        "subjektif": [
+          "Lelah atau lesu"
+        ],
+        "objektif": [
+          "Kadar glukosa dalam darah/urin tinggi"
+        ]
+      },
+      {
+        "nama": "Hipoglikemia",
+        "subjektif": [
+          "Mengantuk",
+          "Pusing"
+        ],
+        "objektif": [
+          "Gangguan koordinasi",
+          "Kadar glukosa dalam darah/urin rendah"
+        ]
+      }
     ]
   },
   "faktorTerkait": [
@@ -2814,6 +3052,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "TIndakan pembedahan neoplasma",
     "Gangguan metabolik bawaan (mis. gangguan penyimpanan lisosomal, galaktosemia, gangguan penyimpanan glikogen)"
   ],
+  "sumber": "https://perawat.org/ketidakstabilan-kadar-glukosa-darah/",
   "slki": {
     "kode": "L.03022",
     "nama": "Kestabilan kadar glukosa darah meningkat",
@@ -2859,7 +3098,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03115",
+      "kode": "I.03113",
       "nama": "Manajemen Hipoglikemia",
       "tindakan": {
         "observasi": [
@@ -2898,7 +3137,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Menyusui Efektif",
   "definisi": "Pemberian ASI secara langsung dari payudara kepada bayi dan anak yang dapat memenuhi kebutuhan nutrisi",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "menyusui",
     "ASI",
@@ -2906,7 +3145,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "bayi"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Ibu merasa percaya diri selama proses menyusui"
+    ],
     "objektif": [
       "Bayi melekat pada payudara ibu dengan benar",
       "Ibu mampu memposisikan bayi dengan benar",
@@ -2917,7 +3158,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Puting tidak lecet setelah minggu kedua"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/menyusui-efektif/",
   "slki": {
     "kode": "L.03029",
     "nama": "Status menyusui membaik",
@@ -2966,10 +3207,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi ibu untuk rawat gabung atau rooming in",
           "Gunakan sendok dan cangkir jika bayi belum bisa menyusu",
           "Dukung ibu menyusui dengan mendampingi ibu selama kegiatan menyusui berlangsung",
+          "Diskusikan dengan keluarga tentang ASI eksklusif",
           "Siapkan kelas menyusui pada masa prenatal minimal 2 kali dan periode pascapartum minimal 3 kali"
         ],
         "edukasi": [
-          "Diskusikan dengan keluarga tentang ASI eksklusif",
           "Jelaskan manfaat menyusui bagi ibu dan bayi",
           "Jelaskan pentingnya menyusui di malam hari untuk mempertahankan dan meningkatkan produksi ASI",
           "Jelaskan tanda-tanda bayi cukup ASI (mis: berat badan meningkat, BAK lebih dari 10 kali/hari, warna urine tidak pekat)",
@@ -2992,13 +3233,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi ibu saat melakukan IMD (inisiasi menyusu dini)",
           "Fasilitasi ibu untuk rawat gabung atau rooming in",
           "Gunakan sendok dan cangkir jika bayi belum bisa menyusu",
-          "Damping ibu selama kegiatan menyusui berlangsung",
-          "Adakan kelas edukasi tentang manfaat dan posisi menyusui pada masa prenatal dan periode post partum"
+          "Damping ibu selama kegiatan menyusui berlangsung"
         ],
         "edukasi": [
           "Jelaskan pentingnya menyusui sampai 2 tahun",
           "Jelaskan manfaat rawat gabung (rooming in)",
           "Anjurkan ibu menyusui minimal 2 kali selama hamil, dan setelah melahirkan 3-4 kali",
+          "Adakan kelas edukasi tentang manfaat dan posisi menyusui pada masa prenatal dan periode post partum",
           "Anjurkan ibu menjaga produksi ASI dengan memerah ASI",
           "Anjurkan ibu untuk memberikan nutrisi kepada bayi hanya dengan ASI eksklusif selama 6 bulan dan dilanjurkan sampai 2 tahun",
           "Anjurkan ibu memberikan makanan pendamping ASI setelah 6 bulan",
@@ -3013,7 +3254,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "menyusui-tidak-efektif",
   "kode": "D.0029",
   "nama": "Menyusui Tidak Efektif",
-  "definisi": "Kondisi dimana ibu dan bayi mengalami ketidakpuasan atau kesukaran pada proses menyusui",
+  "definisi": "Menyusui tidak efektif merupakan kondisi dimana ibu dan bayi mengalami ketidakpuasan atau kesukaran pada proses menyusui.",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -3048,6 +3289,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurangnya dukungan keluarga",
     "Faktor budaya"
   ],
+  "sumber": "https://perawat.org/menyusui-tidak-efektif/",
   "slki": {
     "kode": "L.03029",
     "nama": "Status menyusui membaik",
@@ -3079,10 +3321,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan untuk bertanya",
           "Dukung ibu meningkatkan kepercayaan diri dalam menyusui",
-          "Berikan konseling menyusui"
+          "Libatkan sistem pendukung: suami, keluarga, tenaga Kesehatan, dan masyarakat"
         ],
         "edukasi": [
-          "Libatkan sistem pendukung: suami, keluarga, tenaga Kesehatan, dan masyarakat",
+          "Berikan konseling menyusui",
           "Jelaskan manfaat menyusui bagi ibu dan bayi",
           "Ajarkan 4 posisi menyusui dan perlekatan (latch on) dengan benar",
           "Ajarkan perawatan payudara antepartum dengan mengkompres dengan kapas yang telah diberikan minyak kelapa",
@@ -3115,7 +3357,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "obesitas",
   "kode": "D.0030",
   "nama": "Obesitas",
-  "definisi": "Akumulasi lemak berlebih yang tidak sesuai dengan usia dan jenis kelamin, serta melampaui kondisi berat badan lebih",
+  "definisi": "Obesitas merupakan diagnosis keperawatan yang didefinisikan sebagai akumulasi lemak berlebih yang tidak sesuai dengan usia dan jenis kelamin",
   "kategori": "Nutrisi/Cairan",
   "tipe": "Aktual",
   "keluhan": [
@@ -3124,7 +3366,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "berat badan"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "IMT > 27 kg/m² (pada dewasa)",
       "IMT lebih dari presentil 95 untuk usia dan jenis kelamin (pada anak)"
@@ -3145,6 +3387,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
     "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
   ],
+  "sumber": "https://perawat.org/obesitas/",
   "slki": {
     "kode": "L.03018",
     "nama": "Berat badan membaik",
@@ -3164,7 +3407,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Sediakan materi dan media edukasi",
-          "Jadwalkan Pendidikan  Kesehatan sesuai kesepakatan",
+          "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Beri kesempatan pada keluarga untuk bertanya"
         ],
         "edukasi": [
@@ -3203,15 +3446,11 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-berat-badan-lebih",
   "kode": "D.0031",
   "nama": "Risiko Berat Badan Lebih",
-  "definisi": "Berisiko mengalami akumulasi lemak berlebih atau abnormal yang tidak sesuai dengan usia dan jenis kelamin",
+  "definisi": "Risiko Berat badan lebih adalah diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami akumulasi lemak berlebih atau abnormal",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kurang aktivitas fisik harian",
     "Kelebihan konsumsi gula",
     "Gangguan kebiasaan makan",
@@ -3226,6 +3465,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
     "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
   ],
+  "sumber": "https://perawat.org/risiko-berat-badan-lebih/",
   "slki": {
     "kode": "L.03018",
     "nama": "Berat badan membaik",
@@ -3251,9 +3491,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Persiapkan materi dan media dan alat peraga",
           "Jadwalkan waktu yang tepat untuk memberikan Pendidikan Kesehatan",
           "Berikan kesempatan pasien dan keluarga bertanya",
-          "Sediakan rencana makan tertulis, jika perlu",
-          "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu",
-          "Rujuk ke ahli  gizi dan sertakan keluarga, jika perlu"
+          "Sediakan rencana makan tertulis, jika perlu"
         ],
         "edukasi": [
           "Jelaskan tujuan kepatuhan diet terhadap Kesehatan",
@@ -3263,7 +3501,11 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengganti bahan makanan sesuai dengan diet yang diprogramkan",
           "Anjurkan melakukan olahraga sesuai toleransi",
           "Ajarkan cara membaca label dan memilih makanan yang sesuai",
-          "Ajarkan cara merencanakan makanan yang sesuai program"
+          "Ajarkan cara merencanakan makanan yang sesuai program",
+          "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli gizi dan sertakan keluarga, jika perlu"
         ]
       }
     },
@@ -3281,12 +3523,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sepakati lama waktu pemberian konseling",
           "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
           "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-          "Rujuk pada ahli gizi, jika perlu"
+          "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
         ],
         "edukasi": [
           "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
           "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+        ],
+        "kolaborasi": [
+          "Rujuk pada ahli gizi, jika perlu"
         ]
       }
     }
@@ -3299,18 +3543,14 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Defisit Nutrisi",
   "definisi": "Berisiko mengalami asupan nutrisi tidak cukup untuk memenuhi kebutuhan metabolisme",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "nutrisi",
     "makan",
     "makanan",
     "gizi"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Ketidakmampuan menelan makanan",
     "Ketidakmampuan mencerna makanan",
     "Ketidakmampuan mengabsorbsi nutrien",
@@ -3318,6 +3558,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Faktor ekonomi (mis: finansial tidak mencukupi)",
     "Faktor psikologis (mis:  stres, keengganan untuk makan)"
   ],
+  "sumber": "https://perawat.org/risiko-defisit-nutrisi/",
   "slki": {
     "kode": "L.03030",
     "nama": "Status nutrisi membaik",
@@ -3337,6 +3578,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Timbang berat badan secara rutin",
+          "Diskusikan perilaku makan dan jumlah aktivitas fisik (termasuk olahraga) yang sesuai",
           "Lakukan kontrak perilaku (mis: target berat badan, tanggungjawab perilaku)",
           "Damping ke kamar mandi untuk pengamatan perilaku memuntahkan Kembali makanan",
           "Berikan penguatan positif terhadap keberhasilan target dan perubahan perilaku",
@@ -3344,13 +3586,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Rencanakan program pengobatan untuk perawatan di rumah (mis: medis, konseling)"
         ],
         "edukasi": [
-          "Diskusikan perilaku makan dan jumlah aktivitas fisik (termasuk olahraga) yang sesuai",
           "Anjurkan membuat catatan harian tentang perasaan dan situasi pemicu pengeluaran makanan (mis: pengeluaran yang disengaja, muntah, aktivitas berlebihan)",
           "Ajarkan pengaturan diet yang tepat",
-          "Ajarkan keterampilan koping untuk penyelesaian masalah perilaku  makan"
+          "Ajarkan keterampilan koping untuk penyelesaian masalah perilaku makan"
         ],
         "kolaborasi": [
-          "Kolaborasi dengan ahli  gizi tentang target berat badan, kebutuhan kalori dan pilihan makanan"
+          "Kolaborasi dengan ahli gizi tentang target berat badan, kebutuhan kalori dan pilihan makanan"
         ]
       }
     },
@@ -3396,18 +3637,14 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Disfungsi Motilitas Gastrointestinal",
   "definisi": "Berisiko mengalami peningkatan, penurunan, tidak efektifnya aktivitas peristaltik gastrointestinal",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "gastrointestinal",
     "mual",
     "muntah",
     "bising usus"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Pembedahan abdomen",
     "Penurunan sirkulasi gastrointestinal",
     "Intoleransi makanan",
@@ -3422,6 +3659,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Stress",
     "Kurangnya sanitasi pada persiapan makanan"
   ],
+  "sumber": "https://perawat.org/risiko-disfungsi-motilitas-gastrointestinal/",
   "slki": {
     "kode": "L.03023",
     "nama": "Motilitas gastrointestinal membaik",
@@ -3454,9 +3692,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Persiapkan materi dan media dan alat peraga",
           "Jadwalkan waktu yang tepat untuk memberikan Pendidikan Kesehatan",
           "Berikan kesempatan pasien dan keluarga bertanya",
-          "Sediakan rencana makan tertulis, jika perlu",
-          "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu",
-          "Rujuk ke ahli  gizi dan sertakan keluarga, jika perlu"
+          "Sediakan rencana makan tertulis, jika perlu"
         ],
         "edukasi": [
           "Jelaskan tujuan kepatuhan diet terhadap Kesehatan",
@@ -3466,12 +3702,16 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengganti bahan makanan sesuai dengan diet yang diprogramkan",
           "Anjurkan melakukan olahraga sesuai toleransi",
           "Ajarkan cara membaca label dan memilih makanan yang sesuai",
-          "Ajarkan cara merencanakan makanan yang sesuai program"
+          "Ajarkan cara merencanakan makanan yang sesuai program",
+          "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli gizi dan sertakan keluarga, jika perlu"
         ]
       }
     },
     {
-      "kode": "I.01018",
+      "kode": "I.14551",
       "nama": "Pengontrolan Infeksi",
       "tindakan": {
         "observasi": [
@@ -3500,17 +3740,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Hipovolemia",
   "definisi": "Berisiko mengalami penurunan volume cairan intravaskular, interstitial, dan/atau intraselular",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "hipovolemia",
     "dehidrasi",
     "cairan kurang"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kehilangan cairan secara aktif",
     "Gangguan absorpsi cairan",
     "Usia lanjut",
@@ -3521,6 +3757,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kekurangan intake cairan",
     "Efek agen farmakologis"
   ],
+  "sumber": "https://perawat.org/risiko-hipovolemia/",
   "slki": {
     "kode": "L.03028",
     "nama": "Status cairan membaik",
@@ -3588,11 +3825,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -3605,17 +3842,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Ikterik Neonatus",
   "definisi": "Berisiko mengalami kulit dan membran mukosa neonatus menguning setelah 24 jam kelahiran akibat bilirubin tidak terkonjugasi masuk ke dalam sirkulasi",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "ikterik",
     "kuning",
     "bilirubin"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Penurunan berat badan abnormal ( > 7 – 8% pada bayi baru lahir yang menyusu ASI, > 15% pada bayi cukup bulan)",
     "Pola makan tidak ditetapkan dengan baik",
     "Kesulitan transisi ke kehidupan ekstra uterin",
@@ -3623,6 +3856,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Keterlambatan pengeluaran feses (mekonium)",
     "Prematuritas (< 37 minggu)"
   ],
+  "sumber": "https://perawat.org/risiko-ikterik-neonatus/",
   "slki": {
     "kode": "L.14125",
     "nama": "Integritas kulit dan jaringan meningkat",
@@ -3694,18 +3928,14 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Ketidakseimbangan Cairan",
   "definisi": "Berisiko mengalami penurunan, peningkatan, atau percepatan perpindahan cairan dari intravaskuler, interstitial, atau intraseluler",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "cairan",
     "hidrasi",
     "dehidrasi",
     "edema"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Prosedur pembedahan mayor",
     "Trauma/perdarahan",
     "Luka bakar",
@@ -3716,6 +3946,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penyakit ginjal dan kelenjar",
     "Disfungsi intestinal"
   ],
+  "sumber": "https://perawat.org/risiko-ketidakseimbangan-cairan/",
   "slki": {
     "kode": "L.03020",
     "nama": "Keseimbangan cairan meningkat",
@@ -3776,11 +4007,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -3793,13 +4024,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Ketidakseimbangan Elektrolit",
   "definisi": "Berisiko mengalami perubahan kadar serum elektrolit",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Ketidakseimbangan cairan (mis: dehidrasi dan intoksikasi air)",
     "Kelebihan volume cairan",
     "Gangguan mekanisme regulasi (mis: diabetes)",
@@ -3809,6 +4036,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Disfungsi ginjal",
     "Disfungsi regulasi endokrin"
   ],
+  "sumber": "https://perawat.org/risiko-ketidakseimbangan-elektrolit/",
   "slki": {
     "kode": "L.03021",
     "nama": "Keseimbangan elektrolit meningkat",
@@ -3854,19 +4082,15 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-ketidakstabilan-kadar-glukosa-darah",
   "kode": "D.0038",
   "nama": "Risiko Ketidakstabilan Kadar Glukosa Darah",
-  "definisi": "Risiko terhadap variasi kadar glukosa darah naik atau turun dari rentang normal",
+  "definisi": "Risiko ketidakstabilan kadar glukosa darah merupakan diagnosis keperawatan yang didefinisikan sebagai risiko terhadap variasi kadar glukosa",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "glukosa",
     "gula darah",
     "diabetes"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kurang terpapar informasi tentang manajemen diabetes",
     "Ketidaktepatan pemantauan glukosa darah",
     "Kurang patuh pada rencana manajemen diabetes",
@@ -3877,6 +4101,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penambahan berat badan",
     "Kurang dapat menerima diagnosis"
   ],
+  "sumber": "https://perawat.org/risiko-ketidakstabilan-kadar-glukosa-darah/",
   "slki": {
     "kode": "L.03022",
     "nama": "Kestabilan kadar glukosa darah meningkat",
@@ -3912,7 +4137,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan monitor kadar glukosa darah secara mandiri",
           "Anjurkan kepatuhan terhadap diet dan olahraga",
           "Ajarkan indikasi dan pentingnya pengujian keton urin, jika perlu",
-          "Ajarkan pengelolaan diabetes (mis: penggunaan insulin, obat oral, monitor asupan cairan, penggantian karbohidrat, dan bantuan professional  kesehatan"
+          "Ajarkan pengelolaan diabetes (mis: penggunaan insulin, obat oral, monitor asupan cairan, penggantian karbohidrat, dan bantuan professional kesehatan"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian insulin, jika perlu",
@@ -3922,7 +4147,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.03115",
+      "kode": "I.03113",
       "nama": "Manajemen Hipoglikemia",
       "tindakan": {
         "observasi": [
@@ -3959,15 +4184,11 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-syok",
   "kode": "D.0039",
   "nama": "Risiko Syok",
-  "definisi": "Berisiko mengalami ketidakcukupan aliran darah ke jaringan tubuh, yang dapat mengakibatkan disfungsi seluler yang mengancam jiwa",
+  "definisi": "Risiko syok merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami ketidakcukupan aliran darah ke jaringan tubuh",
   "kategori": "Nutrisi/Cairan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Hipoksemia",
     "Hipoksia",
     "Hipotensi",
@@ -3975,6 +4196,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Sepsis",
     "Sindrom respons inflamasi sistemik (systemic inflammatory response syndrome/SIRS)"
   ],
+  "sumber": "https://perawat.org/risiko-syok/",
   "slki": {
     "kode": "L.03032",
     "nama": "Tingkat syok menurun",
@@ -4047,11 +4269,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-          "Dokumentasikan hasil pemantauan",
           "Dokumentasikan hasil pemantauan"
         ],
         "edukasi": [
-          "Jelaskan tujuan dan prosedur pemantauan"
+          "Jelaskan tujuan dan prosedur pemantauan",
+          "Dokumentasikan hasil pemantauan"
         ]
       }
     }
@@ -4062,7 +4284,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-eliminasi-urin",
   "kode": "D.0040",
   "nama": "Gangguan Eliminasi Urin",
-  "definisi": "Gangguan pada eliminasi urin",
+  "definisi": "Gangguan eliminasi urin merupakan diagnosis keperawatan yang didefinisikan sebagai disfungsi eliminasi urin.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4097,6 +4319,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Outlet kandung kemih tidak lengkap (mis. anomali saluran kemih kongenital)",
     "Imaturitas (pada anak usia < 3 tahun)"
   ],
+  "sumber": "https://perawat.org/gangguan-eliminasi-urin/",
   "slki": {
     "kode": "L.04034",
     "nama": "Eliminasi urin membaik",
@@ -4165,7 +4388,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.01018",
+      "kode": "I.14551",
       "nama": "Pengontrolan Infeksi",
       "tindakan": {
         "observasi": [
@@ -4192,7 +4415,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-fekal",
   "kode": "D.0041",
   "nama": "Inkontinensia Fekal",
-  "definisi": "Pengeluaran feses yang tidak terkendali",
+  "definisi": "Perubahan pola buang air besar berupa keluarnya feses secara tidak terkendali.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4220,6 +4443,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Diare kronis",
     "Stres berlebihan"
   ],
+  "sumber": "https://perawat.org/inkontinensia-fekal/",
   "slki": {
     "kode": "L.04035",
     "nama": "Kontinensia fekal membaik",
@@ -4238,13 +4462,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor peristaltik usus secara teratur"
         ],
         "terapeutik": [
+          "Anjurkan waktu yang konsisten untuk buang air besar",
           "Berikan privasi, kenyamanan, dan posisi yang meningkatkan proses defekasi",
           "Gunakan enema rendah, jika perlu",
+          "Anjurkan dilatasi rektal digital, jika perlu",
           "Ubah program Latihan eliminasi fekal, jika perlu"
         ],
         "edukasi": [
-          "Anjurkan waktu yang konsisten untuk buang air besar",
-          "Anjurkan dilatasi rektal digital, jika perlu",
           "Anjurkan mengkonsumsi makanan tertentu, sesuai program, atau hasil konsultasi",
           "Anjurkan asupan cairan yang adekuat sesuai kebutuhan",
           "Anjurkan olahraga sesuai toleransi"
@@ -4290,7 +4514,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-berlanjut",
   "kode": "D.0042",
   "nama": "Inkontinensia Urin Berlanjut",
-  "definisi": "Pengeluaran urin yang tidak terkendali yang berlangsung lama",
+  "definisi": "Inkontinensia urin berlanjut merupakan diagnosis keperawatan yang didefinisikan sebagai pengeluaran urin tidak terkendali",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4303,7 +4527,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Keluarnya urin konstan tanpa distensi",
       "Nokturia (kencing malam hari) lebih dari 2 kali sepanjang tidur"
     ],
-    "objektif": []
+    "objektif": null
   },
   "faktorTerkait": [
     "Neuropati arkus refleks",
@@ -4313,6 +4537,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kerusakan medulla spinalis",
     "Kelainan anatomis (mis: fistula)"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-berlanjut/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4367,8 +4592,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4379,6 +4603,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4389,7 +4616,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-berlebih",
   "kode": "D.0043",
   "nama": "Inkontinensia Urin Berlebih",
-  "definisi": "Pengeluaran urin berlebihan yang tidak terkendali",
+  "definisi": "Keluarnya urin tanpa kendali akibat kandung kemih terlalu teregang.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4412,6 +4639,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Obstruksi jalan keluar urin (mis: impaksi fekal, efek agen farmakologis)",
     "Ketidakadekuatan detrusor (mis: pada konsisi stress atau tidak nyaman, deconditioned voiding)"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-berlebih/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4466,8 +4694,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4478,6 +4705,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4488,7 +4718,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-fungsional",
   "kode": "D.0044",
   "nama": "Inkontinensia Urin Fungsional",
-  "definisi": "Pengeluaran urin yang tidak terkendali akibat hambatan fungsional",
+  "definisi": "Keluarnya urin tanpa kendali karena kesulitan mencapai toilet tepat waktu.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4499,9 +4729,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tandaGejala": {
     "subjektif": [
       "Mengompol sebelum mencapai atau selama usaha mencapai toilet"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -4513,6 +4740,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kehilangan sensorik dan motorik (pada geriatri)",
     "Gangguan penglihatan"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-fungsional/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4562,8 +4790,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4574,6 +4801,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4584,7 +4814,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-refleks",
   "kode": "D.0045",
   "nama": "Inkontinensia Urin Refleks",
-  "definisi": "Pengeluaran urin yang tidak terkendali karena refleks spinal",
+  "definisi": "Urin keluar tanpa kendali ketika isi kandung kemih mencapai volume tertentu.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4609,6 +4839,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kerusakan konduksi impuls di atas arkus refleks",
     "Kerusakan jaringan (mis: terapi radiasi)"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-refleks/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4637,7 +4868,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Siapkan pasien: bebaskan pakaian bawah dan posisikan dorsal rekumben (untuk Wanita) dan supine (untuk laki-laki)",
           "Pasang sarung tangan",
           "Bersihkan daerah perineal atau preposium dengan cairan NaCl atau aquades",
-          "Lakukan insersi  kateter urin dengan menerapkan prinsip aseptic",
+          "Lakukan insersi kateter urin dengan menerapkan prinsip aseptic",
           "Sambungkan kateter urin dengan urin bag",
           "Isi balon dengan NaCl 0,9% sesuai anjuran pabrik",
           "Fiksasi selang kateter diatas simpisis atau di paha",
@@ -4663,8 +4894,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4675,6 +4905,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4685,7 +4918,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-stres",
   "kode": "D.0046",
   "nama": "Inkontinensia Urin Stres",
-  "definisi": "Pengeluaran urin yang tidak terkendali saat aktivitas meningkat",
+  "definisi": "Kebocoran urin mendadak yang timbul saat tekanan intraabdomen meningkat karena aktivitas.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4696,9 +4929,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tandaGejala": {
     "subjektif": [
       "Mengeluh keluar urin < 50 ml saat tekanan abdominal meningkat (mis: saat berdiri, bersin, tertawa, berlari, atau mengangkat benda berat)"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -4708,6 +4938,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Peningkatan tekanan intraabdomen",
     "Kelemahan otot pelvis"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-stres/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4760,8 +4991,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4772,6 +5002,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4782,7 +5015,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "inkontinensia-urin-urgensi",
   "kode": "D.0047",
   "nama": "Inkontinensia Urin Urgensi",
-  "definisi": "Pengeluaran urin yang tidak terkendali karena rasa urgensi",
+  "definisi": "Urin keluar tanpa kendali segera setelah timbul dorongan kuat untuk berkemih.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4793,9 +5026,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tandaGejala": {
     "subjektif": [
       "Keinginan berkemih yang kuat disertai dengan inkontinensia"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -4804,6 +5034,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Hiperaktivitas detrusor dengan kerusakan kontraktilitas kandung kemih",
     "Efek agen farmakologis (mis: diuretik)"
   ],
+  "sumber": "https://perawat.org/inkontinensia-urin-urgensi/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -4853,8 +5084,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Bersihkan daerah genital dan kulit sekitar secara rutin",
           "Berikan pujian atas keberhasilan mencegah inkontinensia",
           "Buat jadwal konsumsi obat-obat diuretik",
-          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-          "Rujuk ke ahli inkontinensia, jika perlu"
+          "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
         ],
         "edukasi": [
           "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -4865,6 +5095,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
           "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
           "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli inkontinensia, jika perlu"
         ]
       }
     }
@@ -4877,20 +5110,22 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Eliminasi Urin",
   "definisi": "Pola eliminasi urin yang cukup dan dapat ditingkatkan",
   "kategori": "Eliminasi",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "eliminasi",
     "BAK",
     "BAB"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": [
+      "Mengungkapkan keinginan untuk meningkatkan eliminasi urin"
+    ],
     "objektif": [
       "Jumlah urin normal",
       "Karakteristik urin normal"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-eliminasi-urin/",
   "slki": {
     "kode": "L.04034",
     "nama": "Eliminasi urin membaik",
@@ -4942,7 +5177,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "konstipasi",
   "kode": "D.0049",
   "nama": "Konstipasi",
-  "definisi": "Pengeluaran feses yang keras dan sulit",
+  "definisi": "Frekuensi defekasi menurun, dengan feses kering dan banyak yang sulit dikeluarkan hingga tuntas.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -4980,6 +5215,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kebiasaan menahan dorongan defekasi",
     "Perubahan lingkungan"
   ],
+  "sumber": "https://perawat.org/konstipasi/",
   "slki": {
     "kode": "L.04033",
     "nama": "Eliminasi fekal membaik",
@@ -4998,7 +5234,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Manajemen Eliminasi Fekal",
       "tindakan": {
         "observasi": [
-          "Identifikasi masalah usus dan penggunaan  obat pencahar",
+          "Identifikasi masalah usus dan penggunaan obat pencahar",
           "Identifikasi pengobatan yang berefek pada kondisi gastrointestinal",
           "Monitor buang air besar (mis: warna, frekuensi, konsistensi, volume)",
           "Monitor tanda dan gejala diare, konstipasi, atau impaksi"
@@ -5027,24 +5263,24 @@ export const allDiagnosesData: Diagnosis[] = [
       "tindakan": {
         "observasi": [
           "Periksa tanda dan gejala konstipasi",
-          "Periksa pergerakan usus, karakteristik feses (konsistensi, bentuk, volume,  dan warna)",
+          "Periksa pergerakan usus, karakteristik feses (konsistensi, bentuk, volume, dan warna)",
           "Identifikasi faktor risiko konstipasi (mis: obat-obatan, tirah baring, dan diet rendah serat",
           "Monitor tanda dan gejala rupture usus dan/atau peritonitis"
         ],
         "terapeutik": [
+          "Anjurkan diet tinggi serat",
           "Lakukan masase abdomen, jika perlu",
           "Lakukan evaluasi feses secara manual, jika perlu",
-          "Berikan enema atau irigasi, jika perlu",
-          "Latih buang air besar secara teratur",
-          "Konsultasi dengan tim medis tentang penurunan/peningkatan frekuensi suara usus"
+          "Berikan enema atau irigasi, jika perlu"
         ],
         "edukasi": [
-          "Anjurkan diet tinggi serat",
           "Jelaskan etiologi masalah dan alasan Tindakan",
           "Anjurkan peningkatan asupan cairan, jika tidak ada kontraindikasi",
+          "Latih buang air besar secara teratur",
           "Ajarkan cara mengatasi konstipasi/impaksi"
         ],
         "kolaborasi": [
+          "Konsultasi dengan tim medis tentang penurunan/peningkatan frekuensi suara usus",
           "Kolaborasi penggunaan obat pencahar, jika perlu"
         ]
       }
@@ -5056,7 +5292,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "retensi-urin",
   "kode": "D.0050",
   "nama": "Retensi Urin",
-  "definisi": "Ketidakmampuan mengosongkan kandung kemih",
+  "definisi": "Retensi urin merupakan diagnosis keperawatan yang didefinisikan sebagai pengosongan kandung kemih yang tidak lengkap.",
   "kategori": "Eliminasi",
   "tipe": "Aktual",
   "keluhan": [
@@ -5080,6 +5316,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Disfungsi neurologis (mis: trauma, penyakit saraf)",
     "Efek agen farmakologis (mis: atropine, belladonna, psikotropik, antihistamin, opiate)"
   ],
+  "sumber": "https://perawat.org/retensi-urin/",
   "slki": {
     "kode": "L.04034",
     "nama": "Eliminasi urin membaik",
@@ -5108,7 +5345,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Siapkan pasien: bebaskan pakaian bawah dan posisikan dorsal rekumben (untuk Wanita) dan supine (untuk laki-laki)",
           "Pasang sarung tangan",
           "Bersihkan daerah perineal atau preposium dengan cairan NaCl atau aquades",
-          "Lakukan insersi  kateter urin dengan menerapkan prinsip aseptic",
+          "Lakukan insersi kateter urin dengan menerapkan prinsip aseptic",
           "Sambungkan kateter urin dengan urin bag",
           "Isi balon dengan NaCl 0,9% sesuai anjuran pabrik",
           "Fiksasi selang kateter diatas simpisis atau di paha",
@@ -5130,17 +5367,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Inkontinensia Urin Urgensi",
   "definisi": "Berisiko mengalami pengeluaran urin yang tidak terkendali karena rasa urgensi",
   "kategori": "Eliminasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "inkontinensia",
     "beser",
     "tidak tahan"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Efek samping obat, kopi, dan alkohol",
     "Hiperrefleks destrussor",
     "Gangguan sistem saraf pusat",
@@ -5148,6 +5381,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakefektifan kebiasaan berkemih",
     "Kapasitas kandung kemih kecil"
   ],
+  "sumber": "https://perawat.org/risiko-inkontinensia-urin-urgensi/",
   "slki": {
     "kode": "L.04036",
     "nama": "Kontinensia urin membaik",
@@ -5199,19 +5433,15 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-konstipasi",
   "kode": "D.0052",
   "nama": "Risiko Konstipasi",
-  "definisi": "Berisiko mengalami pengeluaran feses yang keras dan sulit",
+  "definisi": "Risiko konstipasi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami penurunan frekuensi normal defekasi disertai",
   "kategori": "Eliminasi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "konstipasi",
     "sembelit",
     "sulit BAB"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Penurunan motilitas gastrointestinal",
     "Ketidakadekuatan pertumbuhan gigi",
     "Ketidakcukupan diet",
@@ -5231,6 +5461,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kebiasaan menahan dorongan defekasi",
     "Perubahan lingkungan"
   ],
+  "sumber": "https://perawat.org/risiko-konstipasi/",
   "slki": {
     "kode": "L.04033",
     "nama": "Eliminasi fekal membaik",
@@ -5289,9 +5520,6 @@ export const allDiagnosesData: Diagnosis[] = [
     "perilaku"
   ],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Hiperekstensi ekstremitas",
       "Jari-jari meregang atau tangan menggenggam",
@@ -5312,6 +5540,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kelainan genetik",
     "Terpatar teratogenik"
   ],
+  "sumber": "https://perawat.org/disorganisasi-perilaku-bayi/",
   "slki": {
     "kode": "L.05043",
     "nama": "Organisasi perilaku bayi meningkat",
@@ -5332,7 +5561,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Mandikan bayi dengan suhu ruangan 21 – 24°C",
-          "Mandikan  bayi dalam waktu 5 – 10 menit dan 2 kali dalam sehari",
+          "Mandikan bayi dalam waktu 5 – 10 menit dan 2 kali dalam sehari",
           "Rawat tali pusat secara terbuka (tali pusat tidak dibungkus apapun)",
           "Bersihkan pangkal tali pusat dengan lidi kapas yang telah diberi air matang",
           "Kenakan popok bayi di bawah umbilicus jika tali pusat belum terlepas",
@@ -5354,7 +5583,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-mobilitas-fisik",
   "kode": "D.0054",
   "nama": "Gangguan Mobilitas Fisik",
-  "definisi": "Keterbatasan dalam melakukan pergerakan fisik secara mandiri",
+  "definisi": "Keterbatasan untuk menggerakkan satu atau beberapa ekstremitas secara mandiri.",
   "kategori": "Aktivitas dan Istirahat",
   "tipe": "Aktual",
   "keluhan": [
@@ -5395,6 +5624,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Keengganan melakukan pergerakan",
     "Gangguan sensori-persepsi"
   ],
+  "sumber": "https://perawat.org/gangguan-mobilitas-fisik/",
   "slki": {
     "kode": "L.05042",
     "nama": "Mobilitas fisik meningkat",
@@ -5417,10 +5647,10 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi aktivitas ambulasi dengan alat bantu (mis: tongkat, kruk)",
-          "Fasilitasi melakukan mobilisasi  fisik, jika perlu"
+          "Fasilitasi melakukan mobilisasi fisik, jika perlu",
+          "Libatkan keluarga untuk membantu pasien dalam meningkatkan ambulasi"
         ],
         "edukasi": [
-          "Libatkan keluarga untuk membantu pasien dalam meningkatkan ambulasi",
           "Jelaskan tujuan dan prosedur ambulasi",
           "Anjurkan melakukan ambulasi dini",
           "Ajarkan ambulasi sederhana yang harus dilakukan (mis: berjalan dari tempat tidur ke kursi roda, berjalan dari tempat tidur ke kamar mandi, berjalan sesuai toleransi)"
@@ -5439,10 +5669,10 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi aktivitas mobilisasi dengan alat bantu (mis: pagar tempat tidur)",
-          "Fasilitasi melakukan pergerakan, jika perlu"
+          "Fasilitasi melakukan pergerakan, jika perlu",
+          "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan"
         ],
         "edukasi": [
-          "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan",
           "Jelaskan tujuan dan prosedur mobilisasi",
           "Anjurkan melakukan mobilisasi dini",
           "Ajarkan mobilisasi sederhana yang harus dilakukan (mis: duduk di tempat tidur, duduk di sisi tempat tidur, pindah dari tempat tidur ke kursi)"
@@ -5456,7 +5686,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-pola-tidur",
   "kode": "D.0055",
   "nama": "Gangguan Pola Tidur",
-  "definisi": "Gangguan pada pola tidur yang menyebabkan ketidaknyamanan",
+  "definisi": "Kualitas dan jumlah waktu tidur terganggu akibat faktor dari luar individu.",
   "kategori": "Aktivitas dan Istirahat",
   "tipe": "Aktual",
   "keluhan": [
@@ -5471,9 +5701,6 @@ export const allDiagnosesData: Diagnosis[] = [
       "Mengeluh tidak puas tidur",
       "Mengeluh pola tidur berubah",
       "Mengeluh istirahat tidak cukup"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -5484,6 +5711,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketiadaan teman tidur",
     "Tidak familiar dengan peralatan tidur"
   ],
+  "sumber": "https://perawat.org/gangguan-pola-tidur/",
   "slki": {
     "kode": "",
     "nama": "",
@@ -5527,7 +5755,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-          "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+          "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
         ],
         "edukasi": [
@@ -5546,7 +5774,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "intoleransi-aktivitas",
   "kode": "D.0056",
   "nama": "Intoleransi Aktivitas",
-  "definisi": "Ketidakcukupan energi untuk melakukan aktivitas sehari-hari",
+  "definisi": "Intoleransi aktivitas merupakan diagnosis keperawatan yang didefinisikan sebagai ketidakcukupan energi untuk melakukan aktivitas sehari-hari.",
   "kategori": "Aktivitas dan Istirahat",
   "tipe": "Aktual",
   "keluhan": [
@@ -5569,6 +5797,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Imobilitas",
     "Gaya hidup monoton"
   ],
+  "sumber": "https://perawat.org/intoleransi-aktivitas/",
   "slki": {
     "kode": "L.05047",
     "nama": "Toleransi aktivitas meningkat",
@@ -5608,7 +5837,7 @@ export const allDiagnosesData: Diagnosis[] = [
       }
     },
     {
-      "kode": "I.01026",
+      "kode": "I.05186",
       "nama": "Terapi Aktivitas",
       "tindakan": {
         "observasi": [
@@ -5628,21 +5857,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi transportasi untuk menghadiri aktivitas, jika sesuai",
           "Fasilitasi pasien dan keluarga dalam menyesuaikan lingkungan untuk mengakomodasi aktivitas yang dipilih",
           "Fasilitasi aktivitas rutin (mis: ambulasi, mobilisasi, dan perawatan diri), sesuai kebutuhan",
-          "Fasilitasi aktivitas pengganti saat mengalami keterbatasan waktu,  energi, atau gerak",
+          "Fasilitasi aktivitas pengganti saat mengalami keterbatasan waktu, energi, atau gerak",
           "Fasilitasi aktivitas motorik kasar untuk pasien hiperaktif",
           "Tingkatkan aktivitas fisik untuk memelihara berat badan, jika sesuai",
           "Fasilitasi aktivitas motorik untuk merelaksasi otot",
           "Fasilitasi aktivitas aktivitas dengan komponen memori implisit dan emosional (mis: kegiatan keagamaan khusus) untuk pasien demensia, jika sesuai",
           "Libatkan dalam permainan kelompok yang tidak kompetitif, terstruktur, dan aktif",
           "Tingkatkan keterlibatan dalam aktivitas rekreasi dan diversifikasi untuk menurunkan kecemasan (mis: vocal group, bola voli, tenis meja, jogging, berenang, tugas sederhana, permainan sederhana, tugas rutin, tugas rumah tangga, perawatan diri, dan teka-teki dan kartu)",
+          "Libatkan keluarga dalam aktivitas, jika perlu",
           "Fasilitasi mengembangkan motivasi dan penguatan diri",
           "Fasilitasi pasien dan keluarga memantau kemajuannya sendiri untuk mencapai tujuan",
           "Jadwalkan aktivitas dalam rutinitas sehari-hari",
-          "Berikan penguatan positif atas partisipasi dalam aktivitas",
-          "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
+          "Berikan penguatan positif atas partisipasi dalam aktivitas"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam aktivitas, jika perlu",
           "Jelaskan metode aktivitas fisik sehari-hari, jika perlu",
           "Ajarkan cara melakukan aktivitas yang dipilih",
           "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan Kesehatan",
@@ -5650,7 +5878,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan keluarga untuk memberi penguatan positif atas partisipasi dalam aktivitas"
         ],
         "kolaborasi": [
-          "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai"
+          "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai",
+          "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
         ]
       }
     }
@@ -5661,7 +5890,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "keletihan",
   "kode": "D.0057",
   "nama": "Keletihan",
-  "definisi": "Perasaan lelah yang berkelanjutan dan tidak hilang dengan istirahat",
+  "definisi": "Kapasitas kerja fisik dan mental menurun dan belum pulih setelah beristirahat.",
   "kategori": "Aktivitas dan Istirahat",
   "tipe": "Aktual",
   "keluhan": [
@@ -5690,6 +5919,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Stres berlebihan",
     "Depresi"
   ],
+  "sumber": "https://perawat.org/keletihan/",
   "slki": {
     "kode": "L.05046",
     "nama": "Tingkat keletihan menurun",
@@ -5711,14 +5941,14 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-          "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+          "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
         ],
         "edukasi": [
           "Jelaskan pentingnya melakukan aktivitas fisik/olahraga secara rutin",
           "Anjurkan terlibat dalam aktivitas kelompok, aktivitas bermain atau aktivitas lainnya",
           "Anjurkan menyusun jadwal aktivitas dan istirahat",
-          "Ajarkan cara mengidentifikasi kebutuhan istirahat (mis:  kelelahan, sesak napas saat aktivitas)",
+          "Ajarkan cara mengidentifikasi kebutuhan istirahat (mis: kelelahan, sesak napas saat aktivitas)",
           "Ajarkan cara mengidentifikasi target dan jenis aktivitas sesuai kemampuan"
         ]
       }
@@ -5757,9 +5987,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "kesiapan-peningkatan-tidur",
   "kode": "D.0058",
   "nama": "Kesiapan Peningkatan Tidur",
-  "definisi": "Pola penurunan kesadaran alamiah dan periodik yang memungkinkan istirahat adekuat dan dapat ditingkatkan",
+  "definisi": "Pola tidur yang memberi istirahat cukup, mendukung gaya hidup yang diinginkan, dan masih dapat ditingkatkan.",
   "kategori": "Aktivitas dan Istirahat",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "tidur",
     "insomnia",
@@ -5774,7 +6004,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Jumlah waktu tidur sesuai dengan pertumbuhan perkembangan"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-tidur/",
   "slki": {
     "kode": "L.05045",
     "nama": "Pola tidur membaik",
@@ -5824,7 +6054,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-          "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+          "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
         ],
         "edukasi": [
@@ -5845,17 +6075,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Disorganisasi Perilaku Bayi",
   "definisi": "Berisiko mengalami disintegrasi respon fisiologis dan neurobehaviour bayi terhadap lingkungan",
   "kategori": "Aktivitas dan Istirahat",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "bayi",
     "disorganisasi",
     "perilaku"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kelebihan stimulasi sensorik",
     "Prematuritas",
     "Prosedur invasif",
@@ -5863,6 +6089,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kelainan kongenital",
     "Kelainan genetik"
   ],
+  "sumber": "https://perawat.org/risiko-disorganisasi-perilaku-bayi/",
   "slki": {
     "kode": "L.05043",
     "nama": "Organisasi perilaku bayi meningkat",
@@ -5933,23 +6160,20 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Intoleransi Aktivitas",
   "definisi": "Berisiko mengalami ketidakcukupan energi untuk melakukan aktivitas sehari-hari",
   "kategori": "Aktivitas dan Istirahat",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "aktivitas",
     "aktif",
     "gerak"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Gangguan sirkulasi",
     "Ketidakbugaran status fisik",
     "Riwayat intoleransi aktivitas sebelumnya",
     "Tidak berpengalaman dengan suatu aktivitas",
     "Gangguan pernapasan"
   ],
+  "sumber": "https://perawat.org/risiko-intoleransi-aktivitas/",
   "slki": {
     "kode": "L.05047",
     "nama": "Toleransi aktivitas meningkat",
@@ -5993,7 +6217,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Promosi Latihan fisik",
       "tindakan": {
         "observasi": [
-          "Identifikasi keyakinan  Kesehatan tentang Latihan fisik",
+          "Identifikasi keyakinan Kesehatan tentang Latihan fisik",
           "Identifikasi pengalaman olahraga sebelumnya",
           "Identifikasi motivasi individu untuk memulai atau melanjutkan program olahraga",
           "Identifikasi hambatan untuk berolahraga",
@@ -6009,10 +6233,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi dalam menjadwalkan periode regular Latihan rutin mingguan",
           "Fasilitasi dalam mempertahankan kemajuan program Latihan",
           "Lakukan aktivitas olahraga Bersama pasien, jika perlu",
+          "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
           "Berikan umpan balik positif terhadap segala upaya yang dijalankan pasien"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
           "Jelaskan manfaat Kesehatan dan efek fisiologis olahraga",
           "Jelaskan jenis Latihan yang sesuai dengan kondisi Kesehatan",
           "Jelaskan frekuensi, durasi, dan intensitas program Latihan yang diinginkan",
@@ -6053,6 +6277,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Pembedahan medulla spinalis pada T7 keatas",
     "Proses keganasan pada medulla spinalis"
   ],
+  "sumber": "https://perawat.org/disrefleksia-otonom/",
   "slki": {
     "kode": "L.06053",
     "nama": "Status neurologis membaik",
@@ -6099,7 +6324,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-memori",
   "kode": "D.0062",
   "nama": "Gangguan Memori",
-  "definisi": "Ketidakmampuan mengingat beberapa informasi atau perilaku",
+  "definisi": "Gangguan memori merupakan diagnosis keperawatan yang didefinisikan sebagai ketidakmampuan mengingat beberapa informasi atau perilaku.",
   "kategori": "Neurosensori",
   "tipe": "Aktual",
   "keluhan": [
@@ -6132,6 +6357,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Faktor psikologis (mis: kecemasan, depresi, stress berlebihan, berduka, gangguan tidur)",
     "Distraksi lingkungan"
   ],
+  "sumber": "https://perawat.org/gangguan-memori/",
   "slki": {
     "kode": "L.09079",
     "nama": "Memori meningkat",
@@ -6158,14 +6384,16 @@ export const allDiagnosesData: Diagnosis[] = [
           "Stimulasi memori dengan mengulang pikiran yang terakhir kali diucapkan, jika perlu",
           "Koreksi kesalahan orientasi",
           "Fasilitasi mengingat Kembali pengalaman masa lalu, jika perlu",
+          "Fasilitasi tugas pembelajaran (mis: mengingat informasi verbal dan gambar)",
           "Fasilitasi kemampuan konsentrasi (mis: bermain kartu pasangan), jika perlu",
-          "Stimulasi menggunakan memori pada peristiwa yang baru terjadi (mis: bertanya ke mana saja ia pergi akhir-akhir ini), jika perlu",
-          "Rujuk pada terapi okupasi, jika perlu"
+          "Stimulasi menggunakan memori pada peristiwa yang baru terjadi (mis: bertanya ke mana saja ia pergi akhir-akhir ini), jika perlu"
         ],
         "edukasi": [
-          "Fasilitasi tugas pembelajaran (mis: mengingat informasi verbal dan gambar)",
           "Jelaskan tujuan dan prosedur Latihan",
           "Ajarkan Teknik memori yang tepat (mis: imajinasi visual, perangkat mnemonic, permainan memori, isyarat memori, Teknik asosiasi, membuat daftar, computer, papan nama)"
+        ],
+        "kolaborasi": [
+          "Rujuk pada terapi okupasi, jika perlu"
         ]
       }
     },
@@ -6238,6 +6466,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Obstruksi mekanis",
     "Prematuritas"
   ],
+  "sumber": "https://perawat.org/gangguan-menelan/",
   "slki": {
     "kode": "L.06052",
     "nama": "Status menelan membaik",
@@ -6264,7 +6493,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Atur posisi yang nyaman untuk makan/minum",
           "Lakukan oral hygiene sebelum makan, jika perlu",
           "Letakkan makanan di sisi mata yang sehat",
-          "Sediakan sedotan untuk  minum, sesuai kebutuhan",
+          "Sediakan sedotan untuk minum, sesuai kebutuhan",
           "Siapkan makanan dengan suhu yang meningkatkan nafsu makan",
           "Sediakan makanan dan minuman yang disukai",
           "Berikan bantuan saat makan/minum sesuai tingkat kemandirian, jika perlu",
@@ -6343,6 +6572,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Usia lebih dari 60 tahun",
     "Penyalahgunaan zat"
   ],
+  "sumber": "https://perawat.org/konfusi-akut/",
   "slki": {
     "kode": "L.06054",
     "nama": "Tingkat konfusi menurun",
@@ -6404,10 +6634,10 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Pertahankan lingkungan yang aman",
           "Lakukan Tindakan keselamatan Ketika tidak dapat mengontrol perilaku (mis: limit setting, pembatasan wilayah, pengekangan fisik, seklusi)",
+          "Diskusikan perasaan dan respons terhadap halusinasi",
           "Hindari perdebatan tentang validitas halusinasi"
         ],
         "edukasi": [
-          "Diskusikan perasaan dan respons terhadap halusinasi",
           "Anjurkan memonitor sendiri situasi terjadinya halusinasi",
           "Anjurkan bicara pada orang yang dipercaya untuk memberi dukungan dan umpan balik korektif terhadap halusinasi",
           "Anjurkan melakukan distraksi (mis: mendengarkan music, melakukan aktivitas dan Teknik relaksasi)",
@@ -6482,6 +6712,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Psikosis Korsakoff",
     "Demensia multi infark"
   ],
+  "sumber": "https://perawat.org/konfusi-kronis/",
   "slki": {
     "kode": "L.06054",
     "nama": "Tingkat konfusi menurun",
@@ -6543,11 +6774,11 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sediakan lingkungan aman, nyaman, konsisten, dan rendah stimulus (mis: music tenang, dekorasi sederhana, pencahayaan memadai, makan Bersama pasien lain)",
           "Orientasikan waktu, tempat, dan orang",
           "Gunakan distraksi untuk mengatasi masalah perilaku",
+          "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
           "Fasilitasi orientasi dengan simbol-simbol (mis: dekorasi, papan petunjuk, foto diberi nama, huruf besar)",
           "Libatkan kegiatan individua tau kelompok sesuai kemampuan kognitif dan minat"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
           "Anjurkan memperbanyak istirahat",
           "Ajarkan keluarga cara perawatan demensia"
         ]
@@ -6587,7 +6818,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "penurunan-kapasitas-adaptif-intrakranial",
   "kode": "D.0066",
   "nama": "Penurunan Kapasitas Adaptif Intrakranial",
-  "definisi": "Gangguan mekanisme dinamika intrakranial dalam melakukan kompensasi terhadap stimulus yang dapat menurunkan kapasitas intrakranial",
+  "definisi": "Penurunan kapasitas adaptif intrakranial merupakan diagnosis keperawatan yang didefinisikan sebagai gangguan mekanisme dinamika intrakranial..",
   "kategori": "Neurosensori",
   "tipe": "Aktual",
   "keluhan": [
@@ -6615,6 +6846,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Obstruksi aliran cairan serebrospinalis",
     "Hipertensi intrakranial idiopatik"
   ],
+  "sumber": "https://perawat.org/penurunan-kapasitas-adaptif-intrakranial/",
   "slki": {
     "kode": "L.06049",
     "nama": "Kapasitas adaptif intrakranial meningkat",
@@ -6705,13 +6937,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Disfungsi Neurovaskuler Perifer",
   "definisi": "Berisiko mengalami gangguan sirkulasi, sensasi, dan pergerakan pada ekstremitas",
   "kategori": "Neurosensori",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Hiperglikemia",
     "Obstruksi vaskuler",
     "Fraktur",
@@ -6721,6 +6949,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trauma",
     "Luka bakar"
   ],
+  "sumber": "https://perawat.org/risiko-disfungsi-neurovaskuler-perifer/",
   "slki": {
     "kode": "L.06051",
     "nama": "Neurovaskuler perifer meningkat",
@@ -6815,17 +7044,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Konfusi Akut",
   "definisi": "Berisiko mengalami gangguan kesadaran, perhatian, kognisi, dan persepsi yang reversible dan terjadi dalam periode waktu singkat",
   "kategori": "Neurosensori",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "konfusi",
     "bingung",
     "delirium"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Usia di atas 60 tahun",
     "Perubahan fungsi kognitif",
     "Perubahan siklus tidur – bangun",
@@ -6842,6 +7067,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Deprivasi sensori",
     "Penyalahgunaan zat"
   ],
+  "sumber": "https://perawat.org/risiko-konfusi-akut/",
   "slki": {
     "kode": "L.06054",
     "nama": "Tingkat konfusi menurun",
@@ -6865,13 +7091,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -6903,11 +7129,11 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sediakan lingkungan aman, nyaman, konsisten, dan rendah stimulus (mis: music tenang, dekorasi sederhana, pencahayaan memadai, makan Bersama pasien lain)",
           "Orientasikan waktu, tempat, dan orang",
           "Gunakan distraksi untuk mengatasi masalah perilaku",
+          "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
           "Fasilitasi orientasi dengan simbol-simbol (mis: dekorasi, papan petunjuk, foto diberi nama, huruf besar)",
           "Libatkan kegiatan individua tau kelompok sesuai kemampuan kognitif dan minat"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
           "Anjurkan memperbanyak istirahat",
           "Ajarkan keluarga cara perawatan demensia"
         ]
@@ -6963,9 +7189,6 @@ export const allDiagnosesData: Diagnosis[] = [
       "Mengeluhkan hasrat seksual menurun",
       "Mengungkapkan fungsi seksual berubah",
       "Mengeluh nyeri saat berhubungan seksual (dispareunia)"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -6981,6 +7204,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penganiayaan fisik (mis: kekerasan dalam rumah tangga)",
     "Kurang terpapar informasi"
   ],
+  "sumber": "https://perawat.org/disfungsi-seksual/",
   "slki": {
     "kode": "L.07055",
     "nama": "Fungsi seksual membaik",
@@ -7038,7 +7262,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan saran yang sesuai kebutuhan pasangan dengan menggunakan Bahasa yang mudah diterima, dipahami, dan tidak menghakimi"
         ],
         "edukasi": [
-          "Jelaskan efek pengobatan,  Kesehatan dan penyakit terhadap disfungsi seksual",
+          "Jelaskan efek pengobatan, Kesehatan dan penyakit terhadap disfungsi seksual",
           "Informasikan pentingnya modifikasi pada aktivitas seksual"
         ],
         "kolaborasi": [
@@ -7055,7 +7279,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Persalinan",
   "definisi": "Pola mempersiapkan, mempertahankan, dan memperkuat proses kehamilan dan persalinan serta perawatan bayi baru lahir",
   "kategori": "Reproduksi dan Seksualitas",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "persalinan",
     "melahirkan",
@@ -7066,12 +7290,9 @@ export const allDiagnosesData: Diagnosis[] = [
       "Menyatakan keinginan untuk menerapkan gaya hidup yang tepat untuk persalinan",
       "Menyatakan keinginan untuk menerapkan penatalaksanaan gejala ketidaknyamanan selama persalinan",
       "Menyatakan rasa percaya diri menjalani persalinan"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-persalinan/",
   "slki": {
     "kode": "L.07059",
     "nama": "Status antepartum membaik",
@@ -7108,7 +7329,7 @@ export const allDiagnosesData: Diagnosis[] = [
         "edukasi": [
           "Jelaskan metode persalinan yang ibu inginkan",
           "Jelaskan persiapan dan tempat persalinan",
-          "Anjurkan ibu mengikuti kelas ibu hamil pada usia  kehamilan lebih dari 36 minggu",
+          "Anjurkan ibu mengikuti kelas ibu hamil pada usia kehamilan lebih dari 36 minggu",
           "Anjurkan ibu menggunakan Teknik manajemen nyeri persalinan tiap kala",
           "Anjurkan ibu cukup nutrisi",
           "Ajarkan Teknik relaksasi untuk meredakan kecemasan dan ketidaknyamanan persalinan",
@@ -7123,7 +7344,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "pola-seksual-tidak-efektif",
   "kode": "D.0071",
   "nama": "Pola Seksual Tidak Efektif",
-  "definisi": "Kekhawatiran individu melakukan hubungan seksual yang berisiko menyebabkan perubahan Kesehatan",
+  "definisi": "Pola seksual tidak efektif merupakan diagnosis keperawatan yang didefinisikan sebagai kekhawatiran individu melakukan hubungan seksual yang..",
   "kategori": "Reproduksi dan Seksualitas",
   "tipe": "Aktual",
   "keluhan": [
@@ -7137,9 +7358,6 @@ export const allDiagnosesData: Diagnosis[] = [
       "Mengungkapkan aktivitas seksual berubah",
       "Mengungkapkan perilaku seksual berubah",
       "Orientasi seksual berubah"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -7149,11 +7367,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "Takut hamil",
     "Ketakutan terindeksi penyakit menular seksual",
     "Hambatan hubungan dengan pasangan",
-    "Kurang terpapar informasi tentang seksualitas",
-    "Masalah = Pola seksual tidak efektif",
-    "Tanda/gejala = mengeluh sulit melakukan aktivitas seksual, dst",
-    "d.d = dibuktikan dengan"
+    "Kurang terpapar informasi tentang seksualitas"
   ],
+  "sumber": "https://perawat.org/pola-seksual-tidak-efektif/",
   "slki": {
     "kode": "L.07056",
     "nama": "Identitas seksual membaik",
@@ -7172,7 +7388,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi kesiapan dan kemampuan menerima informasi"
         ],
         "terapeutik": [
-          "Sediakan materi dan media Pendidikan  Kesehatan",
+          "Sediakan materi dan media Pendidikan Kesehatan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan untuk bertanya",
           "Fasilitasi kesadaran keluarga terhadap anak dan remaja serta pengaruh media"
@@ -7221,19 +7437,15 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-disfungsi-seksual",
   "kode": "D.0072",
   "nama": "Risiko Disfungsi Seksual",
-  "definisi": "Berisiko mengalami perubahan fungsi seksual selama fase respon seksual berupa hasrat, terangsang, orgasme dan relaksasi yang dipandang tidak memuaskan, tidak bermakna/tidak adekuat",
+  "definisi": "Risiko disfungsi seksual merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami perubahan fungsi seksual selama fase..",
   "kategori": "Reproduksi dan Seksualitas",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "seksual",
     "seks",
     "hubungan"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Gangguan neurologi",
     "Gangguan urologi",
     "Gangguan endokrin",
@@ -7251,6 +7463,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakadekuatan edukasi",
     "Konflik nilai personal dalam keluarga, budaya, dan agama"
   ],
+  "sumber": "https://perawat.org/risiko-disfungsi-seksual/",
   "slki": {
     "kode": "L.07055",
     "nama": "Fungsi seksual membaik",
@@ -7308,7 +7521,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan saran yang sesuai kebutuhan pasangan dengan menggunakan Bahasa yang mudah diterima, dipahami, dan tidak menghakimi"
         ],
         "edukasi": [
-          "Jelaskan efek pengobatan,  Kesehatan dan penyakit terhadap disfungsi seksual",
+          "Jelaskan efek pengobatan, Kesehatan dan penyakit terhadap disfungsi seksual",
           "Informasikan pentingnya modifikasi pada aktivitas seksual"
         ],
         "kolaborasi": [
@@ -7325,13 +7538,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Kehamilan Tidak Dikehendaki",
   "definisi": "Berisiko mengalami kehamilan yang tidak diharapkan baik karena alasan waktu yang tidak tepat atau karena kehamilan yang tidak diinginkan",
   "kategori": "Reproduksi dan Seksualitas",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Pemerkosaan",
     "Hubungan seksual sedarah (incest)",
     "Gangguan jiwa",
@@ -7340,6 +7549,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Tidak menggunakan alat kontrasepsi",
     "Faktor sosial-ekonomi"
   ],
+  "sumber": "https://perawat.org/risiko-kehamilan-tidak-dikehendaki/",
   "slki": {
     "kode": "L.07057",
     "nama": "Penerimaan kehamilan meningkat",
@@ -7365,10 +7575,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan kesempatan untuk bertanya",
           "Lakukan penapisan pada ibu dan pasangan untuk penggunaan alat kontrasepsi",
           "Lakukan pemeriksaan fisik",
-          "Fasilitasi ibu dan pasangan dalam mengambil keputusan menggunakan alat kontrasepsi"
+          "Fasilitasi ibu dan pasangan dalam mengambil keputusan menggunakan alat kontrasepsi",
+          "Diskusikan pertimbangan agama, budaya, perkembangan, sosial ekonomi terhadap pemilihan alat kontrasepsi"
         ],
         "edukasi": [
-          "Diskusikan pertimbangan agama, budaya, perkembangan, sosial ekonomi terhadap pemilihan alat kontrasepsi",
           "Jelaskan tentang sistem reproduksi",
           "Jelaskan metode-metode alat kontrasepsi",
           "Jelaskan aktivitas seksual setelah mengikuti program KB"
@@ -7381,20 +7591,22 @@ export const allDiagnosesData: Diagnosis[] = [
       "tindakan": {
         "observasi": [
           "Identifikasi nilai-nilai dan keyakinan terhadap kehamilan",
-          "Identifikasi pilihan terhadap  kehamilannya"
+          "Identifikasi pilihan terhadap kehamilannya"
         ],
         "terapeutik": [
           "Fasilitasi mengungkapkan perasaan",
-          "Fasilitasi mengembangkan Teknik penyelesaian masalah",
-          "Berikan konseling kehamilan",
-          "Fasilitasi mengidentifikasi sistem pendukung",
-          "Rujuk jika mengalami komplikasi kehamilan"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai dan keyakinan yang keliru terhadap kehamilan",
           "Diskusikan konflik yang terjadi dengan adanya kehamilan",
+          "Fasilitasi mengembangkan Teknik penyelesaian masalah",
+          "Berikan konseling kehamilan",
+          "Fasilitasi mengidentifikasi sistem pendukung"
+        ],
+        "edukasi": [
           "Informasikan pentingnya meningkatkan status nutrisi selama kehamilan",
           "Informasikan perubahan yang terjadi selama kehamilan"
+        ],
+        "kolaborasi": [
+          "Rujuk jika mengalami komplikasi kehamilan"
         ]
       }
     }
@@ -7430,6 +7642,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek samping terapi (mis: medikasi, radiasi, kemoterapi)",
     "Gangguan adaptasi kehamilan"
   ],
+  "sumber": "https://perawat.org/gangguan-rasa-nyaman/",
   "slki": {
     "kode": "L.08064",
     "nama": "Status kenyamanan meningkat",
@@ -7446,13 +7659,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -7532,15 +7745,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
           "Gunakan pakaian longgar",
           "Gunakan nada suara lembut dengan irama lambat dan berirama",
-          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
           "Jelaskan secara rinci intervensi relaksasi yang dipilih",
           "Anjurkan mengambil posisi nyaman",
           "Anjurkan rileks dan merasakan sensasi relaksasi",
-          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
         ]
       }
     }
@@ -7578,6 +7791,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidaktepatan posisi duduk",
     "Faktor budaya"
   ],
+  "sumber": "https://perawat.org/ketidaknyamanan-pasca-partum/",
   "slki": {
     "kode": "L.07061",
     "nama": "Status kenyamanan pasca partum meningkat",
@@ -7597,13 +7811,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -7639,15 +7853,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
           "Gunakan pakaian longgar",
           "Gunakan nada suara lembut dengan irama lambat dan berirama",
-          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
           "Jelaskan secara rinci intervensi relaksasi yang dipilih",
           "Anjurkan mengambil posisi nyaman",
           "Anjurkan rileks dan merasakan sensasi relaksasi",
-          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
         ]
       }
     }
@@ -7671,9 +7885,6 @@ export const allDiagnosesData: Diagnosis[] = [
       "Mengeluh mual",
       "Merasa ingin muntah",
       "Tidak berminat makan"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
   "faktorTerkait": [
@@ -7696,6 +7907,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek agen farmakologis",
     "Efek toksin"
   ],
+  "sumber": "https://perawat.org/nausea/",
   "slki": {
     "kode": "L.08065",
     "nama": "Tingkat nausea menurun",
@@ -7798,6 +8010,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Agen pencedera kimiawi (mis: terbakar, bahan kimia iritan)",
     "Agen pencedera fisik (mis: abses, amputasi, terbakar, terpotong, mengangkat berat, prosedur operasi, trauma, Latihan fisik berlebihan)"
   ],
+  "sumber": "https://perawat.org/nyeri-akut/",
   "slki": {
     "kode": "L.08066",
     "nama": "Tingkat nyeri menurun",
@@ -7818,13 +8031,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -7850,18 +8063,18 @@ export const allDiagnosesData: Diagnosis[] = [
       "tindakan": {
         "observasi": [
           "Identifikasi karakteristik nyeri (mis: pencetus, pereda, kualitas, lokasi, intensitas, frekuensi, durasi)",
-          "Identifikasi Riwayat alergi  obat",
+          "Identifikasi Riwayat alergi obat",
           "Identifikasi kesesuaian jenis analgesik (mis: narkotika, non-narkotik, atau NSAID) dengan tingkat keparahan nyeri",
           "Monitor tanda-tanda vital sebelum dan sesudah pemberian analgesik",
           "Monitor efektifitas analgesik"
         ],
         "terapeutik": [
+          "Diskusikan jenis analgesik yang disukai untuk mencapai analgesia optimal, jika perlu",
           "Pertimbangkan penggunaan infus kontinu, atau bolus opioid untuk mempertahankan kadar dalam serum",
           "Tetapkan target efektifitas analgesik untuk mengoptimalkan respons pasien",
           "Dokumentasikan respons terhadap efek analgesik dan efek yang tidak diinginkan"
         ],
         "edukasi": [
-          "Diskusikan jenis analgesik yang disukai untuk mencapai analgesia optimal, jika perlu",
           "Jelaskan efek terapi dan efek samping obat"
         ],
         "kolaborasi": [
@@ -7911,6 +8124,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
     "Riwayat penyalahgunaan obat/zat"
   ],
+  "sumber": "https://perawat.org/nyeri-kronis/",
   "slki": {
     "kode": "L.08066",
     "nama": "Tingkat nyeri menurun",
@@ -7930,13 +8144,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -7972,10 +8186,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan pemijatan",
           "Berikan terapi akupresur",
           "Berikan terapi hipnosis",
-          "Dukung keluarga dan pengasuh terlibat dalam terapi/pengobatan"
+          "Dukung keluarga dan pengasuh terlibat dalam terapi/pengobatan",
+          "Diskusikan mengenai situasi dan pilihan terapi/pengobatan yang diinginkan"
         ],
         "edukasi": [
-          "Diskusikan mengenai situasi dan pilihan terapi/pengobatan yang diinginkan",
           "Jelaskan mengenai kondisi dan pilihan terapi/pengobatan",
           "Ajarkan terapi relaksasi",
           "Ajarkan Latihan pernapasan",
@@ -8002,15 +8216,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
           "Gunakan pakaian longgar",
           "Gunakan nada suara lembut dengan irama lambat dan berirama",
-          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
           "Jelaskan secara rinci intervensi relaksasi yang dipilih",
           "Anjurkan mengambil posisi nyaman",
           "Anjurkan rileks dan merasakan sensasi relaksasi",
-          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
         ]
       }
     }
@@ -8045,6 +8259,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Dilatasi serviks",
     "Pengeluaran janin"
   ],
+  "sumber": "https://perawat.org/nyeri-melahirkan/",
   "slki": {
     "kode": "L.08066",
     "nama": "Tingkat nyeri menurun",
@@ -8064,13 +8279,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -8150,15 +8365,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
           "Gunakan pakaian longgar",
           "Gunakan nada suara lembut dengan irama lambat dan berirama",
-          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
           "Jelaskan secara rinci intervensi relaksasi yang dipilih",
           "Anjurkan mengambil posisi nyaman",
           "Anjurkan rileks dan merasakan sensasi relaksasi",
-          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
         ]
       }
     }
@@ -8204,6 +8419,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Terpapar bahaya lingkungan (mis: toksin, polutan, dan lain-lain)",
     "Kurang terpapar informasi"
   ],
+  "sumber": "https://perawat.org/ansietas/",
   "slki": {
     "kode": "L.09093",
     "nama": "Tingkat ansietas menurun",
@@ -8234,17 +8450,17 @@ export const allDiagnosesData: Diagnosis[] = [
           "Gunakan pendekatan yang tenang dan meyakinkan",
           "Tempatkan barang pribadi yang memberikan kenyamanan",
           "Motivasi mengidentifikasi situasi yang memicu kecemasan",
-          "Latih kegiatan pengalihan untuk mengurangi ketegangan",
-          "Latih penggunaan mekanisme pertahanan diri yang tepat",
-          "Latih Teknik relaksasi"
+          "Diskusikan perencanaan realistis tentang peristiwa yang akan datang"
         ],
         "edukasi": [
-          "Diskusikan perencanaan realistis tentang peristiwa yang akan datang",
           "Jelaskan prosedur, termasuk sensasi yang mungkin dialami",
           "Informasikan secara faktual mengenai diagnosis, pengobatan, dan prognosis",
           "Anjurkan keluarga untuk tetap Bersama pasien, jika perlu",
           "Anjurkan melakukan kegiatan yang tidak kompetitif, sesuai kebutuhan",
-          "Anjurkan mengungkapkan perasaan dan persepsi"
+          "Anjurkan mengungkapkan perasaan dan persepsi",
+          "Latih kegiatan pengalihan untuk mengurangi ketegangan",
+          "Latih penggunaan mekanisme pertahanan diri yang tepat",
+          "Latih Teknik relaksasi"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian obat antiansietas, jika perlu"
@@ -8267,15 +8483,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
           "Gunakan pakaian longgar",
           "Gunakan nada suara lembut dengan irama lambat dan berirama",
-          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+          "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
           "Jelaskan secara rinci intervensi relaksasi yang dipilih",
           "Anjurkan mengambil posisi nyaman",
           "Anjurkan rileks dan merasakan sensasi relaksasi",
-          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+          "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+          "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
         ]
       }
     }
@@ -8313,6 +8529,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)",
     "Antisipasi kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)"
   ],
+  "sumber": "https://perawat.org/berduka/",
   "slki": {
     "kode": "L.09094",
     "nama": "Tingkat berduka menurun",
@@ -8340,12 +8557,12 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Tunjukan sikap menerima dan empati",
           "Motivasi agar mau mengungkapkan perasaan kehilangan",
-          "Motivasi untuk menguatkan dukungan  keluarga atau orang terdekat",
+          "Motivasi untuk menguatkan dukungan keluarga atau orang terdekat",
           "Fasilitasi melakukan kebiasaan sesuai dengan budaya, agama, dan norma sosial",
-          "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)"
+          "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)",
+          "Diskusikan strategi koping yang dapat digunakan"
         ],
         "edukasi": [
-          "Diskusikan strategi koping yang dapat digunakan",
           "Jelaskan kepada pasien dan keluarga bahwa sikap mengingkari, marah, tawar menawar, depresi, dan menerima adalah wajar dalam menghadapi kehilangan",
           "Anjurkan mengidentifikasi ketakutan terbesar pada kehilangan",
           "Anjurkan mengekspresikan perasaan tentang kehilangan",
@@ -8366,14 +8583,16 @@ export const allDiagnosesData: Diagnosis[] = [
           "Buat pernyataan suportif atau empati selama fase berduka",
           "Lakukan sentuhan untuk memberikan dukungan (mis: merangkul, menepuk-nepuk)",
           "Tetap Bersama pasien dan pastikan keamanan selama ansietas, jika perlu",
-          "Kurangi tuntutan berpikir saat sakit atau lelah",
-          "Rujuk untuk konseling, jika perlu"
+          "Kurangi tuntutan berpikir saat sakit atau lelah"
         ],
         "edukasi": [
           "Jelaskan konsekuensi tidak menghadapi rasa bersalah dan malu",
           "Anjurkan mengungkapkan perasaan yang dialami (mis: ansietas, marah, sedih)",
           "Anjurkan mengungkapkan pengalaman emosional sebelumnya dan pola respons yang biasa digunakan",
           "Ajarkan penggunaan mekanisme pertahanan yang tepat"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling, jika perlu"
         ]
       }
     }
@@ -8415,6 +8634,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Peningkatan ketergantungan dengan orang lain",
     "Kejadian hidup yang tidak diharapkan"
   ],
+  "sumber": "https://perawat.org/distres-spiritual/",
   "slki": {
     "kode": "L.09091",
     "nama": "Status spiritual membaik",
@@ -8433,23 +8653,25 @@ export const allDiagnosesData: Diagnosis[] = [
       "tindakan": {
         "observasi": [
           "Identifikasi perasaan khawatir, kesepian, dan ketidakberdayaan",
-          "Identifikasi pandangan tentang hubungan antara spiritual dan  Kesehatan",
+          "Identifikasi pandangan tentang hubungan antara spiritual dan Kesehatan",
           "Identifikasi harapan dan kekuatan pasien",
           "Identifikasi ketaatan dalam beragama"
         ],
         "terapeutik": [
           "Berikan kesempatan mengekspresikan perasaan tentang penyakit dan kematian",
           "Berikan kesempatan mengekspresikan dan meredakan marah secara tepat",
-          "Yakinkan bahwa  perawat bersedia mendukung selama masa ketidakberdayaan",
+          "Yakinkan bahwa perawat bersedia mendukung selama masa ketidakberdayaan",
           "Sediakan privasi dan waktu tentang untuk aktivitas spiritual",
-          "Fasilitasi melakukan kegiatan ibadah",
-          "Atur kunjungan dengan rohaniawan (mis: uztadz, pendeta, romo, biksu)"
+          "Diskusikan keyakinan tentang makna dan tujuan hidup, jika perlu",
+          "Fasilitasi melakukan kegiatan ibadah"
         ],
         "edukasi": [
-          "Diskusikan keyakinan tentang makna dan tujuan hidup, jika perlu",
           "Anjurkan berinteraksi dengan keluarga, teman, dan/atau orang lain",
           "Anjurkan berpartisipasi dalam kelompok pendukung",
           "Ajarkan metode relaksasi, meditasi, dan imajinasi terbimbing"
+        ],
+        "kolaborasi": [
+          "Atur kunjungan dengan rohaniawan (mis: uztadz, pendeta, romo, biksu)"
         ]
       }
     },
@@ -8460,14 +8682,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -8478,23 +8705,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -8531,6 +8753,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan psikososial",
     "Efek Tindakan/pengobatan (mis: pembedahan, kemoterapi, terapi radiasi)"
   ],
+  "sumber": "https://perawat.org/gangguan-citra-tubuh/",
   "slki": {
     "kode": "L.09067",
     "nama": "Citra tubuh meningkat",
@@ -8554,21 +8777,21 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor apakah pasien bisa melihat bagian tubuh yang berubah"
         ],
         "terapeutik": [
-          "Latih fungsi tubuh yang dimiliki",
-          "Latih peningkatan penampilan diri (mis: berdandan)",
-          "Latih pengungkapan kemampuan diri kepada orang lain maupun kelompok"
-        ],
-        "edukasi": [
           "Diskusikan perubahan tubuh dan fungsinya",
           "Diskusikan perbedaan penampilan fisik terhadap harga diri",
           "Diskusikan perubahan akibat pubertas, kehamilan, dan penuaan",
           "Diskusikan kondisi stress yang mempengaruhi citra tubuh (mis: luka, penyakit, pembedahan)",
           "Diskusikan cara mengembangkan harapan citra tubuh secara realistis",
-          "Diskusikan persepsi pasien dan keluarga tentang perubahan citra tubuh",
+          "Diskusikan persepsi pasien dan keluarga tentang perubahan citra tubuh"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga tentang perawatan perubahan citra tubuh",
           "Anjurkan mengungkapkan gambaran diri sendiri terhadap citra tubuh",
           "Anjurkan menggunakan alat bantu (mis: pakaian, wig, kosmetik)",
-          "Anjurkan mengikuti kelompok pendukung (mis: kelompok sebaya)"
+          "Anjurkan mengikuti kelompok pendukung (mis: kelompok sebaya)",
+          "Latih fungsi tubuh yang dimiliki",
+          "Latih peningkatan penampilan diri (mis: berdandan)",
+          "Latih pengungkapan kemampuan diri kepada orang lain maupun kelompok"
         ]
       }
     },
@@ -8579,14 +8802,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -8597,23 +8825,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -8651,6 +8874,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan neurologis",
     "Ketidakadekuatan stimulasi sensori"
   ],
+  "sumber": "https://perawat.org/gangguan-identitas-diri/",
   "slki": {
     "kode": "L.09070",
     "nama": "Identitas diri membaik",
@@ -8703,14 +8927,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -8720,7 +8943,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     },
@@ -8731,14 +8955,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -8749,23 +8978,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -8805,6 +9029,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Usia lanjut",
     "Pemajanan toksin lingkungan"
   ],
+  "sumber": "https://perawat.org/gangguan-persepsi-sensori/",
   "slki": {
     "kode": "L.09083",
     "nama": "Persepsi sensori membaik",
@@ -8832,10 +9057,10 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Pertahankan lingkungan yang aman",
           "Lakukan Tindakan keselamatan Ketika tidak dapat mengontrol perilaku (mis: limit setting, pembatasan wilayah, pengekangan fisik, seklusi)",
+          "Diskusikan perasaan dan respons terhadap halusinasi",
           "Hindari perdebatan tentang validitas halusinasi"
         ],
         "edukasi": [
-          "Diskusikan perasaan dan respons terhadap halusinasi",
           "Anjurkan memonitor sendiri situasi terjadinya halusinasi",
           "Anjurkan bicara pada orang yang dipercaya untuk memberi dukungan dan umpan balik korektif terhadap halusinasi",
           "Anjurkan melakukan distraksi (mis: mendengarkan music, melakukan aktivitas dan Teknik relaksasi)",
@@ -8854,12 +9079,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Periksa status mental, status sensori, dan tingkat kenyamanan (mis: nyeri, kelelahan)"
         ],
         "terapeutik": [
+          "Diskusikan tingkat toleransi terhadap beban sensori (mis: bising, terlalu terang)",
           "Batasi stimulus lingkungan (mis: cahaya, suara, aktivitas)",
           "Jadwalkan aktivitas harian dan waktu istirahat",
           "Kombinasikan prosedur/Tindakan dalam satu waktu, sesuai kebutuhan"
         ],
         "edukasi": [
-          "Diskusikan tingkat toleransi terhadap beban sensori (mis: bising, terlalu terang)",
           "Ajarkan cara meminimalisasi stimulus (mis: mengatur pencahayaan ruangan, mengurangi kebisingan, membatasi kunjungan)"
         ],
         "kolaborasi": [
@@ -8883,11 +9108,11 @@ export const allDiagnosesData: Diagnosis[] = [
           "Lakukan supervisi dan survelensi dalam memonitor Tindakan",
           "Beri posisi nyaman untuk mencegah aspirasi dan kerusakan kulit",
           "Ubah posisi tubuh secara periodik",
-          "Latih rentang gerak sendi sesuai kondisi pasien"
+          "Libatkan pasien dan/atau keluarga dalam membuat keputusan"
         ],
         "edukasi": [
-          "Libatkan pasien dan/atau keluarga dalam membuat keputusan",
-          "Jelaskan tujuan dan prosedur pengekangan"
+          "Jelaskan tujuan dan prosedur pengekangan",
+          "Latih rentang gerak sendi sesuai kondisi pasien"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian agen psikotropika untuk pengekangan kimiawi"
@@ -8934,6 +9159,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penguatan negatif berulang",
     "Ketidaksesuaian budaya"
   ],
+  "sumber": "https://perawat.org/harga-diri-rendah-kronis/",
   "slki": {
     "kode": "L.09069",
     "nama": "Harga diri meningkat",
@@ -8959,6 +9185,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi harapan untuk mengendalikan perilaku"
         ],
         "terapeutik": [
+          "Diskusikan tanggung jawab terhadap perilaku",
           "Jadwalkan kegiatan terstruktur",
           "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
           "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -8973,7 +9200,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
         ],
         "edukasi": [
-          "Diskusikan tanggung jawab terhadap perilaku",
           "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
         ]
       }
@@ -8990,14 +9216,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -9005,12 +9223,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -9021,14 +9247,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9039,23 +9270,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9098,6 +9324,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Riwayat penolakan",
     "Transisi perkembangan"
   ],
+  "sumber": "https://perawat.org/harga-diri-rendah-situasional/",
   "slki": {
     "kode": "L.09069",
     "nama": "Harga diri meningkat",
@@ -9121,6 +9348,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi harapan untuk mengendalikan perilaku"
         ],
         "terapeutik": [
+          "Diskusikan tanggung jawab terhadap perilaku",
           "Jadwalkan kegiatan terstruktur",
           "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
           "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -9135,7 +9363,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
         ],
         "edukasi": [
-          "Diskusikan tanggung jawab terhadap perilaku",
           "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
         ]
       }
@@ -9152,14 +9379,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -9167,12 +9386,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -9183,14 +9410,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9201,23 +9433,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9252,6 +9479,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Pembatasan aktivitas jangka Panjang",
     "Pengasingan"
   ],
+  "sumber": "https://perawat.org/keputusasaan/",
   "slki": {
     "kode": "L.09068",
     "nama": "Harapan meningkat",
@@ -9275,14 +9503,16 @@ export const allDiagnosesData: Diagnosis[] = [
           "Buat pernyataan suportif atau empati selama fase berduka",
           "Lakukan sentuhan untuk memberikan dukungan (mis: merangkul, menepuk-nepuk)",
           "Tetap Bersama pasien dan pastikan keamanan selama ansietas, jika perlu",
-          "Kurangi tuntutan berpikir saat sakit atau lelah",
-          "Rujuk untuk konseling, jika perlu"
+          "Kurangi tuntutan berpikir saat sakit atau lelah"
         ],
         "edukasi": [
           "Jelaskan konsekuensi tidak menghadapi rasa bersalah dan malu",
           "Anjurkan mengungkapkan perasaan yang dialami (mis: ansietas, marah, sedih)",
           "Anjurkan mengungkapkan pengalaman emosional sebelumnya dan pola respons yang biasa digunakan",
           "Ajarkan penggunaan mekanisme pertahanan yang tepat"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling, jika perlu"
         ]
       }
     },
@@ -9296,18 +9526,18 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
           "Pandu mengingat Kembali kenangan yang menyenangkan",
+          "Libatkan pasien secara aktif dalam perawatan",
           "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
           "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+        ],
+        "edukasi": [
+          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
           "Latih menyusun tujuan yang sesuai dengan harapan",
           "Latih cara mengembangkan spiritual diri",
           "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-        ],
-        "edukasi": [
-          "Libatkan pasien secara aktif dalam perawatan",
-          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
         ]
       }
     },
@@ -9318,14 +9548,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9336,23 +9571,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9365,18 +9595,15 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Konsep Diri",
   "definisi": "Pola persepsi diri yang cukup untuk merasa sejahtera dan dapat ditingkatkan",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [],
   "tandaGejala": {
     "subjektif": [
       "Mengekspresikan keinginan untuk meningkatkan konsep diri",
       "Mengekspresikan kepuasan dengan diri, harga diri, penampulan peran, citra tubuh, dan identitas pribadi"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-konsep-diri/",
   "slki": {
     "kode": "L.09076",
     "nama": "Konsep diri membaik",
@@ -9401,14 +9628,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -9416,12 +9635,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -9434,14 +9661,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -9451,7 +9677,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     },
@@ -9462,14 +9689,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9480,23 +9712,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9509,7 +9736,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Koping Keluarga",
   "definisi": "Pola adaptasi anggota keluarga dalam mengatasi situasi yang dialami klien secara efektif dan menunjukkan keinginan serta kesiapan untuk meningkatkan Kesehatan keluarga dan klien",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "koping",
     "cope",
@@ -9519,12 +9746,9 @@ export const allDiagnosesData: Diagnosis[] = [
     "subjektif": [
       "Anggota keluarga menetapkan tujuan untuk meningkatkan gaya hidup sehat",
       "Anggota keluarga menetapkan sasaran untuk meningkatkan kesehatan"
-    ],
-    "objektif": [
-      "Tidak tersedia"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-koping-keluarga/",
   "slki": {
     "kode": "L.09089",
     "nama": "Status koping keluarga membaik",
@@ -9549,7 +9773,8 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
           "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
-          "Fasilitasi pengungkapan perasaan antara pasien dan  keluarga atau antar anggota keluarga",
+          "Diskusikan rencana medis dan perawatan",
+          "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
           "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
           "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
           "Fasilitasi pemenuhan kebutuhan dasar keluarga (mis: tempat tinggal, makanan, pakaian)",
@@ -9557,13 +9782,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
           "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
           "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-          "Berikan kesempatan berkunjung bagi anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Berikan kesempatan berkunjung bagi anggota keluarga"
         ],
         "edukasi": [
-          "Diskusikan rencana medis dan perawatan",
           "Informasikan kemajuan pasien secara berkala",
-          "Informasikan fasilitas perawatan  Kesehatan yang tersedia"
+          "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -9576,11 +9802,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Ciptakan hubungan terapeutik pasien dengan keluarga dalam perawatan",
+          "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
           "Motivasi keluarga mengembangkan aspek positif rencana perawatan",
           "Fasilitasi keluarga membuat keputusan perawatan"
         ],
         "edukasi": [
-          "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
           "Jelaskan kondisi pasien kepada keluarga",
           "Informasikan tingkat ketergantungan pasien kepada keluarga",
           "Informasikan harapan pasien kepada keluarga",
@@ -9596,14 +9822,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9614,23 +9845,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9643,7 +9869,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Koping Komunitas",
   "definisi": "Pola adaptasi dan penyelesaian masalah komunitas yang memuaskan untuk memenuhi tuntutan atau kebutuhan masyarakat, serta dapat ditingkatkan untuk penatalaksanaan masalah saat ini dan mendatang",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "koping",
     "cope",
@@ -9658,7 +9884,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Terdapat sumber-sumber daya yang adekuat untuk mengatasi stresor"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-koping-komunitas/",
   "slki": {
     "kode": "L.09089",
     "nama": "Status koping komunitas membaik",
@@ -9690,6 +9916,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Buat aturan dan norma dalam kelompok, terutama kerahasiaan dalam kelompok",
           "Sepakati jumlah sesi yang diperlukan dalam kelompok",
           "Bangun rasa tanggung jawab dalam kelompok",
+          "Diskusikan penyelesaian masalah dalam kelompok",
           "Berikan kesempatan individu untuk berhenti sejenak saat merasa distres akibat topik tertentu sampai mampu berpartisipasi Kembali",
           "Berikan kesempatan istirahat di setiap sesi untuk memfasilitasi percakapan individual dalam kelompok",
           "Berikan kesempatan saling mendukung dalam kelompok terkait masalah dan penyelesaian masalah",
@@ -9700,7 +9927,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Akhiri kegiatan sesuai sesi yang disepakati"
         ],
         "edukasi": [
-          "Diskusikan penyelesaian masalah dalam kelompok",
           "Anjurkan anggota kelompok mendengarkan dan memberi dukungan saat mendiskusikan masalah dan perasaan",
           "Anjurkan bersikap jujur dalam menceritakan perasaan dan masalah",
           "Anjurkan setiap anggota kelompok mengemukakan ketidakpuasan, keluhan, kritik dalam kelompok dengan cara santun",
@@ -9722,16 +9948,16 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan dukungan dan caring dalam pelayanan",
           "Motivasi berpartisipasi dalam kegiatan sosial dan masyarakat",
           "Motivasi membina hubungan dengan pihak yang memiliki kebutuhan yang sama",
-          "Rujuk ke kelompok swadaya"
+          "Libatkan keluarga, orang penting, dan teman dalam perawatan"
         ],
         "edukasi": [
-          "Libatkan keluarga, orang penting, dan teman dalam perawatan",
           "Jelaskan hambatan pada sistem pendukung",
           "Informasikan jaringan sosial yang tersedia",
           "Informasikan tingkat sistem pendukung (mis: keluarga, teman, dan masyarakat)",
           "Anjurkan keluarga terlibat dalam perawatan"
         ],
         "kolaborasi": [
+          "Rujuk ke kelompok swadaya",
           "Kolaborasi dengan program pencegahan atau pengobatan berbasis masyarakat, jika perlu"
         ]
       }
@@ -9764,6 +9990,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Lingkungan tidak mendukung perawatan/pengobatan",
     "Interaksi interpersonal tidak memuaskan"
   ],
+  "sumber": "https://perawat.org/ketidakberdayaan/",
   "slki": {
     "kode": "L.09071",
     "nama": "Keberdayaan meningkat",
@@ -9784,18 +10011,18 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
           "Pandu mengingat Kembali kenangan yang menyenangkan",
+          "Libatkan pasien secara aktif dalam perawatan",
           "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
           "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+        ],
+        "edukasi": [
+          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
           "Latih menyusun tujuan yang sesuai dengan harapan",
           "Latih cara mengembangkan spiritual diri",
           "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-        ],
-        "edukasi": [
-          "Libatkan pasien secara aktif dalam perawatan",
-          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
         ]
       }
     },
@@ -9806,14 +10033,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9824,23 +10056,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -9875,6 +10102,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Resistensi keluarga terhadap perawatan/pengobatan yang kompleks",
     "Ketidakmampuan orang terdekat mengungkapkan perasaan"
   ],
+  "sumber": "https://perawat.org/ketidakmampuan-koping-keluarga/",
   "slki": {
     "kode": "L.09088",
     "nama": "Status koping keluarga membaik",
@@ -9897,11 +10125,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons emosional terhadap kondisi saat ini",
           "Identifikasi beban prognosis secara psikologis",
           "Identifikasi pemahaman tentang keputusan perawatan setelah pulang",
-          "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga  kesehatan"
+          "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga kesehatan"
         ],
         "terapeutik": [
           "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
           "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+          "Diskusikan rencana medis dan perawatan",
           "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
           "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
           "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -9910,13 +10139,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
           "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
           "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-          "Berikan kesempatan berkunjung bagi anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Berikan kesempatan berkunjung bagi anggota keluarga"
         ],
         "edukasi": [
-          "Diskusikan rencana medis dan perawatan",
           "Informasikan kemajuan pasien secara berkala",
           "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -9927,14 +10157,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -9945,23 +10180,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -10001,6 +10231,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurangnya dukungan sistem pendukung (support system)",
     "Harapan yang tidak realistis"
   ],
+  "sumber": "https://perawat.org/koping-defensif/",
   "slki": {
     "kode": "L.09086",
     "nama": "Status koping membaik",
@@ -10029,14 +10260,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -10044,12 +10267,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -10062,14 +10293,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -10079,7 +10309,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     },
@@ -10090,14 +10321,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -10108,23 +10344,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -10160,6 +10391,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakcukupan sumber daya masyarakat (mis: istirahat, rekreasi, dukungan sosial)",
     "Tidak adanya sistem masyarakat"
   ],
+  "sumber": "https://perawat.org/koping-komunitas-tidak-efektif/",
   "slki": {
     "kode": "L.09089",
     "nama": "Status koping komunitas membaik",
@@ -10182,7 +10414,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi faktor-faktor yang dapat meningkatkan dan menurunkan motivasi perilaku hidup bersih dan sehat"
         ],
         "terapeutik": [
-          "Sediakan materi dan media Pendidikan  Kesehatan",
+          "Sediakan materi dan media Pendidikan Kesehatan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan untuk bertanya"
         ],
@@ -10198,15 +10430,15 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Manajemen Lingkungan Komunitas",
       "tindakan": {
         "observasi": [
+          "Lakukan skrining risiko gangguan Kesehatan lingkungan",
           "Identifikasi faktor risiko Kesehatan yang diketahui"
         ],
         "terapeutik": [
-          "Lakukan skrining risiko gangguan Kesehatan lingkungan",
-          "Libatkan partisipasi masyarakat dalam memelihara keamanan lingkungan",
-          "Promosikan kebijakan pemerintah untuk mengurangi risiko penyakit",
-          "Berikan Pendidikan Kesehatan untuk kelompok risiko"
+          "Libatkan partisipasi masyarakat dalam memelihara keamanan lingkungan"
         ],
         "edukasi": [
+          "Promosikan kebijakan pemerintah untuk mengurangi risiko penyakit",
+          "Berikan Pendidikan Kesehatan untuk kelompok risiko",
           "Informasikan layanan Kesehatan ke individu, keluarga, kelompok berisiko dan masyarakat"
         ],
         "kolaborasi": [
@@ -10279,6 +10511,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kerentanan personalitas",
     "Ketidakpastian"
   ],
+  "sumber": "https://perawat.org/koping-tidak-efektif/",
   "slki": {
     "kode": "L.09086",
     "nama": "Status koping membaik",
@@ -10304,17 +10537,17 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi mengklarifikasi nilai dan harapan yang membantu membuat pilihan",
+          "Diskusikan kelebihan dan kekurangan dari setiap solusi",
           "Fasilitasi melihat situasi secara realistic",
           "Motivasi mengungkapkan tujuan perawatan yang diharapkan",
           "Fasilitasi pengambilan keputusan secara kolaboratif",
           "Hormati hak pasien untuk menerima atau menolak informasi",
           "Fasilitasi menjelaskan keputusan kepada orang lain, jika perlu",
-          "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya",
-          "Berikan informasi yang diminta pasien"
+          "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya"
         ],
         "edukasi": [
-          "Diskusikan kelebihan dan kekurangan dari setiap solusi",
-          "Jelaskan alternatif solusi secara jelas"
+          "Jelaskan alternatif solusi secara jelas",
+          "Berikan informasi yang diminta pasien"
         ],
         "kolaborasi": [
           "Kolaborasi dengan tenaga Kesehatan lain dalam memfasilitasi pengambilan keputusan"
@@ -10336,8 +10569,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
           "Fasilitasi diskusi tentang peran orang tua, jika perlu",
           "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-          "Rujuk dalam kelompok untuk mempelajari peran baru"
+          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
         ],
         "edukasi": [
           "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -10345,6 +10577,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
           "Diskusikan strategi positif untuk mengelola perubahan peran",
           "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+        ],
+        "kolaborasi": [
+          "Rujuk dalam kelompok untuk mempelajari peran baru"
         ]
       }
     },
@@ -10355,14 +10590,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -10373,23 +10613,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -10432,6 +10667,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penyakit kronis yang menghabiskan kemampuan dukungan orang terdekat",
     "Krisis situasional yang dialami orang terdekat"
   ],
+  "sumber": "https://perawat.org/penurunan-koping-keluarga/",
   "slki": {
     "kode": "L.09088",
     "nama": "Status koping keluarga membaik",
@@ -10459,6 +10695,7 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
           "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+          "Diskusikan rencana medis dan perawatan",
           "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
           "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
           "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -10467,13 +10704,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
           "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
           "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-          "Berikan kesempatan berkunjung bagi anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Berikan kesempatan berkunjung bagi anggota keluarga"
         ],
         "edukasi": [
-          "Diskusikan rencana medis dan perawatan",
           "Informasikan kemajuan pasien secara berkala",
           "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -10484,14 +10722,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -10502,23 +10745,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -10554,6 +10792,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakpercayaan terhadap kemampuan mengatasi masalah",
     "Ancaman terhadap realitas yang tidak menyenangkan"
   ],
+  "sumber": "https://perawat.org/penyangkalan-tidak-efektif/",
   "slki": {
     "kode": "L.09082",
     "nama": "Penerimaan meningkat",
@@ -10574,14 +10813,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -10591,7 +10829,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     },
@@ -10602,14 +10841,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -10620,23 +10864,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -10652,9 +10891,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Menunjukkan penolakan terhadap perubahan status Kesehatan",
       "Gagal melakukan Tindakan pencegahan masalah Kesehatan",
@@ -10670,6 +10906,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Sikap negatif terhadap pelayanan Kesehatan",
     "Pemilihan gaya hidup yang tidak sehat (mis: merokok, konsumsi alkohol berlebihan)"
   ],
+  "sumber": "https://perawat.org/perilaku-kesehatan-cenderung-berisiko/",
   "slki": {
     "kode": "L.12107",
     "nama": "Perilaku Kesehatan membaik",
@@ -10709,22 +10946,18 @@ export const allDiagnosesData: Diagnosis[] = [
 },
 {
   "id": "0100",
-  "slug": "risko-distres-spiritual",
+  "slug": "risiko-distres-spiritual",
   "kode": "D.0100",
-  "nama": "Risko Distres Spiritual",
+  "nama": "Risiko Distres Spiritual",
   "definisi": "Berisiko mengalami gangguan keyakinan atau sistem nilai pada individu atau kelompok berupa kekuatan, harapan, dan makna hidup",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "spiritual",
     "agama",
     "ibadah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Perubahan hidup",
     "Perubahan lingkungan",
     "Bencana alam",
@@ -10744,6 +10977,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berpisah dengan sistem pendukung",
     "Stres"
   ],
+  "sumber": "https://perawat.org/risiko-distres-spiritual/",
   "slki": {
     "kode": "L.09091",
     "nama": "Status spiritual membaik",
@@ -10765,13 +10999,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi mengidentifikasi masalah spiritual",
           "Fasilitasi mengidentifikasi hambatan dalam pengenalan diri",
           "Fasilitasi mengeksplorasi keyakinan terkait pemulihan tubuh, pikiran, dan jiwa",
-          "Fasilitasi hubungan persahabatan dengan orang lain dan pelayanan keagamaan",
-          "Rujuk pada pemuka agama/kelompok agama, jika perlu",
-          "Rujuk kepada kelompok pendukung, swabantu, atau program  spiritual, jika perlu"
+          "Fasilitasi hubungan persahabatan dengan orang lain dan pelayanan keagamaan"
         ],
         "edukasi": [
           "Anjurkan membuat komitmen spiritual berdasarkan keyakinan dan nilai",
           "Anjurkan berpartisipasi dalam kegiatan ibadah (hari raya, ritual) dan meditasi"
+        ],
+        "kolaborasi": [
+          "Rujuk pada pemuka agama/kelompok agama, jika perlu",
+          "Rujuk kepada kelompok pendukung, swabantu, atau program spiritual, jika perlu"
         ]
       }
     },
@@ -10814,17 +11050,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Harga Diri Rendah Kronis",
   "definisi": "Berisiko mengalami evaluasi atau perasaan negatif terhadap diri sendiri atau kemampuan klien yang berlangsung dalam waktu lama dan terus menerus",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "harga diri",
     "self esteem",
     "percaya diri"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Gangguan psikiatrik",
     "Kegagalan berulang",
     "Ketidaksesuaian budaya",
@@ -10837,6 +11069,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perasaan kurang didukung orang lain",
     "Pengalaman traumatik"
   ],
+  "sumber": "https://perawat.org/risiko-harga-diri-rendah-kronis/",
   "slki": {
     "kode": "L.09069",
     "nama": "Harga diri meningkat",
@@ -10866,14 +11099,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -10881,12 +11106,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -10897,14 +11130,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -10915,23 +11153,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     },
@@ -10948,20 +11181,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Motivasi kesabaran dalam mengembangkan suatu hubungan",
           "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
           "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-          "Berikan umpan balik positif dalam perawatan diri",
-          "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-          "Latih mengekspresikan marah dengan tepat"
-        ],
-        "edukasi": [
           "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
           "Diskusikan perencanaan kegiatan di masa depan",
+          "Berikan umpan balik positif dalam perawatan diri",
+          "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+        ],
+        "edukasi": [
           "Anjurkan berinteraksi dengan orang lain secara bertahap",
           "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
           "Anjurkan berbagi pengalaman dengan orang lain",
           "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
           "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+          "Latih mengekspresikan marah dengan tepat"
         ]
       }
     }
@@ -10974,17 +11207,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Harga Diri Rendah Situasional",
   "definisi": "Berisiko mengalami evaluasi atau perasaan negatif terhadap diri sendiri atau kemampuan klien sebagai respon terhadap situasi saat ini",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "harga diri",
     "self esteem",
     "percaya diri"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Gangguan gambaran diri",
     "Gangguan fungsi",
     "Gangguan peran sosial",
@@ -11001,6 +11230,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
     "Transisi perkembangan"
   ],
+  "sumber": "https://perawat.org/risiko-harga-diri-rendah-situasional/",
   "slki": {
     "kode": "L.09069",
     "nama": "Harga diri meningkat",
@@ -11033,8 +11263,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
           "Fasilitasi diskusi tentang peran orang tua, jika perlu",
           "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-          "Rujuk dalam kelompok untuk mempelajari peran baru"
+          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
         ],
         "edukasi": [
           "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -11042,6 +11271,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
           "Diskusikan strategi positif untuk mengelola perubahan peran",
           "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+        ],
+        "kolaborasi": [
+          "Rujuk dalam kelompok untuk mempelajari peran baru"
         ]
       }
     },
@@ -11057,14 +11289,6 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi terlibat dalam verbalisasi positif untuk diri sendiri",
           "Motivasi menerima tantangan atau hal baru",
-          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
-          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri",
-          "Latih peningkatan tanggung jawab untuk diri sendiri",
-          "Latih pernyataan/kemampuan positif diri",
-          "Latih cara berfikir dan berperilaku positif",
-          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
-        ],
-        "edukasi": [
           "Diskusikan pernyataan tentang harga diri",
           "Diskusikan kepercayaan terhadap penilaian diri",
           "Diskusikan pengalaman yang meningkatkan harga diri",
@@ -11072,12 +11296,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan alasan mengkritik diri atau rasa bersalah",
           "Diskusikan penetapan tujuan realistis untuk mencapai harga diri yang lebih tinggi",
           "Diskusikan Bersama keluarga untuk menetapkan harapan dan Batasan yang jelas",
+          "Berikan umpan balik positif atas peningkatan mencapai tujuan",
+          "Fasilitasi lingkungan dan aktivitas yang meningkatkan diri"
+        ],
+        "edukasi": [
           "Jelaskan kepada keluarga pentingnya dukungan dalam perkembangan konsep positif diri pasien",
           "Anjurkan mengidentifikasi kekuatan yang dimiliki",
           "Anjurkan mempertahankan kontak mata saat berkomunikasi dengan orang lain",
           "Anjurkan membuka diri terhadap kritik negatif",
           "Anjurkan mengevaluasi perilaku",
-          "Ajarkan cara mengatasi bullying"
+          "Ajarkan cara mengatasi bullying",
+          "Latih peningkatan tanggung jawab untuk diri sendiri",
+          "Latih pernyataan/kemampuan positif diri",
+          "Latih cara berfikir dan berperilaku positif",
+          "Latih meningkatkan kepercayaan pada kemampuan dalam menangani situasi"
         ]
       }
     },
@@ -11090,14 +11322,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -11107,7 +11338,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     }
@@ -11120,17 +11352,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Ketidakberdayaan",
   "definisi": "Berisiko mengalami persepsi bahwa tindakan seseorang tidak akan mempengaruhi hasil secara signifikan; persepsi kurang kontrol pada situasi saat ini atau yang akan datang",
   "kategori": "Integritas ego",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "ketidakberdayaan",
     "daya",
     "kontrol"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Perjalanan penyakit yang berlangsung lama atau tidak dapat diprediksi",
     "Harga diri rendah yang berlangsung lama",
     "Status ekonomi rendah",
@@ -11143,6 +11371,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurang terpapar informasi",
     "Kecemasan"
   ],
+  "sumber": "https://perawat.org/risiko-ketidakberdayaan/",
   "slki": {
     "kode": "L.09071",
     "nama": "Keberdayaan meningkat",
@@ -11163,18 +11392,18 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Sadarkan bahwa kondisi yang dialami memiliki nilai penting",
           "Pandu mengingat Kembali kenangan yang menyenangkan",
+          "Libatkan pasien secara aktif dalam perawatan",
           "Kembangkan rencana perawatan yang melibatkan tingkat pencapaian tujuan sederhana sampai dengan kompleks",
           "Berikan kesempatan kepada pasien dan keluarga terlibat dengan dukungan kelompok",
-          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual",
+          "Ciptakan lingkungan yang memudahkan mempraktikkan kebutuhan spiritual"
+        ],
+        "edukasi": [
+          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
+          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
+          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain",
           "Latih menyusun tujuan yang sesuai dengan harapan",
           "Latih cara mengembangkan spiritual diri",
           "Latih cara mengenang dan menikmati masa lalu (mis: prestasi, pengalaman)"
-        ],
-        "edukasi": [
-          "Libatkan pasien secara aktif dalam perawatan",
-          "Anjurkan mengungkapkan perasaan terhdap kondisi dengan realistis",
-          "Anjurkan mempertahankan hubungan (mis: menyebutkan nama orang yang dicintai)",
-          "Anjurkan mempertahankan hubungan terapeutik dengan orang lain"
         ]
       }
     },
@@ -11185,14 +11414,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -11203,23 +11437,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -11254,6 +11483,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kecelakaan",
     "Saksi pembunuhan"
   ],
+  "sumber": "https://perawat.org/sindrom-pasca-trauma/",
   "slki": {
     "kode": "L.09073",
     "nama": "Ketahanan personal meningkat",
@@ -11283,10 +11513,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Motivasi agar mau mengungkapkan perasaan kehilangan",
           "Motivasi untuk menguatkan dukungan keluarga atau orang terdekat",
           "Fasilitasi melakukan kebiasaan sesuai dengan budaya, agama, dan norma sosial",
-          "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)"
+          "Fasilitasi mengekspresikan perasaan dengan cara yang nyaman (mis: membaca buku, menulis, menggambar, atau bermain)",
+          "Diskusikan strategi koping yang dapat digunakan"
         ],
         "edukasi": [
-          "Diskusikan strategi koping yang dapat digunakan",
           "Jelaskan kepada pasien dan keluarga bahwa sikap mengingkari, marah, tawar menawar, depresi, dan menerima adalah wajar dalam menghadapi kehilangan",
           "Anjurkan mengidentifikasi ketakutan terbesar pada kehilangan",
           "Anjurkan mengekspresikan perasaan tentang kehilangan",
@@ -11311,17 +11541,17 @@ export const allDiagnosesData: Diagnosis[] = [
           "Gunakan pendekatan yang tenang dan meyakinkan",
           "Tempatkan barang pribadi yang memberikan kenyamanan",
           "Motivasi mengidentifikasi situasi yang memicu kecemasan",
-          "Latih kegiatan pengalihan untuk mengurangi ketegangan",
-          "Latih penggunaan mekanisme pertahanan diri yang tepat",
-          "Latih Teknik relaksasi"
+          "Diskusikan perencanaan realistis tentang peristiwa yang akan datang"
         ],
         "edukasi": [
-          "Diskusikan perencanaan realistis tentang peristiwa yang akan datang",
           "Jelaskan prosedur, termasuk sensasi yang mungkin dialami",
           "Informasikan secara faktual mengenai diagnosis, pengobatan, dan prognosis",
           "Anjurkan keluarga untuk tetap Bersama pasien, jika perlu",
           "Anjurkan melakukan kegiatan yang tidak kompetitif, sesuai kebutuhan",
-          "Anjurkan mengungkapkan perasaan dan persepsi"
+          "Anjurkan mengungkapkan perasaan dan persepsi",
+          "Latih kegiatan pengalihan untuk mengurangi ketegangan",
+          "Latih penggunaan mekanisme pertahanan diri yang tepat",
+          "Latih Teknik relaksasi"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian obat antiansietas, jika perlu"
@@ -11355,6 +11585,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Maladaptasi",
     "Stres berlebihan"
   ],
+  "sumber": "https://perawat.org/waham/",
   "slki": {
     "kode": "L.09090",
     "nama": "Status orientasi membaik",
@@ -11378,17 +11609,17 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Bina hubungan interpersonal saling percaya",
           "Tunjukkan sikap tidak menghakimi secara konsisten",
+          "Diskusikan waham dengan berfokus pada perasaan yang mendasari waham (“Anda terlihat seperti sedang merasa ketakutan”)",
           "Hindari perdebatan tentang keyakinan yang keliru, nyatakan keraguan sesuai fakta",
           "Hindari memperkuat gagasan waham",
           "Sediakan lingkungan aman dan nyaman",
           "Berikan aktivitas rekreasi dan pengalihan sesuai kebutuhan",
-          "Lakukan intervensi pengontrolan perilaku waham (Mis: limit setting, pembatasan wilayah, pengekangan fisik, atau seklusi)",
-          "Latih manajemen stres"
+          "Lakukan intervensi pengontrolan perilaku waham (Mis: limit setting, pembatasan wilayah, pengekangan fisik, atau seklusi)"
         ],
         "edukasi": [
-          "Diskusikan waham dengan berfokus pada perasaan yang mendasari waham (“Anda terlihat seperti sedang merasa ketakutan”)",
           "Anjurkan mengungkapkan dan memvalidasi waham (uji realitas) dengan orang yang dipercaya (pemberi asuhan/keluarga)",
           "Anjurkan melakukan rutinitas harian secara konsisten",
+          "Latih manajemen stres",
           "Jelaskan tentang waham serta penyakit terkait (mis: delirium, skizofrenia, atau depresi), cara mengatasi dan obat yang diberikan"
         ],
         "kolaborasi": [
@@ -11438,9 +11669,6 @@ export const allDiagnosesData: Diagnosis[] = [
     "pertumbuhan"
   ],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Tidak mampu melakukan keterampilan atau perilaku khas sesuai usia (fisik, bahasa, motorik, psikososial)",
       "Pertumbuhan fisik terganggu"
@@ -11454,6 +11682,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Terpisah dari orang tua dan/atau orang terdekat",
     "Defisiensi stimulus"
   ],
+  "sumber": "https://perawat.org/gangguan-tumbuh-kembang/",
   "slki": {
     "kode": "",
     "nama": "Status perkembangan membaik",
@@ -11485,8 +11714,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi anak melatih keterampilan pemenuhan kebutuhan secara mandiri (mis: makan, sikat gigi, cuci tangan, memakai baju)",
           "Bernyanyi Bersama anak lagu-lagu yang disukai",
           "Bacakan cerita atau dongeng",
-          "Dukung partisipasi anak di sekolah, ekstrakulikuler dan aktivitas komunitas",
-          "Rujuk untuk konseling, jika perlu"
+          "Dukung partisipasi anak di sekolah, ekstrakulikuler dan aktivitas komunitas"
         ],
         "edukasi": [
           "Jelaskan orang tua dan/atau pengasuh tentang milestone perkembangan anak dan perilaku anak",
@@ -11494,6 +11722,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan orang tua berinteraksi dengan anaknya",
           "Ajarkan anak keterampilan berinteraksi",
           "Ajarkan anak teknik asertif"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling, jika perlu"
         ]
       }
     },
@@ -11513,18 +11744,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan mainan yang sesuai dengan usia anak",
           "Bernyanyi Bersama anak lagu-lagu yang disukai anak",
           "Bacakan cerita/dongeng untuk anak",
+          "Diskusikan bersama remaja tujuan dan harapannya",
           "Sediakan kesempatan dan alat-alat untuk menggambar, melukis, dan mewarnai",
-          "Sediakan mainan berupa puzzle dan maze",
-          "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh",
-          "Rujuk untuk konseling, jika perlu"
+          "Sediakan mainan berupa puzzle dan maze"
         ],
         "edukasi": [
-          "Diskusikan bersama remaja tujuan dan harapannya",
           "Jelaskan nama-nama benda obyek yang ada di lingkungan sekitar",
           "Ajarkan pengasuh milestones perkembangan dan perilaku yang dibentuk",
           "Ajarkan sikap kooperatif, bukan kompetisi diantara anak",
           "Ajarkan anak cara meminta bantuan dari anak lain, jika perlu",
-          "Ajarkan teknik asertif pada anak dan remaja"
+          "Ajarkan teknik asertif pada anak dan remaja",
+          "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling, jika perlu"
         ]
       }
     },
@@ -11536,7 +11769,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi tahap perkembangan remaja"
         ],
         "terapeutik": [
-          "Sediakan bimbingan dan konseling  Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
+          "Sediakan bimbingan dan konseling Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
           "Tingkatkan personal hygiene dan penampilan diri",
           "Dukung partisipasi dalam olahraga yang aman secara teratur",
           "Fasilitasi kemampuan pembuatan keputusan",
@@ -11545,13 +11778,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi rasa tanggung jawab pada diri dan orang lain",
           "Dukung respons anti-kekerasan dalam menyelesaikan konflik",
           "Dukung perkembangan dan pertahankan hubungan sosial",
-          "Dukung aktivitas ekstrakulikuler",
-          "Rujuk untuk konseling atau hipnoterapi, jika perlu"
+          "Dukung aktivitas ekstrakulikuler"
         ],
         "edukasi": [
           "Jelaskan perkembangan normal remaja",
           "Ajarkan untuk mengenali masalah Kesehatan dan penyimpangan pada masa remaja (mis: anemia, masalah Kesehatan gigi, kematangan seksual abnormal, alkohol, rokok, penyalahgunaan obat-obatan, gangguan citra tubuh, harga diri rendah)",
           "Ajarkan strategi pencegahan penyalahgunaan obat, alkohol, dan rokok."
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling atau hipnoterapi, jika perlu"
         ]
       }
     }
@@ -11564,13 +11799,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Gangguan Perkembangan",
   "definisi": "Berisiko mengalami gangguan untuk berkembang sesuai dengan kelompok usianya",
   "kategori": "Pertumbuhan dan Perkembangan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Ketidakadekuatan nutrisi",
     "Ketidakadekuatan perawatan prenatal",
     "Keterlambatan perawatan prenatal",
@@ -11594,6 +11825,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kejadian bencana",
     "Ekonomi lemah"
   ],
+  "sumber": "https://perawat.org/risiko-gangguan-perkembangan/",
   "slki": {
     "kode": "L.10101",
     "nama": "Status perkembangan membaik",
@@ -11619,18 +11851,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan mainan yang sesuai dengan usia anak",
           "Bernyanyi Bersama anak lagu-lagu yang disukai anak",
           "Bacakan cerita/dongeng untuk anak",
+          "Diskusikan bersama remaja tujuan dan harapannya",
           "Sediakan kesempatan dan alat-alat untuk menggambar, melukis, dan mewarnai",
-          "Sediakan mainan berupa puzzle dan maze",
-          "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh",
-          "Rujuk untuk konseling, jika perlu"
+          "Sediakan mainan berupa puzzle dan maze"
         ],
         "edukasi": [
-          "Diskusikan bersama remaja tujuan dan harapannya",
           "Jelaskan nama-nama benda obyek yang ada di lingkungan sekitar",
           "Ajarkan pengasuh milestones perkembangan dan perilaku yang dibentuk",
           "Ajarkan sikap kooperatif, bukan kompetisi diantara anak",
           "Ajarkan anak cara meminta bantuan dari anak lain, jika perlu",
-          "Ajarkan teknik asertif pada anak dan remaja"
+          "Ajarkan teknik asertif pada anak dan remaja",
+          "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling, jika perlu"
         ]
       }
     },
@@ -11642,7 +11876,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi tahap perkembangan remaja"
         ],
         "terapeutik": [
-          "Sediakan bimbingan dan konseling  Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
+          "Sediakan bimbingan dan konseling Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
           "Tingkatkan personal hygiene dan penampilan diri",
           "Dukung partisipasi dalam olahraga yang aman secara teratur",
           "Fasilitasi kemampuan pembuatan keputusan",
@@ -11651,13 +11885,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi rasa tanggung jawab pada diri dan orang lain",
           "Dukung respons anti-kekerasan dalam menyelesaikan konflik",
           "Dukung perkembangan dan pertahankan hubungan sosial",
-          "Dukung aktivitas ekstrakulikuler",
-          "Rujuk untuk konseling atau hipnoterapi, jika perlu"
+          "Dukung aktivitas ekstrakulikuler"
         ],
         "edukasi": [
           "Jelaskan perkembangan normal remaja",
           "Ajarkan untuk mengenali masalah Kesehatan dan penyimpangan pada masa remaja (mis: anemia, masalah Kesehatan gigi, kematangan seksual abnormal, alkohol, rokok, penyalahgunaan obat-obatan, gangguan citra tubuh, harga diri rendah)",
           "Ajarkan strategi pencegahan penyalahgunaan obat, alkohol, dan rokok."
+        ],
+        "kolaborasi": [
+          "Rujuk untuk konseling atau hipnoterapi, jika perlu"
         ]
       }
     }
@@ -11670,13 +11906,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Gangguan Pertumbuhan",
   "definisi": "Berisiko mengalami gangguan untuk bertumbuh sesuai dengan kelompok usianya",
   "kategori": "Pertumbuhan dan Perkembangan",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Ketidakadekuatan nutrisi",
     "Penyakit kronis",
     "Nafsu makan tidak terkontrol",
@@ -11691,6 +11923,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penganiayaan (mis: fisik, psikologis, seksual)",
     "Ekonomi lemah"
   ],
+  "sumber": "https://perawat.org/risiko-gangguan-pertumbuhan/",
   "slki": {
     "kode": "L.10102",
     "nama": "Status pertumbuhan membaik",
@@ -11714,12 +11947,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Gunakan instrument skrining yang valid dan akurat",
           "Sediakan lingkungan yang nyaman selama prosedur skrining Kesehatan",
           "Lakukan anamnesia, Riwayat Kesehatan, faktor risiko, dan pengobatan, jika perlu",
-          "Lakukan pemeriksaan fisik, sesuai indikasi",
-          "Rujuk untuk pemeriksaan diagnostik lanjut (mis: pap smear, mamografi, prostat, EKG), jika perlu."
+          "Lakukan pemeriksaan fisik, sesuai indikasi"
         ],
         "edukasi": [
           "Jelaskan tujuan dan prosedur skrining Kesehatan",
           "Informasikan hasil skrining Kesehatan"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk pemeriksaan diagnostik lanjut (mis: pap smear, mamografi, prostat, EKG), jika perlu."
         ]
       }
     },
@@ -11752,7 +11987,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "kolaborasi": [
           "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-          "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+          "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
         ]
       }
     }
@@ -11789,6 +12024,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan psikologis dan/atau psikotik",
     "Penurunan motivasi/minat"
   ],
+  "sumber": "https://perawat.org/defisit-perawatan-diri/",
   "slki": {
     "kode": "L.11103",
     "nama": "Perawatan diri meningkat",
@@ -11916,7 +12152,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan bantuan sesuai tingkat kemandirian"
         ],
         "edukasi": [
-          "Jelaskan manfaat mandi dan dampak tidak mandi terhadap  Kesehatan",
+          "Jelaskan manfaat mandi dan dampak tidak mandi terhadap Kesehatan",
           "Ajarkan kepada keluarga cara memandikan pasien, jika perlu"
         ]
       }
@@ -11933,9 +12169,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Terjadi masalah Kesehatan yang dialami komunitas",
       "Terdapat faktor risiko fisiologis dan/atau psikologis yang menyebabkan anggota komunitas menjalani perawatan"
@@ -11951,6 +12184,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Program tidak memiliki data hasil yang memadai",
     "Program tidak mengatasi seluruh masalah kesehatan komunitas"
   ],
+  "sumber": "https://perawat.org/defisit-kesehatan-komunitas/",
   "slki": {
     "kode": "L.12109",
     "nama": "Status kesehatan komunitas meningkat",
@@ -12061,6 +12295,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurang mampu mengingat",
     "Ketidaktahuan menemukan sumber informasi"
   ],
+  "sumber": "https://perawat.org/defisit-pengetahuan/",
   "slki": {
     "kode": "L.12111",
     "nama": "Tingkat pengetahuan meningkat",
@@ -12104,7 +12339,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Manajemen Kesehatan",
   "definisi": "Pola pengaturan dan pengintegrasian program Kesehatan ke dalam kehidupan sehari-hari yang cukup untuk memenuhi tujuan Kesehatan dan dapat ditingkatkan",
   "kategori": "Penyuluhan dan Pembelajaran",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "manajemen",
     "pengelolaan",
@@ -12118,7 +12353,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Pilihan hidup sehari-hari tepat untuk memenuhi tujuan program kesehatan"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-manajemen-kesehatan/",
   "slki": {
     "kode": "L.12104",
     "nama": "Manajemen Kesehatan meningkat",
@@ -12140,21 +12375,23 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi memutuskan bagaimana masalah akan diselesaikan",
-          "Fasilitasi memutuskan siapa yang akan dilibatkan dalam  menyelesaikan masalah",
+          "Fasilitasi memutuskan siapa yang akan dilibatkan dalam menyelesaikan masalah",
           "Gunakan contoh kasus untuk meningkatkan keterampilan menyelesaikan masalah",
           "Fasilitasi mengidentifikasi sumber daya yang tersedia",
           "Fasilitasi menyesuaikan diri dengan perubahan peran",
           "Jadwalkan kunjungan pada setiap tahap perkembangan atau sesuai kebutuhan",
           "Jadwalkan tindak lanjut untuk memantau atau memberi dukungan",
           "Berikan nomor kontak yang dapat dihubungi, jika perlu",
-          "Berikan referensi baik cetak ataupun elektronik (mis: materi pendidikan, pamflet)",
-          "Latih Teknik koping yang dibutuhkan untuk mengatasi perkembangan atau krisis situasional",
-          "Rujuk ke Lembaga pelayanan masyarakat, jika perlu"
+          "Libatkan keluarga dan pihak terkait, jika perlu",
+          "Berikan referensi baik cetak ataupun elektronik (mis: materi pendidikan, pamflet)"
         ],
         "edukasi": [
-          "Libatkan keluarga dan pihak terkait, jika perlu",
           "Jelaskan perkembangan dan perilaku normal",
-          "Informasikan harapan yang realistis terkait perilaku pasien"
+          "Informasikan harapan yang realistis terkait perilaku pasien",
+          "Latih Teknik koping yang dibutuhkan untuk mengatasi perkembangan atau krisis situasional"
+        ],
+        "kolaborasi": [
+          "Rujuk ke Lembaga pelayanan masyarakat, jika perlu"
         ]
       }
     },
@@ -12204,6 +12441,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi harapan untuk mengendalikan perilaku"
         ],
         "terapeutik": [
+          "Diskusikan tanggung jawab terhadap perilaku",
           "Jadwalkan kegiatan terstruktur",
           "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
           "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -12218,7 +12456,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
         ],
         "edukasi": [
-          "Diskusikan tanggung jawab terhadap perilaku",
           "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
         ]
       }
@@ -12236,17 +12473,17 @@ export const allDiagnosesData: Diagnosis[] = [
           "Tetapkan skala pencapaian tujuan, jika perlu",
           "Fasilitasi memecah tujuan kompleks menjadi langkah kecil yang mudah dilakukan",
           "Berikan batasan pada peran perawat dan pasien secara jelas",
+          "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
+          "Diskusikan pengembangan rencana untuk memenuhi tujuan",
           "Prioritaskan aktivitas yang dapat membantu pencapaian tujuan",
           "fasilitasi dalam mengidentifikasi hasil yang diharapkan untuk setiap tujuan",
           "Tetapkan batas waktu yang realistis",
+          "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
           "Tetapkan evaluasi secara periodik untuk menilai kemajuan sesuai tujuan",
           "HItung skor pencapaian tujuan",
           "Modifikasi rencana jika tujuan tidak tercapai"
         ],
         "edukasi": [
-          "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
-          "Diskusikan pengembangan rencana untuk memenuhi tujuan",
-          "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
           "Anjurkan mengenal masalah yang dialami",
           "Anjurkan mengembangkan harapan realistis",
           "Anjurkan mengidentifikasi kekuatan dan kemampuan sendiri",
@@ -12264,7 +12501,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Pengetahuan",
   "definisi": "Perkembangan informasi kognitif yang berhubungan dengan topik spesifik cukup untuk memenuhi tujuan Kesehatan dan dapat ditingkatkan",
   "kategori": "Penyuluhan dan Pembelajaran",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "pengetahuan",
     "info",
@@ -12280,7 +12517,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Perilaku sesuai dengan pengetahuan"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-pengetahuan/",
   "slki": {
     "kode": "L.12111",
     "nama": "Tingkat pengetahuan meningkat",
@@ -12326,15 +12563,15 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Lakukan penguatan potensi pasien dan keluarga untuk menerima informasi",
+          "Libatkan pengambil keputusan dalam keluarga untuk menerima informasi",
           "Fasilitasi mengenali kondisi tubuh yang membutuhkan layanan keperawatan",
           "Dahulukan menyampaikan informasi baik (positif) sebelum menyampaikan informasi kurang baik (negatif) terkait kondisi pasien",
           "Berikan nomor kontak yang dapat dihubungi jika pasien membutuhkan bantuan",
           "Catat identitas dan nomor kontak pasien untuk mengingatkan atau follow up kondisi pasien",
-          "Fasilitasi akses pelayanan pada saat dibutuhkan",
-          "Berikan informasi berupa alur, leaflet, atau gambar untuk memudahkan pasien mendapatkan informasi Kesehatan"
+          "Fasilitasi akses pelayanan pada saat dibutuhkan"
         ],
         "edukasi": [
-          "Libatkan pengambil keputusan dalam keluarga untuk menerima informasi",
+          "Berikan informasi berupa alur, leaflet, atau gambar untuk memudahkan pasien mendapatkan informasi Kesehatan",
           "Anjurkan keluarga mendampingi pasien selama fase akut, progresif, atau terminal, jika memungkinkan"
         ]
       }
@@ -12346,7 +12583,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "ketidakpatuhan",
   "kode": "D.0114",
   "nama": "Ketidakpatuhan",
-  "definisi": "Perilaku individu dan/atau pemberi asuhan tidak mengikuti rencana perawatan/pengobatan yang disepakati dengan tenaga Kesehatan, sehingga menyebabkan hasil perawatan/pengobatan tidak efektif",
+  "definisi": "Ketidakpatuhan merupakan diagnosis keperawatan yang didefinisikan sebagai perilaku individu dan/atau pemberi asuhan tidak mengikuti rencana",
   "kategori": "Penyuluhan dan Pembelajaran",
   "tipe": "Aktual",
   "keluhan": [],
@@ -12370,6 +12607,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Program terapi tidak ditanggung asuransi",
     "Ketidakadekuatan pemahaman (sekunder akibat defisit kognitif, kecemasan, gangguan penglihatan/pendengaran, kelelahan, kurang motivasi)"
   ],
+  "sumber": "https://perawat.org/ketidakpatuhan/",
   "slki": {
     "kode": "L.12110",
     "nama": "Tingkat kepatuhan meningkat",
@@ -12391,15 +12629,15 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Buat komitmen menjalani program pengobatan dengan baik",
           "Buat jadwal pendampingan keluarga untuk bergantian menemani pasien selama menjalani program pengobatan, jika perlu",
-          "Dokumentasikan aktivitas selama menjalani program pengobatan"
+          "Dokumentasikan aktivitas selama menjalani program pengobatan",
+          "Diskusikan hal-hal yang dapat mendukung atau menghambat berjalannya program pengobatan",
+          "Libatkan keluarga untuk mendukung program pengobatan yang dijalani"
         ],
         "edukasi": [
-          "Diskusikan hal-hal yang dapat mendukung atau menghambat berjalannya program pengobatan",
-          "Libatkan keluarga untuk mendukung program pengobatan yang dijalani",
           "Informasikan program pengobatan yang harus dijalani",
           "Informasikan manfaat yang akan diperoleh jika teratur menjalani program pengobatan",
           "Anjurkan keluarga untuk mendampingi dan merawat pasien selama menjalani program pengobatan",
-          "Anjurkan pasien dan keluarga melakukan konsultasi ke pelayanan  Kesehatan terdekat, jika perlu"
+          "Anjurkan pasien dan keluarga melakukan konsultasi ke pelayanan Kesehatan terdekat, jika perlu"
         ]
       }
     },
@@ -12432,14 +12670,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons yang ditunjukkan berbagai situasi"
         ],
         "terapeutik": [
-          "Ungkapkan penyangkalan tentang kenyataan",
-          "Motivasi dalam meningkatkan kemampuan belajar",
-          "Latih kemampuan positif diri yang dimiliki"
-        ],
-        "edukasi": [
           "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
           "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
           "Diskusikan dampak penyakit pada konsep diri",
+          "Ungkapkan penyangkalan tentang kenyataan",
+          "Motivasi dalam meningkatkan kemampuan belajar"
+        ],
+        "edukasi": [
           "Anjurkan mengenali pikiran dan perasaan tentang diri",
           "Anjurkan menyadari bahwa setiap orang unik",
           "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -12449,7 +12686,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
           "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
           "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-          "Ajarkan cara membuat prioritas hidup"
+          "Ajarkan cara membuat prioritas hidup",
+          "Latih kemampuan positif diri yang dimiliki"
         ]
       }
     },
@@ -12460,14 +12698,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -12481,11 +12724,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
@@ -12527,6 +12765,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Banyak tuntutan",
     "Konflik keluarga"
   ],
+  "sumber": "https://perawat.org/manajemen-kesehatan-keluarga-tidak-efektif/",
   "slki": {
     "kode": "L.12105",
     "nama": "Manajemen kesehatan keluarga meningkat",
@@ -12550,6 +12789,7 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
           "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+          "Diskusikan rencana medis dan perawatan",
           "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
           "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
           "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -12558,13 +12798,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
           "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
           "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-          "Berikan kesempatan berkunjung bagi anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Berikan kesempatan berkunjung bagi anggota keluarga"
         ],
         "edukasi": [
-          "Diskusikan rencana medis dan perawatan",
           "Informasikan kemajuan pasien secara berkala",
           "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -12601,10 +12842,10 @@ export const allDiagnosesData: Diagnosis[] = [
           "Ciptakan suasana rumah yang sehat dan mendukung perkembangan kepribadian anggota keluarga",
           "Fasilitasi keluarga mendiskusikan masalah Kesehatan yang sedang dialami",
           "Pertahankan hubungan timbal balik antara keluarga dan fasilitas Kesehatan",
+          "Libatkan keluarga dalam mengambil keputusan untuk melakukan Tindakan yang tepat",
           "Berikan perawatan kepada anggota keluarga yang sakit"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam mengambil keputusan untuk melakukan Tindakan yang tepat",
           "Anjurkan anggota keluarga dalam memanfaatkan sumber-sumber yang ada dalam masyarakat"
         ]
       }
@@ -12638,7 +12879,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "manajemen-kesehatan-tidak-efektif",
   "kode": "D.0116",
   "nama": "Manajemen Kesehatan Tidak Efektif",
-  "definisi": "Pola pengaturan dan pengintegrasian penanganan masalah kesehatan ke dalam kebiasaan hidup sehari-hari tidak memuaskan untuk mencapai status kesehatan yang diharapkan",
+  "definisi": "Manajemen kesehatan tidak efektif merupakan diagnosis keperawatan yang didefinisikan sebagai pola pengaturan dan pengintegrasian penanganan..",
   "kategori": "Penyuluhan dan Pembelajaran",
   "tipe": "Aktual",
   "keluhan": [
@@ -12668,6 +12909,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakcukupan petunjuk untuk bertindak",
     "Kekurangan dukungan sosial"
   ],
+  "sumber": "https://perawat.org/manajemen-kesehatan-tidak-efektif/",
   "slki": {
     "kode": "L.12104",
     "nama": "Manajemen kesehatan meningkat",
@@ -12688,17 +12930,17 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi mengklarifikasi nilai dan harapan yang membantu membuat pilihan",
+          "Diskusikan kelebihan dan kekurangan dari setiap solusi",
           "Fasilitasi melihat situasi secara realistic",
           "Motivasi mengungkapkan tujuan perawatan yang diharapkan",
           "Fasilitasi pengambilan keputusan secara kolaboratif",
           "Hormati hak pasien untuk menerima atau menolak informasi",
           "Fasilitasi menjelaskan keputusan kepada orang lain, jika perlu",
-          "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya",
-          "Berikan informasi yang diminta pasien"
+          "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya"
         ],
         "edukasi": [
-          "Diskusikan kelebihan dan kekurangan dari setiap solusi",
-          "Jelaskan alternatif solusi secara jelas"
+          "Jelaskan alternatif solusi secara jelas",
+          "Berikan informasi yang diminta pasien"
         ],
         "kolaborasi": [
           "Kolaborasi dengan tenaga Kesehatan lain dalam memfasilitasi pengambilan keputusan"
@@ -12754,11 +12996,11 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Ciptakan hubungan terapeutik pasien dengan keluarga dalam perawatan",
+          "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
           "Motivasi keluarga mengembangkan aspek positif rencana perawatan",
           "Fasilitasi keluarga membuat keputusan perawatan"
         ],
         "edukasi": [
-          "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
           "Jelaskan kondisi pasien kepada keluarga",
           "Informasikan tingkat ketergantungan pasien kepada keluarga",
           "Informasikan harapan pasien kepada keluarga",
@@ -12779,9 +13021,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Kurang menunjukkan perilaku adaptif terhadap perubahan lingkungan",
       "Kurang menunjukkan pemahaman tentang perilaku sehat",
@@ -12799,6 +13038,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Gangguan persepsi",
     "Tidak terpenuhinya tugas perkembangan"
   ],
+  "sumber": "https://perawat.org/pemeliharaan-kesehatan-tidak-efektif/",
   "slki": {
     "kode": "L.12106",
     "nama": "Pemeliharaan kesehatan meningkat",
@@ -12818,7 +13058,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi faktor-faktor yang dapat meningkatkan dan menurunkan motivasi perilaku hidup bersih dan sehat"
         ],
         "terapeutik": [
-          "Sediakan materi dan media Pendidikan  Kesehatan",
+          "Sediakan materi dan media Pendidikan Kesehatan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Berikan kesempatan untuk bertanya"
         ],
@@ -12842,18 +13082,18 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Ciptakan lingkungan yang terbuka untuk membuat kontrak perilaku",
           "Fasilitasi pembuatan kontrak tertulis",
-          "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
-          "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
-          "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu"
-        ],
-        "edukasi": [
           "Diskusikan perilaku Kesehatan yang ingin diubah",
           "Diskusikan tujuan positif jangka pendek dan jangka Panjang yang realistis dan dapat dicapai",
           "Diskusikan pengembangan rencana perilaku positif",
           "Diskusikan cara mengamati perilaku (mis: tabel kemajuan perilaku)",
           "Diskusikan penghargaan yang diinginkan Ketika tujuan tercapai, jika perlu",
           "Diskusikan konsekuensi atau sanksi tidak memenuhi kontrak",
-          "Libatkan keluarga dalam proses kontrak, jika perlu",
+          "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
+          "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
+          "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu",
+          "Libatkan keluarga dalam proses kontrak, jika perlu"
+        ],
+        "edukasi": [
           "Anjurkan menuliskan tujuan sendiri, jika perlu"
         ]
       }
@@ -12871,17 +13111,17 @@ export const allDiagnosesData: Diagnosis[] = [
           "Tetapkan skala pencapaian tujuan, jika perlu",
           "Fasilitasi memecah tujuan kompleks menjadi langkah kecil yang mudah dilakukan",
           "Berikan batasan pada peran perawat dan pasien secara jelas",
+          "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
+          "Diskusikan pengembangan rencana untuk memenuhi tujuan",
           "Prioritaskan aktivitas yang dapat membantu pencapaian tujuan",
           "fasilitasi dalam mengidentifikasi hasil yang diharapkan untuk setiap tujuan",
           "Tetapkan batas waktu yang realistis",
+          "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
           "Tetapkan evaluasi secara periodik untuk menilai kemajuan sesuai tujuan",
           "HItung skor pencapaian tujuan",
           "Modifikasi rencana jika tujuan tidak tercapai"
         ],
         "edukasi": [
-          "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
-          "Diskusikan pengembangan rencana untuk memenuhi tujuan",
-          "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
           "Anjurkan mengenal masalah yang dialami",
           "Anjurkan mengembangkan harapan realistis",
           "Anjurkan mengidentifikasi kekuatan dan kemampuan sendiri",
@@ -12955,6 +13195,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perilaku agresif",
     "Keengganan berpisah dengan orang terdekat"
   ],
+  "sumber": "https://perawat.org/gangguan-interaksi-sosial/",
   "slki": {
     "kode": "L.13115",
     "nama": "Interaksi sosial meningkat",
@@ -12978,15 +13219,15 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Motivasi untuk berlatih keterampilan sosial",
           "Beri umpan balik positif (mis: pujian atau penghargaan) terhadap kemampuan sosialisasi",
-          "Edukasi keluarga untuk dukungan keterampilan sosial",
-          "Latih keterampilan sosial secara bertahap"
+          "Libatkan keluarga selama Latihan keterampilan sosial, jika perlu"
         ],
         "edukasi": [
-          "Libatkan keluarga selama Latihan keterampilan sosial, jika perlu",
           "Jelaskan tujuan melatih keterampilan sosial",
           "Jelaskan respons dan konsekuensi keterampilan sosial",
           "Anjurkan mengungkapkan perasaan akibat masalah yang dialami",
-          "Anjurkan mengevaluasi pencapaian setiap interaksi"
+          "Anjurkan mengevaluasi pencapaian setiap interaksi",
+          "Edukasi keluarga untuk dukungan keterampilan sosial",
+          "Latih keterampilan sosial secara bertahap"
         ]
       }
     },
@@ -13003,20 +13244,20 @@ export const allDiagnosesData: Diagnosis[] = [
           "Motivasi kesabaran dalam mengembangkan suatu hubungan",
           "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
           "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-          "Berikan umpan balik positif dalam perawatan diri",
-          "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-          "Latih mengekspresikan marah dengan tepat"
-        ],
-        "edukasi": [
           "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
           "Diskusikan perencanaan kegiatan di masa depan",
+          "Berikan umpan balik positif dalam perawatan diri",
+          "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+        ],
+        "edukasi": [
           "Anjurkan berinteraksi dengan orang lain secara bertahap",
           "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
           "Anjurkan berbagi pengalaman dengan orang lain",
           "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
           "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+          "Latih mengekspresikan marah dengan tepat"
         ]
       }
     }
@@ -13036,7 +13277,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "berbicara"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Tidak mampu berbicara atau mendengar",
       "Menunjukkan respon tidak sesuai"
@@ -13053,6 +13294,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Hambatan psikologis (misal: gangguan psikotik, gangguan konsep diri, harga diri rendah, gangguan emosi)",
     "Hambatan lingkungan (misal: ketidakcukupan informasi,ketiadaan orang terdekat, ketidaksesuaian budaya, Bahasa asing)"
   ],
+  "sumber": "https://perawat.org/gangguan-komunikasi-verbal/",
   "slki": {
     "kode": "L.13118",
     "nama": "Komunikasi verbal meningkat",
@@ -13075,16 +13317,18 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Gunakan metode komunikasi alternatif (mis: menulis, mata berkedip, papan komunikasi dengan gambar dan huruf, isyarat tangan, dan komputer)",
-          "Sesuaikan gaya komunikasi dengan kebutuhan (mis: berdiri di depan pasien, dengarkan dengan seksama, tunjukkan satu gagasan atau pemikiran sekaligus,  bicaralah dengan perlahan sambal menghindari teriakan, gunakan komunikasi tertulis, atau meminta bantuan keluarga untuk memahami ucapan pasien)",
+          "Sesuaikan gaya komunikasi dengan kebutuhan (mis: berdiri di depan pasien, dengarkan dengan seksama, tunjukkan satu gagasan atau pemikiran sekaligus, bicaralah dengan perlahan sambal menghindari teriakan, gunakan komunikasi tertulis, atau meminta bantuan keluarga untuk memahami ucapan pasien)",
           "Modifikasi lingkungan untuk meminimalkan bantuan",
           "Ulangi apa yang disampaikan pasien",
           "Berikan dukungan psikologis",
-          "Gunakan juru bicara, jika perlu",
-          "Rujuk ke ahli patologi bicara atau terapis"
+          "Gunakan juru bicara, jika perlu"
         ],
         "edukasi": [
           "Anjurkan berbicara perlahan",
           "Ajarkan pasien dan keluarga proses kognitif, anatomis, dan fisiologis yang berhubungan dengan kemampuan bicara"
+        ],
+        "kolaborasi": [
+          "Rujuk ke ahli patologi bicara atau terapis"
         ]
       }
     },
@@ -13133,12 +13377,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Sediakan alat bantu (mis: jam, telepon)",
           "Fasilitasi membaca surat, surat kabar, atau media informasi lainnya",
           "Gunakan warna terang dan kontras di lingkungan",
-          "Sediakan kaca pembesar, jika perlu",
-          "Rujuk pasien pada terapis, jika perlu"
+          "Sediakan kaca pembesar, jika perlu"
         ],
         "edukasi": [
           "Jelaskan lingkungan pada pasien",
           "Ajarkan keluarga cara membantu pasien berkomunikasi"
+        ],
+        "kolaborasi": [
+          "Rujuk pasien pada terapis, jika perlu"
         ]
       }
     }
@@ -13149,7 +13395,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "gangguan-proses-keluarga",
   "kode": "D.0120",
   "nama": "Gangguan Proses Keluarga",
-  "definisi": "Perubahan dalam hubungan atau fungsi keluarga",
+  "definisi": "Gangguan proses keluarga merupakan diagnosis keperawatan yang didefinisikan sebagai perubahan dalam hubungan atau fungsi keluarga.",
   "kategori": "Interaksi Sosial",
   "tipe": "Aktual",
   "keluhan": [
@@ -13158,7 +13404,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "proses keluarga"
   ],
   "tandaGejala": {
-    "subjektif": [],
+    "subjektif": null,
     "objektif": [
       "Keluarga tidak mampu beradaptasi terhadap situasi",
       "Tidak mampu berkomunikasi secara terbuka diantara anggota keluarga"
@@ -13176,6 +13422,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Krisis situasional",
     "Transisi situasional"
   ],
+  "sumber": "https://perawat.org/gangguan-proses-keluarga/",
   "slki": {
     "kode": "L.13124",
     "nama": "Proses keluarga membaik",
@@ -13193,26 +13440,28 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi respons emosional terhadap kondisi saat ini",
           "Identifikasi beban prognosis secara psikologis",
           "Identifikasi pemahaman tentang keputusan perawatan setelah pulang",
-          "Identifikasi kesesuaian antara harapan pasien,  keluarga, dan tenaga  kesehatan"
+          "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga kesehatan"
         ],
         "terapeutik": [
           "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
           "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+          "Diskusikan rencana medis dan perawatan",
           "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
           "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
           "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
           "Fasilitasi pemenuhan kebutuhan dasar keluarga (mis: tempat tinggal, makanan, pakaian)",
-          "Fasilitasi anggota keluarga melalui  proses kematian dan berduka, jika perlu",
+          "Fasilitasi anggota keluarga melalui proses kematian dan berduka, jika perlu",
           "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
           "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
           "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-          "Berikan kesempatan berkunjung bagi anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Berikan kesempatan berkunjung bagi anggota keluarga"
         ],
         "edukasi": [
-          "Diskusikan rencana medis dan perawatan",
           "Informasikan kemajuan pasien secara berkala",
           "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -13229,12 +13478,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pertahankan interaksi yang berkelanjutan dengan anggota keluarga",
           "Motivasi anggota keluarga untuk melakukan aktivitas bersama seperti makan bersama, diskusi bersama keluarga",
           "Fasilitasi anggota keluarga melakukan kunjungan rumah sakit",
-          "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga",
-          "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
+          "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga"
         ],
         "edukasi": [
           "Jelaskan strategi mengembalikan kehidupan keluarga yang normal kepada anggota keluarga",
-          "Diskusikan dukungan sosial dari sekitar keluarga"
+          "Diskusikan dukungan sosial dari sekitar keluarga",
+          "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
         ]
       }
     },
@@ -13263,14 +13512,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi diskusi keluarga",
           "Fasilitasi strategi menurunkan stres",
           "Fasilitasi restrukturisasi sistem keluarga, jika sesuai",
-          "Rencanakan strategi menghentikan terapi"
-        ],
-        "edukasi": [
           "Diskusikan cara terbaik dalam menangani disfungsi perilaku dalam keluarga",
           "Diskusikan Batasan keluarga",
           "Diskusikan strategi penyelesaian masalah yang konstruktif",
           "Diskusikan rencana terapi dengan keluarga",
           "Diskusikan cara membudayakan perilaku baru",
+          "Rencanakan strategi menghentikan terapi"
+        ],
+        "edukasi": [
           "Anjurkan berkomunikasi lebih efektif",
           "Anjurkan anggota memprioritaskan dan memilih masalah keluarga",
           "Anjurkan semua anggota keluarga berpartisipasi dalam pekerjaan rumah tangga Bersama-sama (mis: makan Bersama)",
@@ -13313,6 +13562,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan status mental",
     "Ketidakadekuatan sumber daya personal (mis: disfungsi berduka, pengendalian diri buruk)"
   ],
+  "sumber": "https://perawat.org/isolasi-sosial/",
   "slki": {
     "kode": "L.13116",
     "nama": "Keterlibatan sosial meningkat",
@@ -13337,25 +13587,25 @@ export const allDiagnosesData: Diagnosis[] = [
           "Motivasi kesabaran dalam mengembangkan suatu hubungan",
           "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
           "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-          "Berikan umpan balik positif dalam perawatan diri",
-          "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-          "Latih mengekspresikan marah dengan tepat"
-        ],
-        "edukasi": [
           "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
           "Diskusikan perencanaan kegiatan di masa depan",
+          "Berikan umpan balik positif dalam perawatan diri",
+          "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+        ],
+        "edukasi": [
           "Anjurkan berinteraksi dengan orang lain secara bertahap",
           "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
           "Anjurkan berbagi pengalaman dengan orang lain",
           "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
           "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+          "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+          "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+          "Latih mengekspresikan marah dengan tepat"
         ]
       }
     },
     {
-      "kode": "I.01026",
+      "kode": "I.05186",
       "nama": "Terapi Aktivitas",
       "tindakan": {
         "observasi": [
@@ -13382,22 +13632,22 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi aktivitas aktivitas dengan komponen memori implisit dan emosional (mis: kegiatan keagamaan khusus) untuk pasien demensia, jika sesuai",
           "Libatkan dalam permainan kelompok yang tidak kompetitif, terstruktur, dan aktif",
           "Tingkatkan keterlibatan dalam aktivitas rekreasi dan diversifikasi untuk menurunkan kecemasan (mis: vocal group, bola voli, tenis meja, jogging, berenang, tugas sederhana, permainan sederhana, tugas rutin, tugas rumah tangga, perawatan diri, dan teka-teki dan kartu)",
+          "Libatkan keluarga dalam aktivitas, jika perlu",
           "Fasilitasi mengembangkan motivasi dan penguatan diri",
           "Fasilitasi pasien dan keluarga memantau kemajuannya sendiri untuk mencapai tujuan",
           "Jadwalkan aktivitas dalam rutinitas sehari-hari",
-          "Berikan penguatan positif atas partisipasi dalam aktivitas",
-          "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
+          "Berikan penguatan positif atas partisipasi dalam aktivitas"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam aktivitas, jika perlu",
           "Jelaskan metode aktivitas fisik sehari-hari, jika perlu",
           "Ajarkan cara melakukan aktivitas yang dipilih",
-          "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan  Kesehatan",
+          "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan Kesehatan",
           "Anjurkan terlibat dalam aktivitas kelompok atau terapi, jika sesuai",
           "Anjurkan keluarga untuk memberi penguatan positif atas partisipasi dalam aktivitas"
         ],
         "kolaborasi": [
-          "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai"
+          "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai",
+          "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
         ]
       }
     }
@@ -13410,7 +13660,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Menjadi Orang Tua",
   "definisi": "Pola pemberian lingkungan bagi anak atau anggota keluarga yang cukup untuk memfasilitasi pertumbuhan dan perkembangan serta dapat ditingkatkan",
   "kategori": "Interaksi Sosial",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "orang tua",
     "parenting",
@@ -13424,7 +13674,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Tampak adanya dukungan emosi dan pengertian pada anak atau anggota keluarga"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-menjadi-orang-tua/",
   "slki": {
     "kode": "L.13120",
     "nama": "Peran menjadi orang tua membaik",
@@ -13445,12 +13695,14 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi dalam memutus strategi pemecahan masalah yang dihadapi keluarga",
-          "Buat jadwal aktivitas bersama keluarga terkait masalah  Kesehatan yang dihadapi",
-          "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
+          "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
+          "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi"
         ],
         "edukasi": [
-          "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
-          "Jelaskan perkembangan dan perilaku yang normal pada  keluarga"
+          "Jelaskan perkembangan dan perilaku yang normal pada keluarga"
+        ],
+        "kolaborasi": [
+          "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
         ]
       }
     },
@@ -13488,7 +13740,7 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Kesiapan Peningkatan Proses Keluarga",
   "definisi": "Pola fungsi keluarga yang cukup untuk mendukung kesejahteraan anggota keluarga dan dapat ditingkatkan",
   "kategori": "Interaksi Sosial",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "keluarga",
     "family",
@@ -13505,7 +13757,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Terlihat adanya respek dengan anggota keluarga"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/kesiapan-peningkatan-proses-keluarga/",
   "slki": {
     "kode": "L.13123",
     "nama": "Proses keluarga membaik",
@@ -13529,12 +13781,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hargai privasi keluarga",
           "Fasilitasi kunjungan keluarga",
           "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
         ],
         "edukasi": [
           "Informasikan kondisi pasien secara berkala kepada keluarga",
           "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -13551,12 +13805,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pertahankan interaksi yang berkelanjutan dengan anggota keluarga",
           "Motivasi anggota keluarga untuk melakukan aktivitas bersama seperti makan bersama, diskusi bersama keluarga",
           "Fasilitasi anggota keluarga melakukan kunjungan rumah sakit",
-          "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga",
-          "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
+          "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga"
         ],
         "edukasi": [
           "Jelaskan strategi mengembalikan kehidupan keluarga yang normal kepada anggota keluarga",
-          "Diskusikan dukungan sosial dari sekitar keluarga"
+          "Diskusikan dukungan sosial dari sekitar keluarga",
+          "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
         ]
       }
     }
@@ -13577,7 +13831,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "Khawatir tentang kelanjutan perawatan klien",
       "Khawatir tentang ketidakmampuan pemberi asuhan"
     ],
-    "objektif": []
+    "objektif": null
   },
   "faktorTerkait": [
     "Beratnya penyakit penerima asuhan",
@@ -13588,6 +13842,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Keluarga atau pemberi asuhan jauh dari kerabat lain",
     "Kompleksitas dan jumlah aktivitas pemberi asuhan"
   ],
+  "sumber": "https://perawat.org/ketegangan-peran-pemberi-asuhan/",
   "slki": {
     "kode": "L.13121",
     "nama": "Peran pemberi asuhan membaik",
@@ -13677,6 +13932,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan peran",
     "Faktor ekonomi"
   ],
+  "sumber": "https://perawat.org/penampilan-peran-tidak-efektif/",
   "slki": {
     "kode": "L.13119",
     "nama": "Penampilan peran membaik",
@@ -13706,8 +13962,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
           "Fasilitasi diskusi tentang peran orang tua, jika perlu",
           "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-          "Rujuk dalam kelompok untuk mempelajari peran baru"
+          "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
         ],
         "edukasi": [
           "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -13715,6 +13970,9 @@ export const allDiagnosesData: Diagnosis[] = [
           "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
           "Diskusikan strategi positif untuk mengelola perubahan peran",
           "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+        ],
+        "kolaborasi": [
+          "Rujuk dalam kelompok untuk mempelajari peran baru"
         ]
       }
     }
@@ -13727,23 +13985,20 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Pencapaian Peran Menjadi Orang Tua",
   "definisi": "Terjadinya proses interaktif antar anggota keluarga (suami-isteri, anggota keluarga dan bayi) yang ditunjukkan dengan perkembangan bayi yang optimal",
   "kategori": "Interaksi Sosial",
-  "tipe": "Aktual",
+  "tipe": "Promosi Kesehatan",
   "keluhan": [
     "orang tua",
     "parenting",
     "pengasuhan"
   ],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Bounding attachment optimal",
       "Perilaku positif menjadi orang tua",
       "Saling berinteraksi dalam merawat bayi"
     ]
   },
-  "faktorTerkait": [],
+  "sumber": "https://perawat.org/pencapaian-peran-menjadi-orang-tua/",
   "slki": {
     "kode": "L.13120",
     "nama": "Peran menjadi orang tua membaik",
@@ -13764,12 +14019,14 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi dalam memutus strategi pemecahan masalah yang dihadapi keluarga",
-          "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi",
-          "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
+          "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
+          "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi"
         ],
         "edukasi": [
-          "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
           "Jelaskan perkembangan dan perilaku yang normal pada keluarga"
+        ],
+        "kolaborasi": [
+          "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
         ]
       }
     },
@@ -13804,17 +14061,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Gangguan Perlekatan",
   "definisi": "Berisiko mengalami gangguan interaksi antara orang tua atau orang terdekat dengan bayi/anak yang dapat mempengaruhi proses asah, asih, dan asuh",
   "kategori": "Interaksi Sosial",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "perlekatan",
     "bonding",
     "attachment"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kekhawatiran menjalankan peran sebagai orang tua",
     "Perpisahan antara ibu dan bayi/anak akibat hospitalisasi",
     "Penghalang fisik (mis: incubator, baby warmer)",
@@ -13825,6 +14078,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Konflik hubungan antara orang tua dan anak",
     "Perilaku bayi tidak terkoordinasi"
   ],
+  "sumber": "https://perawat.org/risiko-gangguan-perlekatan/",
   "slki": {
     "kode": "L.13122",
     "nama": "Perlekatan meningkat",
@@ -13850,13 +14104,13 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor kegiatan menyusui",
           "Identifikasi kemampuan bayi menghisap dan menelan ASI",
           "Identifikasi payudara ibu (mis: bengkak, puting lecet, mastitis, nyeri pada payudara)",
-          "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut  bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
+          "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
         ],
         "terapeutik": [
-          "Hindari memegang kepala bayi"
+          "Hindari memegang kepala bayi",
+          "Diskusikan dengan ibu masalah selama proses menyusui"
         ],
         "edukasi": [
-          "Diskusikan dengan ibu masalah selama proses menyusui",
           "Ajarkan ibu menopang seluruh tubuh bayi",
           "Anjurkan ibu melepas pakaian bagian atas agar bayi dapat menyentuh payudara ibu",
           "Anjurkan bayi yang mendekati kearah payudara ibu dari bagian bawah",
@@ -13880,12 +14134,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hargai privasi keluarga",
           "Fasilitasi kunjungan keluarga",
           "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-          "Rujuk untuk terapi keluarga, jika perlu"
+          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
         ],
         "edukasi": [
           "Informasikan kondisi pasien secara berkala kepada keluarga",
           "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     }
@@ -13898,13 +14154,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Proses Pengasuhan Tidak Efektif",
   "definisi": "Berisiko mengalami proses kehamilan, persalinan, dan setelah melahirkan termasuk perawatan bayi baru lahir yang tidak sesuai dengan konteks norma dan harapan",
   "kategori": "Interaksi Sosial",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Kekerasan dalam rumah tangga",
     "Kehamilan tidak diinginkan/direncanakan",
     "Kurang terpapar informasi tentang proses persalinan/pengasuhan",
@@ -13917,6 +14169,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidaksesuaian kondisi bayi dengan harapan",
     "Ketidakamanan lingkungan untuk bayi"
   ],
+  "sumber": "https://perawat.org/risiko-proses-pengasuhan-tidak-efektif/",
   "slki": {
     "kode": "L.13124",
     "nama": "Proses pengasuhan membaik",
@@ -13941,12 +14194,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hargai privasi keluarga",
           "Fasilitasi kunjungan keluarga",
           "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-          "Rujuk untuk terapi  keluarga, jika perlu"
+          "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
         ],
         "edukasi": [
           "Informasikan kondisi pasien secara berkala kepada keluarga",
           "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+        ],
+        "kolaborasi": [
+          "Rujuk untuk terapi keluarga, jika perlu"
         ]
       }
     },
@@ -13956,15 +14211,15 @@ export const allDiagnosesData: Diagnosis[] = [
       "tindakan": {
         "observasi": [
           "Monitor kegiatan menyusui",
-          "Identifikasi kemampuan  bayi menghisap dan menelan ASI",
+          "Identifikasi kemampuan bayi menghisap dan menelan ASI",
           "Identifikasi payudara ibu (mis: bengkak, puting lecet, mastitis, nyeri pada payudara)",
           "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
         ],
         "terapeutik": [
-          "Hindari memegang kepala bayi"
+          "Hindari memegang kepala bayi",
+          "Diskusikan dengan ibu masalah selama proses menyusui"
         ],
         "edukasi": [
-          "Diskusikan dengan ibu masalah selama proses menyusui",
           "Ajarkan ibu menopang seluruh tubuh bayi",
           "Anjurkan ibu melepas pakaian bagian atas agar bayi dapat menyentuh payudara ibu",
           "Anjurkan bayi yang mendekati kearah payudara ibu dari bagian bawah",
@@ -13990,9 +14245,6 @@ export const allDiagnosesData: Diagnosis[] = [
     "integritas"
   ],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Kerusakan jaringan dan/atau lapisan kulit"
     ]
@@ -14013,6 +14265,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan hormonal",
     "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
   ],
+  "sumber": "https://perawat.org/gangguan-integritas-kulit-jaringan/",
   "slki": {
     "kode": "L.14125",
     "nama": "Integritas kulit/jaringan meningkat",
@@ -14088,14 +14341,11 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "hipertermia",
   "kode": "D.0130",
   "nama": "Hipertermia",
-  "definisi": "suhu tubuh meningkat diatas rentang normal tubuh",
+  "definisi": "Hipertermia merupakan diagnosis keperawatan yang didefinisikan sebagai suhu tubuh meningkat diatas rentang normal tubuh.",
   "kategori": "Keamanan dan Proteksi",
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Suhu tubuh diatas nilai normal"
     ]
@@ -14110,6 +14360,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Aktivitas berlebihan",
     "Penggunaan inkubator"
   ],
+  "sumber": "https://perawat.org/hipertermia/",
   "slki": {
     "kode": "L.14134",
     "nama": "Termoregulasi membaik",
@@ -14173,12 +14424,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
           "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
           "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-          "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+          "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
         ],
         "edukasi": [
           "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian antipiretik, jika perlu"
@@ -14192,14 +14443,11 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "hipotermia",
   "kode": "D.0131",
   "nama": "Hipotermia",
-  "definisi": "suhu tubuh berada dibawah rentang normal tubuh",
+  "definisi": "Hipotermia merupakan diagnosis keperawatan yang didefinisikan sebagai suhu tubuh berada dibawah rentang normal tubuh",
   "kategori": "Keamanan dan Proteksi",
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Kulit teraba dingin",
       "Menggigil",
@@ -14222,6 +14470,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Efek agen farmakologis",
     "Kurang terpapar informasi tentang pencegahan hipotermia"
   ],
+  "sumber": "https://perawat.org/hipotermia/",
   "slki": {
     "kode": "L.14134",
     "nama": "Termoregulasi membaik",
@@ -14315,6 +14564,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Putus obat",
     "Penyalahgunaan zat/alkohol"
   ],
+  "sumber": "https://perawat.org/perilaku-kekerasan/",
   "slki": {
     "kode": "L.09076",
     "nama": "Kontrol diri meningkat",
@@ -14335,7 +14585,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Manajemen Keselamatan Lingkungan",
       "tindakan": {
         "observasi": [
-          "Identifikasi kebutuhan  keselamatan (mis: kondisi fisik, fungsi kognitif, dan Riwayat perilaku)",
+          "Identifikasi kebutuhan keselamatan (mis: kondisi fisik, fungsi kognitif, dan Riwayat perilaku)",
           "Monitor perubahan status keselamatan lingkungan"
         ],
         "terapeutik": [
@@ -14364,8 +14614,7 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi pengisian kuesioner self-report (mis: beck depression inventory, skala status fungsional), jika perlu",
-          "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)",
-          "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
+          "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)"
         ],
         "edukasi": [
           "Jelaskan tentang gangguan mood dan penanganannya",
@@ -14376,7 +14625,8 @@ export const allDiagnosesData: Diagnosis[] = [
           "Ajarkan keterampilan koping dan penyelesaian masalah baru"
         ],
         "kolaborasi": [
-          "Kolaborasi pemberian obat, jika perlu"
+          "Kolaborasi pemberian obat, jika perlu",
+          "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
         ]
       }
     },
@@ -14418,6 +14668,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi harapan untuk mengendalikan perilaku"
         ],
         "terapeutik": [
+          "Diskusikan tanggung jawab terhadap perilaku",
           "Jadwalkan kegiatan terstruktur",
           "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
           "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -14432,7 +14683,6 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
         ],
         "edukasi": [
-          "Diskusikan tanggung jawab terhadap perilaku",
           "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
         ]
       }
@@ -14480,6 +14730,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trauma pada luka operasi",
     "Efek agen farmakologis"
   ],
+  "sumber": "https://perawat.org/perlambatan-pemulihan-pascabedah/",
   "slki": {
     "kode": "L.14129",
     "nama": "Pemulihan pascabedah meningkat",
@@ -14534,6 +14785,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Berikan makanan tinggi kalori dan tinggi protein",
           "Berikan suplemen makanan, jika perlu",
           "Hentikan pemberian makan melalui selang nasogastik jika asupan oral dapat ditoleransi"
+        ],
+        "edukasi": [
+          "Ajarkan posisi duduk, jika mampu",
+          "Ajarkan diet yang diprogramkan"
+        ],
+        "kolaborasi": [
+          "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
+          "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
         ]
       }
     },
@@ -14544,13 +14803,13 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
           "Identifikasi skala nyeri",
+          "Idenfitikasi respon nyeri non verbal",
           "Identifikasi faktor yang memperberat dan memperingan nyeri",
           "Identifikasi pengetahuan dan keyakinan tentang nyeri",
           "Identifikasi pengaruh budaya terhadap respon nyeri",
           "Identifikasi pengaruh nyeri pada kualitas hidup",
           "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-          "Monitor efek samping penggunaan analgetik",
-          "Idenfitikasi respon nyeri non verbal"
+          "Monitor efek samping penggunaan analgetik"
         ],
         "terapeutik": [
           "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -14610,24 +14869,21 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-alergi",
   "kode": "D.0134",
   "nama": "Risiko Alergi",
-  "definisi": "berisiko mengalami stimulasi respon imunitas yang berlebihan akibat terpapar alergen",
+  "definisi": "Risiko alergi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami stimulasi respon imunitas yang berlebihan akibat..",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "alergi",
     "reaksi",
     "hipersensitif"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Makanan (mis: alpukat, pisang, kiwi, kacang, makanan olahan laut, buah tropis, jamur)",
     "Terpapar zat alergen (mis: zat kimia, agen farmakologis)",
     "Terpapar alergen lingkungan (mis: debu, serbuk sari)",
     "Sengatan serangga"
   ],
+  "sumber": "https://perawat.org/risiko-alergi/",
   "slki": {
     "kode": "L.14131",
     "nama": "Respon alergi lokal menurunRespon alergi sistemik menurun",
@@ -14646,7 +14902,7 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor pemahaman pasien dan keluarga tentang alergi"
         ],
         "terapeutik": [
-          "Sediakan materi dan media Pendidikan  Kesehatan",
+          "Sediakan materi dan media Pendidikan Kesehatan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
           "Fasilitasi mengenali penyebab alergi",
           "Berikan kesempatan pasien dan keluarga bertanya"
@@ -14689,23 +14945,20 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Bunuh Diri",
   "definisi": "Risiko melakukan upaya menyakiti diri sendiri untuk mengakhiri kehidupan",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "bunuh diri",
     "suicide",
     "mengakhiri hidup"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Gangguan perilaku (mis: euphoria mendadak setelah depresi, perilaku mencari senjata berbahaya, membeli obat dalam jumlah banyak, membuat surat warisan)",
     "Demografi (mis: lansia, status perceraian, janda/duda, ekonomi rendah, pengangguran)",
     "Gangguan fisik (mis: nyeri kronis, penyakit terminal)",
     "Masalah sosial (mis: berduka, tidak berdaya, putus asa, kesepian, kehilangan hubungan yang penting, isolasi sosial)",
     "Gangguan psikologis (mis: penganiayaan masa kanak-kanak, riwayat bunuh diri sebelumnya, remaja homoseksual, gangguan psikiatrik, penyakit psikiatrik, penyalahgunaan zat)"
   ],
+  "sumber": "https://perawat.org/risiko-bunuh-diri/",
   "slki": {
     "kode": "L.09076",
     "nama": "Verbalisasi keinginan bunuh diri menurunVerbalisasi isyarat bunuh diri menurunVerbalisasi ancaman bunuh diri menurunVerbalisasi rencana bunuh diri menurun",
@@ -14729,19 +14982,19 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi pengisian kuesioner self-report (mis: beck depression inventory, skala status fungsional), jika perlu",
-          "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)",
-          "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
+          "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)"
         ],
         "edukasi": [
           "Jelaskan tentang gangguan mood dan penanganannya",
           "Anjurkan berperan aktif dalam pengobatan dan rehabilitasi, jika perlu",
-          "Anjurkan rawat inap sesuai indikasi (mis: risiko  keselamatan, deficit perawatan diri, sosial)",
+          "Anjurkan rawat inap sesuai indikasi (mis: risiko keselamatan, deficit perawatan diri, sosial)",
           "Ajarkan mengenali pemicu gangguan mood (mis: situasi stres, masalah fisik)",
           "Ajarkan memonitor mood secara mandiri (mis: skala tingkat 1 – 10, membuat jurnal)",
           "Ajarkan keterampilan koping dan penyelesaian masalah baru"
         ],
         "kolaborasi": [
-          "Kolaborasi pemberian obat, jika perlu"
+          "Kolaborasi pemberian obat, jika perlu",
+          "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
         ]
       }
     },
@@ -14757,26 +15010,26 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Libatkan dalam perencanaan perawatan mandiri",
+          "Libatkan keluarga dalam perencanaan perawatan",
           "Lakukan pendekatan langsung dan tidak menghakimi saat membahas bunuh diri",
-          "Berikan lingkungan dengan pengamanan ketat dan mudah dipantau (mis: tempat tidur dekat ruang  perawat)",
+          "Berikan lingkungan dengan pengamanan ketat dan mudah dipantau (mis: tempat tidur dekat ruang perawat)",
           "Tingkatkan pengawasan pada kondisi tertentu (mis: rapat staf, pergantian shift)",
           "Lakukan intervensi perlindungan (mis: pembatasan area, pengekangan fisik), jika diperlukan",
           "Hindari diskusi berulang tentang bunuh diri sebelumnya, diskusi berorientasi pada masa sekarang dan masa depan",
-          "Pastikan obat ditelan",
-          "Latih pencegahan risiko bunuh diri (mis: latihan asertif, relaksasi otot progresif)",
-          "Rujuk ke pelayanan kesehatan mental, jika perlu"
+          "Diskusikan rencana menghadapi ide bunuh diri di masa depan (mis: orang yang dihubungi, ke mana mencari bantuan)",
+          "Pastikan obat ditelan"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam perencanaan perawatan",
-          "Diskusikan rencana menghadapi ide bunuh diri di masa depan (mis: orang yang dihubungi, ke mana mencari bantuan)",
           "Anjurkan mendiskusikan perasaan yang dialami kepada orang lain",
           "Anjurkan menggunakan sumber pendukung (mis: layanan spiritual, penyedia layanan)",
           "Jelaskan tindakan pencegahan bunuh diri kepada keluarga atau orang terdekat",
-          "Informasikan sumber daya masyarakat dan program yang tersedia"
+          "Informasikan sumber daya masyarakat dan program yang tersedia",
+          "Latih pencegahan risiko bunuh diri (mis: latihan asertif, relaksasi otot progresif)"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian obat antiansietas, atau antipsikotik, sesuai indikasi",
-          "Kolaborasi tindakan keselamatan kepada PPA"
+          "Kolaborasi tindakan keselamatan kepada PPA",
+          "Rujuk ke pelayanan kesehatan mental, jika perlu"
         ]
       }
     }
@@ -14789,17 +15042,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Cedera",
   "definisi": "berisiko mengalami bahaya atau kerusakan fisik yang menyebabkan seseorang tidak lagi sepenuhnya sehat atau dalam kondisi baik",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "cedera",
     "luka",
     "trauma"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Terpapar patogen",
     "Terpapar zat kimia toksik",
     "Terpapar agen nosokomial",
@@ -14815,6 +15064,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Perubahan fungsi psikomotor",
     "Perubahan fungsi kognitif"
   ],
+  "sumber": "https://perawat.org/risiko-cedera/",
   "slki": {
     "kode": "L.14136",
     "nama": "Kejadian cedera menurunLuka/lecet menurun",
@@ -14866,14 +15116,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pastikan barang-barang pribadi mudah dijangkau",
           "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
           "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
           "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-        ],
-        "edukasi": [
           "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
           "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
           "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+        ],
+        "edukasi": [
           "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
           "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
         ]
@@ -14888,17 +15138,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Cedera Pada Ibu",
   "definisi": "Berisiko mengalami bahaya atau kerusakan fisik pada ibu selama masa kehamilan sampai dengan proses persalinan.",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "cedera",
     "luka",
     "trauma"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Besarnya ukuran janin",
     "Malposisi janin (posisi posterior)",
     "Induksi persalinan",
@@ -14920,6 +15166,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penyakit penyerta",
     "Masalah kontraksi"
   ],
+  "sumber": "https://perawat.org/risiko-cedera-pada-ibu/",
   "slki": {
     "kode": "L.14136",
     "nama": "Kejadian cedera menurunLuka/lecet menurun",
@@ -14949,14 +15196,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pastikan barang-barang pribadi mudah dijangkau",
           "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
           "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
           "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-        ],
-        "edukasi": [
           "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
           "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
           "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+        ],
+        "edukasi": [
           "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
           "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
         ]
@@ -14986,14 +15233,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Lakukan resusitasi neonatal, jika perlu",
           "Fasilitasi ibu pulih dari anestesi, jika perlu",
           "Motivasi interaksi orang tua dengan bayi baru lahir segera setelah persalinan",
-          "Dokumentasikan prosedur (mis: anestesi, forsep, ekstraksi vakum, tekanan suprapubic, manuver McRobert, resusitasi neonatal)",
-          "Koordinasi dengan tim untuk standby (mis: neonatologis, perawat intensif neonatal, anetesiologis)"
+          "Dokumentasikan prosedur (mis: anestesi, forsep, ekstraksi vakum, tekanan suprapubic, manuver McRobert, resusitasi neonatal)"
         ],
         "edukasi": [
           "Jelaskan prosedur Tindakan yang akan dilakukan",
           "Jelaskan karakteristik bayi baru lahir yang terkait dengan kelahiran berisiko tinggi (mis: memar dan tanda forceps)"
         ],
         "kolaborasi": [
+          "Koordinasi dengan tim untuk standby (mis: neonatologis, perawat intensif neonatal, anetesiologis)",
           "Kolaborasi pemberian anestesi maternal, sesuai kebutuhan"
         ]
       }
@@ -15009,12 +15256,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Monitor status fisik dan psikososial selama kehamilan"
         ],
         "terapeutik": [
-          "Damping ibu saat merasa cemas"
-        ],
-        "edukasi": [
+          "Damping ibu saat merasa cemas",
           "Diskusikan seksualitas aman selama hamil",
           "Diskusikan ketidaknyamanan selama hamil",
-          "Diskusikan persiapan persalinan dan kelahiran",
+          "Diskusikan persiapan persalinan dan kelahiran"
+        ],
+        "edukasi": [
           "Jelaskan risiko janin mengalami kelahiran prematur",
           "Informasikan kemungkinan intervensi selama proses kelahiran (mis: pemantauan janin elektronik intrapartum, induksi, perawatan SC)",
           "Anjurkan melakukan perawatan diri untuk meningkatkan Kesehatan",
@@ -15037,17 +15284,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Cedera Pada Janin",
   "definisi": "Berisiko mengalami bahaya atau kerusakan fisik pada janin selama proses kehamilan dan persalinan.",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "cedera",
     "luka",
     "trauma"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Besarnya ukuran janin",
     "Malposisi janin (posisi posterior)",
     "Induksi persalinan",
@@ -15070,6 +15313,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Konsumsi alkohol",
     "Terpapar zat teratogen"
   ],
+  "sumber": "https://perawat.org/risiko-cedera-pada-janin/",
   "slki": {
     "kode": "L.14136",
     "nama": "Kejadian cedera menurunLuka/lecet menurun",
@@ -15122,14 +15366,14 @@ export const allDiagnosesData: Diagnosis[] = [
           "Pastikan barang-barang pribadi mudah dijangkau",
           "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
           "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+          "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
           "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-        ],
-        "edukasi": [
           "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
           "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
           "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+          "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+        ],
+        "edukasi": [
           "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
           "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
         ]
@@ -15170,17 +15414,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Gangguan Integritas Kulit/Jaringan",
   "definisi": "berisiko mengalami kerusakan kulit (dermis dan/atau epidermis) atau jaringan (membran mukosa, kornea, fasia, otot, tendon, tulang, kartilago, kapsul sendi dan/atau ligamen)",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "kulit",
     "luka",
     "integritas"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Perubahan sirkulasi",
     "Perubahan status nutrisi (kelebihan atau kekurangan)",
     "Kekurangan/kelebihan volume cairan",
@@ -15197,6 +15437,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Penekanan pada tonjolan tulang",
     "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
   ],
+  "sumber": "https://perawat.org/risiko-gangguan-integritas-kulit-jaringan/",
   "slki": {
     "kode": "L.14125",
     "nama": "Integritas kulit/jaringan meningkat",
@@ -15241,13 +15482,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Hipotermia",
   "definisi": "Berisiko mengalami kegagalan termoregulasi yang dapat mengakibatkan suhu tubuh berada di bawah rentang normal",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Berat badan ekstrem",
     "Kerusakan hipotalamus",
     "Konsumsi alkohol",
@@ -15267,6 +15504,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kurang terpapar informasi tentang pencegahan hipotermia",
     "Efek agen farmakologis"
   ],
+  "sumber": "https://perawat.org/risiko-hipotermia/",
   "slki": {
     "kode": "L.14134",
     "nama": "Termoregulasi membaik",
@@ -15303,7 +15541,7 @@ export const allDiagnosesData: Diagnosis[] = [
       "nama": "Regulasi Temperatur",
       "tindakan": {
         "observasi": [
-          "Monitor suhu tubuh  bayi sampai stabil (36,5 – 37,5°C)",
+          "Monitor suhu tubuh bayi sampai stabil (36,5 – 37,5°C)",
           "Monitor suhu tubuh anak tiap 2 jam, jika perlu",
           "Monitor tekanan darah, frekuensi pernapasan dan nadi",
           "Monitor warna dan suhu kulit",
@@ -15322,12 +15560,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
           "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
           "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-          "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+          "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
         ],
         "edukasi": [
           "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian antipiretik, jika perlu"
@@ -15343,13 +15581,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Hipotermia Perioperatif",
   "definisi": "Berisiko mengalami penurunan suhu tubuh di bawah 36°C secara tiba-tiba yang terjadi satu jam sebelum pembedahan hingga 24 jam setelah pembedahan",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Prosedur pembedahan",
     "Kombinasi anestesi regional dan umum",
     "Skor American Society of Anestesiologist (ASA) > 1",
@@ -15360,6 +15594,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Suhu lingkungan rendah",
     "Transfer panas (mis: volume tinggi infus yang tidak dihangatkan, irigasi > 2 liter yang tidak dihangatkan)"
   ],
+  "sumber": "https://perawat.org/risiko-hipotermia-perioperatif/",
   "slki": {
     "kode": "L.14134",
     "nama": "Termoregulasi membaik",
@@ -15430,20 +15665,16 @@ export const allDiagnosesData: Diagnosis[] = [
   "slug": "risiko-infeksi",
   "kode": "D.0142",
   "nama": "Risiko Infeksi",
-  "definisi": "berisiko mengalami peningkatan terserang organisme patogenik",
+  "definisi": "Risiko infeksi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami peningkatan terserang organisme patogenik.",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "integrasi",
     "kuman",
     "bakteri",
     "virus"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Penyakit kronis (mis: diabetes melitus)",
     "Efek prosedur invasif",
     "Malnutrisi",
@@ -15451,6 +15682,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Ketidakadekuatan pertahanan tubuh primer (gangguan peristaltik; kerusakan integritas kulit; perubahan sekresi pH; penurunan kerja siliaris; ketuban pecah lama; ketuban pecah sebelum waktunya; merokok; statis cairan tubuh)",
     "Ketidakadekuatan pertahanan tubuh sekunder (penurunan hemoglobin; imunosupresi; leukopenia; supresi respon inflamasi; vaksinasi tidak adekuat)"
   ],
+  "sumber": "https://perawat.org/risiko-infeksi/",
   "slki": {
     "kode": "L.14137",
     "nama": "Demam menurunKemerahan menurunNyeri menurunBengkak menurunKadar sel darah putih membaik",
@@ -15475,12 +15707,12 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Berikan suntikan pada bayi di bagian paha anterolateral",
           "Dokumentasikan informasi vaksinasi (mis: nama produsen, tanggal kadaluarsa)",
-          "Jadwalkan imunisasi pada interval waktu yang tepat",
-          "Infromasikan imunisasi yang melindungi terhadap penyakit namun saat ini tidak diwajibkan pemerintah (mis: influenza, pneumokokus)"
+          "Jadwalkan imunisasi pada interval waktu yang tepat"
         ],
         "edukasi": [
           "Jelaskan tujuan, manfaat, reaksi yang terjadi, jadwal, dan efek samping",
           "Informasikan imunisasi yang diwajibkan pemerintah (mis: hepatitis B, BCG, difteri, tetanus, pertussis, H. influenza, polio, campak, measles, rubela)",
+          "Infromasikan imunisasi yang melindungi terhadap penyakit namun saat ini tidak diwajibkan pemerintah (mis: influenza, pneumokokus)",
           "Informasikan vaksinasi untuk kejadian khusus (mis: rabies, tetanus)",
           "Informasikan penundaan pemberian imunisasi tidak berarti mengulang jadwal imunisasi Kembali",
           "Informasikan penyedia layanan Pekan Imunisasi Nasional yang menyediakan vaksin gratis"
@@ -15522,17 +15754,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Jatuh",
   "definisi": "Berisiko mengalami kerusakan fisik dan gangguan kesehatan akibat terjatuh.",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "jatuh",
     "fall",
     "tergelincir"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Usia ≥  65 tahun (pada dewasa) atau ≤ 2 tahun (pada anak)",
     "Riwayat jatuh",
     "Anggota gerak bawah prosthesis (buatan)",
@@ -15551,6 +15779,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Neuropati",
     "Efek agen farmakologis (mis: sedasi, alkohol, anestesi umum)"
   ],
+  "sumber": "https://perawat.org/risiko-jatuh/",
   "slki": {
     "kode": "L.14138",
     "nama": "Jatuh dari tempat tidur menurunJatuh saat berdiri menurunJatuh saat duduk menurunJatuh saat berjalan menurun",
@@ -15570,15 +15799,15 @@ export const allDiagnosesData: Diagnosis[] = [
           "Identifikasi faktor jatuh (mis: usia > 65 tahun, penurunan tingkat kesadaran, defisit kognitif, hipotensi ortostatik, gangguan keseimbangan, gangguan penglihatan, neuropati)",
           "Identifikasi risiko jatuh setidaknya sekali setiap shift atau sesuai dengan kebijakan institusi",
           "Identifikasi faktor lingkungan yang meningkatkan risiko jatuh (mis: lantai licin, penerangan kurang)",
+          "Hitung risiko jatuh dengan menggunakan skala (mis: fall morse scale, humpty dumpty scale), jika perlu",
           "Monitor kemampuan berpindah dari tempat tidur ke kursi roda dan sebaliknya"
         ],
         "terapeutik": [
-          "Hitung risiko jatuh dengan menggunakan skala (mis: fall morse scale, humpty dumpty scale), jika perlu",
           "Orientasikan ruangan pada pasien dan keluarga",
           "Pastikan roda tempat tidur dan kursi roda selalu dalam kondisi terkunci",
           "Pasang handrail tempat tidur",
           "Atur tempat tidur mekanis pada posisi terendah",
-          "Tempatkan pasien berisiko tinggi jatuh dekat dengan pantauan  perawat dari nurse station",
+          "Tempatkan pasien berisiko tinggi jatuh dekat dengan pantauan perawat dari nurse station",
           "Gunakan alat bantu berjalan (mis: kursi roda, walker)",
           "Dekatkan bel pemanggil dalam jangkauan pasien"
         ],
@@ -15622,17 +15851,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Luka Tekan",
   "definisi": "berisiko mengalami cedera lokal pada kulit dan/atau jaringan, biasanya pada tonjolan tulang akibat tekanan dan/atau gesekan",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "luka tekan",
     "decubitus",
     "dekubitus"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Skor skala Braden Q ≤ 16 (anak) atau skor skala Braden < 18 (dewasa)",
     "Perubahan fungsi kognitif",
     "Perubahan sensasi",
@@ -15665,6 +15890,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Kulit bersisik",
     "Gesekan permukaan kulit"
   ],
+  "sumber": "https://perawat.org/risiko-luka-tekan/",
   "slki": {
     "kode": "L.14125",
     "nama": "Kerusakan jaringan menurunKerusakan lapisan kulit menurun",
@@ -15746,17 +15972,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Mutilasi Diri",
   "definisi": "Berisiko sengaja mencederai diri yang menyebabkan kerusakan fisik untuk memperoleh pemulihan ketegangan",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "mutilasi",
     "self harm",
     "menyakiti diri"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Perkembangan remaja",
     "Individu autistik",
     "Gangguan kepribadian",
@@ -15772,6 +15994,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Harga diri rendah",
     "Peningkatan ketegangan yang tidak dapat ditoleransi"
   ],
+  "sumber": "https://perawat.org/risiko-mutilasi-diri/",
   "slki": {
     "kode": "L.09076",
     "nama": "Verbalisasi melukai diri sendiri menurun\\Alam perasaan depresi menurunPerilaku agresif menurun",
@@ -15821,18 +16044,18 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Ciptakan lingkungan yang terbuka untuk membuat kontrak perilaku",
           "Fasilitasi pembuatan kontrak tertulis",
-          "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
-          "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
-          "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu"
-        ],
-        "edukasi": [
-          "Diskusikan perilaku  Kesehatan yang ingin diubah",
+          "Diskusikan perilaku Kesehatan yang ingin diubah",
           "Diskusikan tujuan positif jangka pendek dan jangka Panjang yang realistis dan dapat dicapai",
           "Diskusikan pengembangan rencana perilaku positif",
           "Diskusikan cara mengamati perilaku (mis: tabel kemajuan perilaku)",
           "Diskusikan penghargaan yang diinginkan Ketika tujuan tercapai, jika perlu",
           "Diskusikan konsekuensi atau sanksi tidak memenuhi kontrak",
-          "Libatkan keluarga dalam proses kontrak, jika perlu",
+          "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
+          "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
+          "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu",
+          "Libatkan keluarga dalam proses kontrak, jika perlu"
+        ],
+        "edukasi": [
           "Anjurkan menuliskan tujuan sendiri, jika perlu"
         ]
       }
@@ -15876,17 +16099,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Perilaku Kekerasan",
   "definisi": "Berisiko membahayakan secara fisik, emosi, dan/atau seksual pada diri sendiri atau orang lain",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "kekerasan",
     "agresif",
     "amarah"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Pemikiran waham/delusi",
     "Curiga pada orang lain",
     "Halusinasi",
@@ -15905,6 +16124,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Impulsif",
     "Ilusi"
   ],
+  "sumber": "https://perawat.org/risiko-perilaku-kekerasan/",
   "slki": {
     "kode": "L.09076",
     "nama": "Verbalisasi ancaman kepada orang lain menurunVerbalisasi umpatan menurunSuara keras menurunBicara ketus menurun",
@@ -15927,12 +16147,12 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Pertahankan lingkungan bebas dari bahaya secara rutin",
-          "Latih cara mengungkapkan perasaan secara asertif",
-          "Latih mengurangi kemarahan secara verbal dan nonverbal (mis: relaksasi, bercerita)"
+          "Libatkan keluarga dalam perawatan"
         ],
         "edukasi": [
-          "Libatkan keluarga dalam perawatan",
-          "Anjurkan pengunjung dan keluarga untuk mendukung keselamatan pasien"
+          "Anjurkan pengunjung dan keluarga untuk mendukung keselamatan pasien",
+          "Latih cara mengungkapkan perasaan secara asertif",
+          "Latih mengurangi kemarahan secara verbal dan nonverbal (mis: relaksasi, bercerita)"
         ]
       }
     },
@@ -15943,14 +16163,19 @@ export const allDiagnosesData: Diagnosis[] = [
         "observasi": [
           "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
           "Identifikasi kemampuan yang dimiliki",
-          "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+          "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
           "Identifikasi pemahaman proses penyakit",
           "Identifikasi dampak situasi terhadap peran dan hubungan",
           "Identifikasi metode penyelesaian masalah",
           "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
         ],
         "terapeutik": [
+          "Diskusikan perubahan peran yang dialami",
           "Gunakan pendekatan yang tenang dan meyakinkan",
+          "Diskusikan alasan mengkritik diri sendiri",
+          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
           "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
           "Motivasi untuk menentukan harapan yang realistis",
@@ -15961,23 +16186,18 @@ export const allDiagnosesData: Diagnosis[] = [
           "Damping saat berduka (mis: penyakit kronis, kecacatan)",
           "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
           "Dukung penggunaan mekanisme pertahanan yang tepat",
-          "Kurangi rangsangan lingkungan yang mengancam",
-          "Latih penggunaan Teknik relaksasi",
-          "Latih keterampilan sosial, sesuai kebutuhan",
-          "Latih mengembangkan penilaian obyektif"
+          "Kurangi rangsangan lingkungan yang mengancam"
         ],
         "edukasi": [
-          "Diskusikan perubahan peran yang dialami",
-          "Diskusikan alasan mengkritik diri sendiri",
-          "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-          "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-          "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
           "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
           "Anjurkan penggunaan sumber spiritual, jika perlu",
           "Anjurkan mengungkapkan perasaan dan persepsi",
           "Anjurkan keluarga terlibat",
           "Anjurkan membuat tujuan yang lebih spesifik",
-          "Ajarkan cara memecahkan masalah secara konstruktif"
+          "Ajarkan cara memecahkan masalah secara konstruktif",
+          "Latih penggunaan Teknik relaksasi",
+          "Latih keterampilan sosial, sesuai kebutuhan",
+          "Latih mengembangkan penilaian obyektif"
         ]
       }
     }
@@ -15990,17 +16210,13 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Perlambatan Pemulihan Pascabedah",
   "definisi": "Berisiko mengalami pemanjangan jumlah hari pascabedah untuk memulai dan melakukan aktivitas sehari-hari.",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [
     "pemulihan",
     "penyembuhan",
     "post operasi"
   ],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Skor klasifikasi status fisik American Society of Anesthesiologists (ASA) ≥ 3",
     "Hiperglikemia",
     "Edema pada lokasi pembedahan",
@@ -16019,6 +16235,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Trauma pada luka operasi",
     "Efek agen farmakologis"
   ],
+  "sumber": "https://perawat.org/risiko-perlambatan-pemulihan-pascabedah/",
   "slki": {
     "kode": "L.14129",
     "nama": "Kenyamanan meningkatWaktu penyembuhan menurunArea luka operasi membaik",
@@ -16041,10 +16258,10 @@ export const allDiagnosesData: Diagnosis[] = [
         ],
         "terapeutik": [
           "Fasilitasi aktivitas mobilisasi dengan alat bantu (mis: pagar tempat tidur)",
-          "Fasilitasi melakukan pergerakan, jika perlu"
+          "Fasilitasi melakukan pergerakan, jika perlu",
+          "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan"
         ],
         "edukasi": [
-          "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan",
           "Jelaskan tujuan dan prosedur mobilisasi",
           "Anjurkan melakukan mobilisasi dini",
           "Ajarkan mobilisasi sederhana yang harus dilakukan (mis: duduk di tempat tidur, duduk di sisi tempat tidur, pindah dari tempat tidur ke kursi)"
@@ -16082,14 +16299,14 @@ export const allDiagnosesData: Diagnosis[] = [
         "terapeutik": [
           "Persiapkan materi dan media seperti jenis-jenis nutrisi, tabel makanan penukar, cara mengelola, cara menakar makanan",
           "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-          "Berikan kesempatan untuk bertanya",
-          "Demonstrasikan cara membersihkan mulut",
-          "Demonstrasikan cara mengatur posisi saat makan"
+          "Berikan kesempatan untuk bertanya"
         ],
         "edukasi": [
           "Jelaskan kepada pasien dan keluarga alergi makanan, makanan yang harus di hindari, kebutuhan jumlah kalori, jenis makanan yang dibutuhkan pasien",
           "Ajarkan cara melaksanakan diet sesuai program (mis: makanan tinggi protein, rendah garam, rendah kalori)",
           "Jelaskan hal-hal yang dilakukan sebelum memberikan makan (mis: perawatan mulut, penggunaan gigi palsu, obat-obat yang harus diberikan sebelum makan)",
+          "Demonstrasikan cara membersihkan mulut",
+          "Demonstrasikan cara mengatur posisi saat makan",
           "Ajarkan pasien/keluarga memonitor asupan kalori dan makanan (mis: menggunakan buku harian)",
           "Ajarkan pasien dan keluarga memantau kondisi kekurangan nutrisi",
           "Anjurkan mendemonstrasikan cara memberi makan, menghitung kalori, menyiapkan makanan sesuai program diet"
@@ -16169,13 +16386,9 @@ export const allDiagnosesData: Diagnosis[] = [
   "nama": "Risiko Termoregulasi Tidak Efektif",
   "definisi": "berisiko mengalami kegagalan mempertahankan suhu tubuh dalam rentang normal",
   "kategori": "Keamanan dan Proteksi",
-  "tipe": "Aktual",
+  "tipe": "Risiko",
   "keluhan": [],
-  "tandaGejala": {
-    "subjektif": [],
-    "objektif": []
-  },
-  "faktorTerkait": [
+  "faktorRisiko": [
     "Cedera otak akut",
     "Dehidrasi",
     "Pakaian yang tidak sesuai untuk suhu lingkungan",
@@ -16189,6 +16402,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berat badan ekstrem",
     "Efek agen farmakologis (mis: sedasi)"
   ],
+  "sumber": "https://perawat.org/risiko-termoregulasi-tidak-efektif/",
   "slki": {
     "kode": "L.14134",
     "nama": "Menggigil menurunSuhu tubuh membaikSuhu kulit membaik",
@@ -16259,9 +16473,6 @@ export const allDiagnosesData: Diagnosis[] = [
   "tipe": "Aktual",
   "keluhan": [],
   "tandaGejala": {
-    "subjektif": [
-      "Tidak tersedia"
-    ],
     "objektif": [
       "Kulit dingin/hangat",
       "Mengigil",
@@ -16282,6 +16493,7 @@ export const allDiagnosesData: Diagnosis[] = [
     "Berat badan ekstrem",
     "Efek agen farmakologis (mis: sedasi)"
   ],
+  "sumber": "https://perawat.org/termoregulasi-tidak-efektif/",
   "slki": {
     "kode": "L.14134",
     "nama": "Termoregulasi membaik",
@@ -16316,12 +16528,12 @@ export const allDiagnosesData: Diagnosis[] = [
           "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
           "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
           "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-          "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+          "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
         ],
         "edukasi": [
           "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+          "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+          "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
         ],
         "kolaborasi": [
           "Kolaborasi pemberian antipiretik, jika perlu"

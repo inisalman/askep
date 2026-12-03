@@ -21,18 +21,6 @@
           "Volume residu urin meningkat"
         ]
       },
-      "related_factors": [
-        "Penurunan kapasitas kandung kemih",
-        "Iritasi kandung kemih",
-        "Penurunan kemampuan menyadari tanda-tanda gangguan kandung kemih",
-        "Efek tindakan medis dan diagnostik (mis. operasi ginjal, operasi saluran kemih, anestesi, dan obat-obatan)",
-        "Kelemahan otot pelvis",
-        "Ketidakmampuan mengakses toilet (mis. imobilisasi)",
-        "Hambatan lingkungan",
-        "Ketidakmampuan mengkomunikasikan kebutuhan eliminasi",
-        "Outlet kandung kemih tidak lengkap (mis. anomali saluran kemih kongenital)",
-        "Imaturitas (pada anak usia < 3 tahun)"
-      ],
       "expected_outcomes": {
         "code": "L.04034",
         "name": "Eliminasi urin membaik",
@@ -101,7 +89,7 @@
           }
         },
         {
-          "code": "I.01018",
+          "code": "I.14551",
           "name": "Pengontrolan Infeksi",
           "tindakan": {
             "observasi": [
@@ -122,12 +110,26 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-eliminasi-urin/",
+      "related_factors": [
+        "Penurunan kapasitas kandung kemih",
+        "Iritasi kandung kemih",
+        "Penurunan kemampuan menyadari tanda-tanda gangguan kandung kemih",
+        "Efek tindakan medis dan diagnostik (mis. operasi ginjal, operasi saluran kemih, anestesi, dan obat-obatan)",
+        "Kelemahan otot pelvis",
+        "Ketidakmampuan mengakses toilet (mis. imobilisasi)",
+        "Hambatan lingkungan",
+        "Ketidakmampuan mengkomunikasikan kebutuhan eliminasi",
+        "Outlet kandung kemih tidak lengkap (mis. anomali saluran kemih kongenital)",
+        "Imaturitas (pada anak usia < 3 tahun)"
+      ]
     },
     "D.0041": {
       "code": "D.0041",
       "name": "Inkontinensia Fekal",
-      "definition": "Pengeluaran feses yang tidak terkendali",
+      "definition": "Perubahan pola buang air besar berupa keluarnya feses secara tidak terkendali.",
       "signs_and_symptoms": {
         "subjective": [
           "Tidak mampu mengontrol pengeluaran feses",
@@ -137,17 +139,6 @@
           "Feses keluar sedikit-sedikit dan sering"
         ]
       },
-      "related_factors": [
-        "Kerusakan susunan saraf motorik bawah",
-        "Penurunan tonus otot",
-        "Gangguan kognitif",
-        "Penyalahgunaan laksatif",
-        "Kehilangan fungsi pengendalian sfingter rectum",
-        "Pascaoperasi pullthrough dan penutupan kolostomi",
-        "Ketidakmampuan mencapai kamar kecil",
-        "Diare kronis",
-        "Stres berlebihan"
-      ],
       "expected_outcomes": {
         "code": "L.04035",
         "name": "Kontinensia fekal membaik",
@@ -166,13 +157,13 @@
               "Monitor peristaltik usus secara teratur"
             ],
             "terapeutik": [
+              "Anjurkan waktu yang konsisten untuk buang air besar",
               "Berikan privasi, kenyamanan, dan posisi yang meningkatkan proses defekasi",
               "Gunakan enema rendah, jika perlu",
+              "Anjurkan dilatasi rektal digital, jika perlu",
               "Ubah program Latihan eliminasi fekal, jika perlu"
             ],
             "edukasi": [
-              "Anjurkan waktu yang konsisten untuk buang air besar",
-              "Anjurkan dilatasi rektal digital, jika perlu",
               "Anjurkan mengkonsumsi makanan tertentu, sesuai program, atau hasil konsultasi",
               "Anjurkan asupan cairan yang adekuat sesuai kebutuhan",
               "Anjurkan olahraga sesuai toleransi"
@@ -212,7 +203,20 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-fekal/",
+      "related_factors": [
+        "Kerusakan susunan saraf motorik bawah",
+        "Penurunan tonus otot",
+        "Gangguan kognitif",
+        "Penyalahgunaan laksatif",
+        "Kehilangan fungsi pengendalian sfingter rectum",
+        "Pascaoperasi pullthrough dan penutupan kolostomi",
+        "Ketidakmampuan mencapai kamar kecil",
+        "Diare kronis",
+        "Stres berlebihan"
+      ]
     },
     "D.0042": {
       "code": "D.0042",
@@ -223,16 +227,8 @@
           "Keluarnya urin konstan tanpa distensi",
           "Nokturia (kencing malam hari) lebih dari 2 kali sepanjang tidur"
         ],
-        "objective": []
+        "objective": null
       },
-      "related_factors": [
-        "Neuropati arkus refleks",
-        "Disfungsi neurologis",
-        "Kerusakan refleks kontraksi detrusor",
-        "Trauma",
-        "Kerusakan medulla spinalis",
-        "Kelainan anatomis (mis: fistula)"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -287,8 +283,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -299,16 +294,29 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-berlanjut/",
+      "related_factors": [
+        "Neuropati arkus refleks",
+        "Disfungsi neurologis",
+        "Kerusakan refleks kontraksi detrusor",
+        "Trauma",
+        "Kerusakan medulla spinalis",
+        "Kelainan anatomis (mis: fistula)"
+      ]
     },
     "D.0043": {
       "code": "D.0043",
       "name": "Inkontinensia Urin Berlebih",
-      "definition": "Pengeluaran urin berlebihan yang tidak terkendali",
+      "definition": "Keluarnya urin tanpa kendali akibat kandung kemih terlalu teregang.",
       "signs_and_symptoms": {
         "subjective": [
           "Residu volume urin setelah berkemih atau keluhan kebocoran sedikit urin",
@@ -318,12 +326,6 @@
           "Kandung kemih distensi (bukan berhubungan dengan penyebab reversible akut) atau kandung kemih distensi dengan sering, sedikit berkemih, atau dribbling."
         ]
       },
-      "related_factors": [
-        "Blok sfingter",
-        "Kerusakan atau ketidakadekuatan jalur aferen",
-        "Obstruksi jalan keluar urin (mis: impaksi fekal, efek agen farmakologis)",
-        "Ketidakadekuatan detrusor (mis: pada konsisi stress atau tidak nyaman, deconditioned voiding)"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -378,8 +380,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -390,33 +391,32 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-berlebih/",
+      "related_factors": [
+        "Blok sfingter",
+        "Kerusakan atau ketidakadekuatan jalur aferen",
+        "Obstruksi jalan keluar urin (mis: impaksi fekal, efek agen farmakologis)",
+        "Ketidakadekuatan detrusor (mis: pada konsisi stress atau tidak nyaman, deconditioned voiding)"
+      ]
     },
     "D.0044": {
       "code": "D.0044",
       "name": "Inkontinensia Urin Fungsional",
-      "definition": "Pengeluaran urin yang tidak terkendali akibat hambatan fungsional",
+      "definition": "Keluarnya urin tanpa kendali karena kesulitan mencapai toilet tepat waktu.",
       "signs_and_symptoms": {
         "subjective": [
           "Mengompol sebelum mencapai atau selama usaha mencapai toilet"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Ketidakmampuan atau penurunan mengenali tanda-tanda berkemih",
-        "Penurunan tonus kandung kemih",
-        "Hambatan mobilisasi",
-        "Faktor psikologis, mis: penurunan perhatian pada tanda-tanda keinginan berkemih (depresi, bingung, delirium)",
-        "Hambatan lingkungan (toilet jauh, tempat tidur terlalu tinggi, lingkungan baru)",
-        "Kehilangan sensorik dan motorik (pada geriatri)",
-        "Gangguan penglihatan"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -466,8 +466,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -478,16 +477,30 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-fungsional/",
+      "related_factors": [
+        "Ketidakmampuan atau penurunan mengenali tanda-tanda berkemih",
+        "Penurunan tonus kandung kemih",
+        "Hambatan mobilisasi",
+        "Faktor psikologis, mis: penurunan perhatian pada tanda-tanda keinginan berkemih (depresi, bingung, delirium)",
+        "Hambatan lingkungan (toilet jauh, tempat tidur terlalu tinggi, lingkungan baru)",
+        "Kehilangan sensorik dan motorik (pada geriatri)",
+        "Gangguan penglihatan"
+      ]
     },
     "D.0045": {
       "code": "D.0045",
       "name": "Inkontinensia Urin Refleks",
-      "definition": "Pengeluaran urin yang tidak terkendali karena refleks spinal",
+      "definition": "Urin keluar tanpa kendali ketika isi kandung kemih mencapai volume tertentu.",
       "signs_and_symptoms": {
         "subjective": [
           "Tidak mengalami sensasi berkemih",
@@ -501,10 +514,6 @@
           "Volume residu urin meningkat"
         ]
       },
-      "related_factors": [
-        "Kerusakan konduksi impuls di atas arkus refleks",
-        "Kerusakan jaringan (mis: terapi radiasi)"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -533,7 +542,7 @@
               "Siapkan pasien: bebaskan pakaian bawah dan posisikan dorsal rekumben (untuk Wanita) dan supine (untuk laki-laki)",
               "Pasang sarung tangan",
               "Bersihkan daerah perineal atau preposium dengan cairan NaCl atau aquades",
-              "Lakukan insersi  kateter urin dengan menerapkan prinsip aseptic",
+              "Lakukan insersi kateter urin dengan menerapkan prinsip aseptic",
               "Sambungkan kateter urin dengan urin bag",
               "Isi balon dengan NaCl 0,9% sesuai anjuran pabrik",
               "Fiksasi selang kateter diatas simpisis atau di paha",
@@ -559,8 +568,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -571,31 +579,30 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-refleks/",
+      "related_factors": [
+        "Kerusakan konduksi impuls di atas arkus refleks",
+        "Kerusakan jaringan (mis: terapi radiasi)"
+      ]
     },
     "D.0046": {
       "code": "D.0046",
       "name": "Inkontinensia Urin Stres",
-      "definition": "Pengeluaran urin yang tidak terkendali saat aktivitas meningkat",
+      "definition": "Kebocoran urin mendadak yang timbul saat tekanan intraabdomen meningkat karena aktivitas.",
       "signs_and_symptoms": {
         "subjective": [
           "Mengeluh keluar urin < 50 ml saat tekanan abdominal meningkat (mis: saat berdiri, bersin, tertawa, berlari, atau mengangkat benda berat)"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Kelemahan intrinsik sfingter uretra",
-        "Perubahan degenerasi/non degenerasi otot pelvis",
-        "Kekurangan estrogen",
-        "Peningkatan tekanan intraabdomen",
-        "Kelemahan otot pelvis"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -648,8 +655,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -660,30 +666,33 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-stres/",
+      "related_factors": [
+        "Kelemahan intrinsik sfingter uretra",
+        "Perubahan degenerasi/non degenerasi otot pelvis",
+        "Kekurangan estrogen",
+        "Peningkatan tekanan intraabdomen",
+        "Kelemahan otot pelvis"
+      ]
     },
     "D.0047": {
       "code": "D.0047",
       "name": "Inkontinensia Urin Urgensi",
-      "definition": "Pengeluaran urin yang tidak terkendali karena rasa urgensi",
+      "definition": "Urin keluar tanpa kendali segera setelah timbul dorongan kuat untuk berkemih.",
       "signs_and_symptoms": {
         "subjective": [
           "Keinginan berkemih yang kuat disertai dengan inkontinensia"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Iritasi reseptor kontraksi kandung kemih",
-        "Penurunan kapasitas kandung kemih",
-        "Hiperaktivitas detrusor dengan kerusakan kontraktilitas kandung kemih",
-        "Efek agen farmakologis (mis: diuretik)"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -733,8 +742,7 @@
               "Bersihkan daerah genital dan kulit sekitar secara rutin",
               "Berikan pujian atas keberhasilan mencegah inkontinensia",
               "Buat jadwal konsumsi obat-obat diuretik",
-              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur",
-              "Rujuk ke ahli inkontinensia, jika perlu"
+              "Ambil sampel urin untuk pemeriksaan urin lengkap atau kultur"
             ],
             "edukasi": [
               "Jelaskan definisi, jenis inkontinensia, penyebab inkontinensia urin",
@@ -745,24 +753,36 @@
               "Anjurkan minum minimal 1500 cc/hari, jika tidak ada kontraindikasi",
               "Anjurkan menghindari kopi, minuman bersoda, teh dan cokelat",
               "Anjurkan konsumsi buah dan sayur untuk menghindari konstipasi"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli inkontinensia, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/inkontinensia-urin-urgensi/",
+      "related_factors": [
+        "Iritasi reseptor kontraksi kandung kemih",
+        "Penurunan kapasitas kandung kemih",
+        "Hiperaktivitas detrusor dengan kerusakan kontraktilitas kandung kemih",
+        "Efek agen farmakologis (mis: diuretik)"
+      ]
     },
     "D.0048": {
       "code": "D.0048",
       "name": "Kesiapan Peningkatan Eliminasi Urin",
       "definition": "Pola eliminasi urin yang cukup dan dapat ditingkatkan",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Mengungkapkan keinginan untuk meningkatkan eliminasi urin"
+        ],
         "objective": [
           "Jumlah urin normal",
           "Karakteristik urin normal"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.04034",
         "name": "Eliminasi urin membaik",
@@ -808,12 +828,14 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-eliminasi-urin/"
     },
     "D.0049": {
       "code": "D.0049",
       "name": "Konstipasi",
-      "definition": "Pengeluaran feses yang keras dan sulit",
+      "definition": "Frekuensi defekasi menurun, dengan feses kering dan banyak yang sulit dikeluarkan hingga tuntas.",
       "signs_and_symptoms": {
         "subjective": [
           "Defekasi kurang dari 2 kali seminggu",
@@ -824,26 +846,6 @@
           "Peristaltik usus menurun"
         ]
       },
-      "related_factors": [
-        "Penurunan motilitas gastrointestinal",
-        "Ketidakadekuatan pertumbuhan gigi",
-        "Ketidakcukupan diet",
-        "Ketidakcukupan asupan serat",
-        "Ketidakcukupan asupan cairan",
-        "Aganglionik (mis: penyakit hircsprung)",
-        "Kelemahan otot abdomen",
-        "Konfusi",
-        "Depresi",
-        "Gangguan emosional",
-        "Perubahan kebiasaan makan (mis: jenis makanan, jadwal makan)",
-        "Ketidakadekuatan toileting",
-        "Aktivitas fisik harian kurang dari yang dianjurkan",
-        "Penyalahgunaan laksatif",
-        "Efek agen farmakologis",
-        "Ketidakteraturan kebiasaan defekasi",
-        "Kebiasaan menahan dorongan defekasi",
-        "Perubahan lingkungan"
-      ],
       "expected_outcomes": {
         "code": "L.04033",
         "name": "Eliminasi fekal membaik",
@@ -862,7 +864,7 @@
           "name": "Manajemen Eliminasi Fekal",
           "tindakan": {
             "observasi": [
-              "Identifikasi masalah usus dan penggunaan  obat pencahar",
+              "Identifikasi masalah usus dan penggunaan obat pencahar",
               "Identifikasi pengobatan yang berefek pada kondisi gastrointestinal",
               "Monitor buang air besar (mis: warna, frekuensi, konsistensi, volume)",
               "Monitor tanda dan gejala diare, konstipasi, atau impaksi"
@@ -891,30 +893,52 @@
           "tindakan": {
             "observasi": [
               "Periksa tanda dan gejala konstipasi",
-              "Periksa pergerakan usus, karakteristik feses (konsistensi, bentuk, volume,  dan warna)",
+              "Periksa pergerakan usus, karakteristik feses (konsistensi, bentuk, volume, dan warna)",
               "Identifikasi faktor risiko konstipasi (mis: obat-obatan, tirah baring, dan diet rendah serat",
               "Monitor tanda dan gejala rupture usus dan/atau peritonitis"
             ],
             "terapeutik": [
+              "Anjurkan diet tinggi serat",
               "Lakukan masase abdomen, jika perlu",
               "Lakukan evaluasi feses secara manual, jika perlu",
-              "Berikan enema atau irigasi, jika perlu",
-              "Latih buang air besar secara teratur",
-              "Konsultasi dengan tim medis tentang penurunan/peningkatan frekuensi suara usus"
+              "Berikan enema atau irigasi, jika perlu"
             ],
             "edukasi": [
-              "Anjurkan diet tinggi serat",
               "Jelaskan etiologi masalah dan alasan Tindakan",
               "Anjurkan peningkatan asupan cairan, jika tidak ada kontraindikasi",
+              "Latih buang air besar secara teratur",
               "Ajarkan cara mengatasi konstipasi/impaksi"
             ],
             "kolaborasi": [
+              "Konsultasi dengan tim medis tentang penurunan/peningkatan frekuensi suara usus",
               "Kolaborasi penggunaan obat pencahar, jika perlu"
             ]
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/konstipasi/",
+      "related_factors": [
+        "Penurunan motilitas gastrointestinal",
+        "Ketidakadekuatan pertumbuhan gigi",
+        "Ketidakcukupan diet",
+        "Ketidakcukupan asupan serat",
+        "Ketidakcukupan asupan cairan",
+        "Aganglionik (mis: penyakit hircsprung)",
+        "Kelemahan otot abdomen",
+        "Konfusi",
+        "Depresi",
+        "Gangguan emosional",
+        "Perubahan kebiasaan makan (mis: jenis makanan, jadwal makan)",
+        "Ketidakadekuatan toileting",
+        "Aktivitas fisik harian kurang dari yang dianjurkan",
+        "Penyalahgunaan laksatif",
+        "Efek agen farmakologis",
+        "Ketidakteraturan kebiasaan defekasi",
+        "Kebiasaan menahan dorongan defekasi",
+        "Perubahan lingkungan"
+      ]
     },
     "D.0050": {
       "code": "D.0050",
@@ -929,13 +953,6 @@
           "Distensi kandung kemih"
         ]
       },
-      "related_factors": [
-        "Peningkatan tekanan uretra",
-        "Kerusakan arkus refleks",
-        "Blok sfingter",
-        "Disfungsi neurologis (mis: trauma, penyakit saraf)",
-        "Efek agen farmakologis (mis: atropine, belladonna, psikotropik, antihistamin, opiate)"
-      ],
       "expected_outcomes": {
         "code": "L.04034",
         "name": "Eliminasi urin membaik",
@@ -964,7 +981,7 @@
               "Siapkan pasien: bebaskan pakaian bawah dan posisikan dorsal rekumben (untuk Wanita) dan supine (untuk laki-laki)",
               "Pasang sarung tangan",
               "Bersihkan daerah perineal atau preposium dengan cairan NaCl atau aquades",
-              "Lakukan insersi  kateter urin dengan menerapkan prinsip aseptic",
+              "Lakukan insersi kateter urin dengan menerapkan prinsip aseptic",
               "Sambungkan kateter urin dengan urin bag",
               "Isi balon dengan NaCl 0,9% sesuai anjuran pabrik",
               "Fiksasi selang kateter diatas simpisis atau di paha",
@@ -978,24 +995,21 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/retensi-urin/",
+      "related_factors": [
+        "Peningkatan tekanan uretra",
+        "Kerusakan arkus refleks",
+        "Blok sfingter",
+        "Disfungsi neurologis (mis: trauma, penyakit saraf)",
+        "Efek agen farmakologis (mis: atropine, belladonna, psikotropik, antihistamin, opiate)"
+      ]
     },
     "D.0051": {
       "code": "D.0051",
       "name": "Risiko Inkontinensia Urin Urgensi",
       "definition": "Berisiko mengalami pengeluaran urin yang tidak terkendali karena rasa urgensi",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Efek samping obat, kopi, dan alkohol",
-        "Hiperrefleks destrussor",
-        "Gangguan sistem saraf pusat",
-        "Kerusakan kontraksi kandung kemih: relaksasi sfingter tidak terkendali",
-        "Ketidakefektifan kebiasaan berkemih",
-        "Kapasitas kandung kemih kecil"
-      ],
       "expected_outcomes": {
         "code": "L.04036",
         "name": "Kontinensia urin membaik",
@@ -1041,36 +1055,22 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-inkontinensia-urin-urgensi/",
+      "risk_factors": [
+        "Efek samping obat, kopi, dan alkohol",
+        "Hiperrefleks destrussor",
+        "Gangguan sistem saraf pusat",
+        "Kerusakan kontraksi kandung kemih: relaksasi sfingter tidak terkendali",
+        "Ketidakefektifan kebiasaan berkemih",
+        "Kapasitas kandung kemih kecil"
+      ]
     },
     "D.0052": {
       "code": "D.0052",
       "name": "Risiko Konstipasi",
       "definition": "Risiko konstipasi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami penurunan frekuensi normal defekasi disertai",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Penurunan motilitas gastrointestinal",
-        "Ketidakadekuatan pertumbuhan gigi",
-        "Ketidakcukupan diet",
-        "Ketidakcukupan asupan serat",
-        "Ketidakcukupan asupan cairan",
-        "Aganglionik (mis: penyakit hircsprung)",
-        "Kelemahan otot abdomen",
-        "Konfusi",
-        "Depresi",
-        "Gangguan emosional",
-        "Perubahan kebiasaan makan (mis: jenis makanan, jadwal makan)",
-        "Ketidakadekuatan toileting",
-        "Aktivitas fisik harian kurang dari yang dianjurkan",
-        "Penyalahgunaan laksatif",
-        "Efek agen farmakologis",
-        "Ketidakteraturan kebiasaan defekasi",
-        "Kebiasaan menahan dorongan defekasi",
-        "Perubahan lingkungan"
-      ],
       "expected_outcomes": {
         "code": "L.04033",
         "name": "Eliminasi fekal membaik",
@@ -1114,7 +1114,29 @@
           }
         }
       ],
-      "category": "Eliminasi"
+      "category": "Eliminasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-konstipasi/",
+      "risk_factors": [
+        "Penurunan motilitas gastrointestinal",
+        "Ketidakadekuatan pertumbuhan gigi",
+        "Ketidakcukupan diet",
+        "Ketidakcukupan asupan serat",
+        "Ketidakcukupan asupan cairan",
+        "Aganglionik (mis: penyakit hircsprung)",
+        "Kelemahan otot abdomen",
+        "Konfusi",
+        "Depresi",
+        "Gangguan emosional",
+        "Perubahan kebiasaan makan (mis: jenis makanan, jadwal makan)",
+        "Ketidakadekuatan toileting",
+        "Aktivitas fisik harian kurang dari yang dianjurkan",
+        "Penyalahgunaan laksatif",
+        "Efek agen farmakologis",
+        "Ketidakteraturan kebiasaan defekasi",
+        "Kebiasaan menahan dorongan defekasi",
+        "Perubahan lingkungan"
+      ]
     }
   }
 }

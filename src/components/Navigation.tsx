@@ -137,8 +137,10 @@ export default function Navigation() {
               <Button
                 variant="ghost"
                 size="icon"
+                aria-label={isMenuOpen ? 'Tutup menu' : 'Buka menu'}
+                aria-expanded={isMenuOpen}
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className="relative"
+                className="relative min-h-11 min-w-11"
               >
                 <AnimatePresence mode="wait">
                   <motion.div

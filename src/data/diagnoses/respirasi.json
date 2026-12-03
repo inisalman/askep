@@ -7,7 +7,7 @@
       "name": "Bersihan Jalan Napas Tidak Efektif",
       "definition": "Bersihan jalan napas tidak efektif adalah ketidakmampuan membersihkan sekret atau obstruksi jalan nafas untuk mempertahankan jalan nafas",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Batuk tidak efektif",
           "Tidak mampu batuk",
@@ -16,29 +16,6 @@
           "Mekonium di jalan napas (pada neonatus)"
         ]
       },
-      "related_factors": [
-        "Spasme jalan napas",
-        "Hipersekresi jalan napas",
-        "Disfungsi neuromuskuler",
-        "Benda asing dalam jalan napas",
-        "Adanya jalan napas buatan",
-        "Sekresi yang tertahan",
-        "Hyperplasia dinding jalan napas",
-        "Proses infeksi",
-        "Respon alergi",
-        "Efek agen farmakologis (mis. Anestesi)",
-        "Merokok aktif",
-        "Merokok pasif",
-        "Terpajan polutan",
-        "Merokok",
-        "Infeksi",
-        "Faktor patogen (penyakit)",
-        "Stres oksidatif",
-        "Anafilaksis yang dimediasi IgE",
-        "Mekanisme non-alergi yang dipicu oleh faktor mekanis (yaitu, intubasi orotrakeal),",
-        "Diinduksi oleh obat (yaitu, atracurium, morfin dan meperidine)",
-        "Bronkospasme pada pasien dengan jalan napas hiper-reaktif"
-      ],
       "expected_outcomes": {
         "code": "L.01002",
         "name": "Bersihan Jalan Napas Meningkat",
@@ -64,13 +41,13 @@
             "terapeutik": [
               "Atur posisi semi-fowler dan fowler",
               "Pasang perlak dan bengkok di pangkuan pasien",
-              "Buang sekret pada tempat sputum",
-              "Anjutkan batuk dengan kuat langsung setelah Tarik napas dalam yang ke-3"
+              "Buang sekret pada tempat sputum"
             ],
             "edukasi": [
               "Jelaskan tujuan dan prosedur batuk efektif",
               "Anjurkan Tarik napas dalam melalui hidung selama 4 detik, ditahan selama 2 detik, kemudian keluarkan dari mulut dengan bibir mencucu (dibulatkan) selama 8 detik",
-              "Anjurkan mengulangi Tarik napas dalam hingga 3 kali"
+              "Anjurkan mengulangi Tarik napas dalam hingga 3 kali",
+              "Anjutkan batuk dengan kuat langsung setelah Tarik napas dalam yang ke-3"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian mukolitik atau ekspektoran, jika perlu."
@@ -132,14 +109,31 @@
           }
         }
       ],
-      "category": "Respirasi"
+      "category": "Respirasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/bersihan-jalan-napas-tidak-efektif/",
+      "related_factors": [
+        "Spasme jalan napas",
+        "Hipersekresi jalan napas",
+        "Disfungsi neuromuskuler",
+        "Benda asing dalam jalan napas",
+        "Adanya jalan napas buatan",
+        "Sekresi yang tertahan",
+        "Hyperplasia dinding jalan napas",
+        "Proses infeksi",
+        "Respon alergi",
+        "Efek agen farmakologis (mis. Anestesi)",
+        "Merokok aktif",
+        "Merokok pasif",
+        "Terpajan polutan"
+      ]
     },
     "D.0002": {
       "code": "D.0002",
       "name": "Gangguan Penyapihan Ventilator",
-      "definition": "Gangguan penyapihan ventilator adalah ketidakmampuan beradaptasi dengan pengurangan bantuan ventilator mekanik yang menghambat penyapihan.",
+      "definition": "Ketidakmampuan menyesuaikan diri saat bantuan ventilator mekanik dikurangi sehingga proses penyapihan dapat terhambat atau lebih lama.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Frekuensi napas meningkat",
           "Penggunaan otot bantu napas",
@@ -150,19 +144,6 @@
           "Nilai gas darah arteri tidak normal"
         ]
       },
-      "related_factors": [
-        "Hipersekresi jalan napas",
-        "Ketidakcukupan energi",
-        "Hambatan upaya nafas ( misalnya nyeri saat bernapas, kelemahan otot pernapasan, efek sedasi)",
-        "Kecemasan",
-        "Perasaan tidak berdaya",
-        "Kurang terpapar informasi tentang proses penyapihan",
-        "Penurunan motivasi",
-        "Ketidakdekuatan dukungan sosial",
-        "Ketidaktepatan kecepatan proses penyapihan",
-        "Riwayat kegagalan berulang dalam upaya penyapihan",
-        "Riwayat ketergantungan ventilator > 4 hari"
-      ],
       "expected_outcomes": {
         "code": "L.01002",
         "name": "Penyapihan ventilator meningkat",
@@ -207,17 +188,55 @@
         {
           "code": "I.01014",
           "name": "Pemantauan Respirasi",
-          "tindakan": {}
+          "tindakan": {
+            "observasi": [
+              "Monitor frekuensi, irama, kedalaman dan upaya napas",
+              "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+              "Monitor kemampuan batuk efektif",
+              "Monitor adanya produksi sputum",
+              "Monitor adanya sumbatan jalan napas",
+              "Palpasi kesimetrisan ekspansi paru",
+              "Auskultasi bunyi napas",
+              "Monitor saturasi oksigen",
+              "Monitor nilai analisa gas darah",
+              "Monitor hasil x-ray thoraks"
+            ],
+            "terapeutik": [
+              "Atur interval pemantauan respirasi sesuai kondisi pasien",
+              "Dokumentasikan hasil pemantauan"
+            ],
+            "edukasi": [
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Informasikan hasil pemantauan, jika perlu."
+            ]
+          }
         }
       ],
-      "category": "Respirasi"
+      "category": "Respirasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-penyapihan-ventilator/",
+      "related_factors": [
+        "Hipersekresi jalan napas",
+        "Ketidakcukupan energi",
+        "Hambatan upaya nafas ( misalnya nyeri saat bernapas, kelemahan otot pernapasan, efek sedasi)",
+        "Kecemasan",
+        "Perasaan tidak berdaya",
+        "Kurang terpapar informasi tentang proses penyapihan",
+        "Penurunan motivasi",
+        "Ketidakdekuatan dukungan sosial",
+        "Ketidaktepatan kecepatan proses penyapihan",
+        "Riwayat kegagalan berulang dalam upaya penyapihan",
+        "Riwayat ketergantungan ventilator > 4 hari"
+      ]
     },
     "D.0003": {
       "code": "D.0003",
       "name": "Gangguan Pertukaran Gas",
       "definition": "Gangguan pertukaran gas adalah kelebihan atau kekurangan oksigenasi dan/atau eliminasi karbondioksida pada membran alveolus-kapiler.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Mengeluh sesak"
+        ],
         "objective": [
           "PCO2 meningkat/menurun",
           "PO2 menurun",
@@ -226,10 +245,6 @@
           "Adanya bunyi napas tambahan (mis. wheezing, rales)"
         ]
       },
-      "related_factors": [
-        "Ketidakseimbangan ventilasi-perfusi",
-        "Perubahan membran alveolus-kapiler"
-      ],
       "expected_outcomes": {
         "code": "L.01003",
         "name": "Pertukaran gas meningkat",
@@ -246,22 +261,78 @@
         {
           "code": "I.01014",
           "name": "Pemantauan Respirasi",
-          "tindakan": {}
+          "tindakan": {
+            "observasi": [
+              "Monitor frekuensi, irama, kedalaman dan upaya napas",
+              "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+              "Monitor kemampuan batuk efektif",
+              "Monitor adanya produksi sputum",
+              "Monitor adanya sumbatan jalan napas",
+              "Palpasi kesimetrisan ekspansi paru",
+              "Auskultasi bunyi napas",
+              "Monitor saturasi oksigen",
+              "Monitor nilai analisa gas darah",
+              "Monitor hasil x-ray thoraks"
+            ],
+            "terapeutik": [
+              "Atur interval pemantauan respirasi sesuai kondisi pasien",
+              "Dokumentasikan hasil pemantauan"
+            ],
+            "edukasi": [
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Informasikan hasil pemantauan, jika perlu."
+            ]
+          }
         },
         {
           "code": "I.01026",
           "name": "Terapi Oksigen",
-          "tindakan": {}
+          "tindakan": {
+            "observasi": [
+              "Pantau laju aliran oksigen.",
+              "Periksa posisi perangkat pemberian oksigen.",
+              "Periksa aliran secara berkala dan pastikan fraksi oksigen yang diberikan memadai.",
+              "Bila diperlukan, nilai efektivitas terapi dengan oksimetri atau analisis gas darah.",
+              "Pantau kemampuan pasien melepas oksigen ketika makan.",
+              "Amati adanya tanda hipoventilasi.",
+              "Pantau gejala toksisitas oksigen dan tanda atelektasis.",
+              "Nilai kecemasan pasien selama terapi.",
+              "Periksa kondisi mukosa hidung di sekitar perangkat oksigen."
+            ],
+            "terapeutik": [
+              "Bila perlu, bersihkan sekret dari mulut, hidung, dan trakea.",
+              "Jaga jalan napas tetap terbuka.",
+              "Persiapkan dan atur perangkat terapi oksigen.",
+              "Berikan oksigen tambahan bila dibutuhkan.",
+              "Lanjutkan oksigen selama pemindahan pasien.",
+              "Sesuaikan perangkat pemberian oksigen dengan mobilitas pasien."
+            ],
+            "edukasi": [
+              "Latih pasien dan keluarganya menggunakan alat oksigen di rumah."
+            ],
+            "kolaborasi": [
+              "Tentukan dosis oksigen bersama tim yang berwenang.",
+              "Koordinasikan penggunaan oksigen ketika pasien beraktivitas atau tidur."
+            ]
+          }
         }
       ],
-      "category": "Respirasi"
+      "category": "Respirasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-pertukaran-gas/",
+      "related_factors": [
+        "Ketidakseimbangan ventilasi-perfusi",
+        "Perubahan membran alveolus-kapiler"
+      ]
     },
     "D.0004": {
       "code": "D.0004",
       "name": "Gangguan Ventilasi Spontan",
       "definition": "Gangguan ventilasi spontan adalah penurunan cadangan energi yang mengakibatkan individu tidak mampu bernapas secara adekuat.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Mengeluh sesak (dispnea)"
+        ],
         "objective": [
           "Penggunaan otot bantu napas meningkat",
           "Volume tidak menurun",
@@ -270,10 +341,6 @@
           "SaO2 menurun"
         ]
       },
-      "related_factors": [
-        "Gangguan metabolisme",
-        "Kelelahan otot pernapasan"
-      ],
       "expected_outcomes": {
         "code": "L.01007",
         "name": "Ventilasi spontan meningkat",
@@ -340,14 +407,22 @@
           }
         }
       ],
-      "category": "Respirasi"
+      "category": "Respirasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-ventilasi-spontan/",
+      "related_factors": [
+        "Gangguan metabolisme",
+        "Kelelahan otot pernapasan"
+      ]
     },
     "D.0005": {
       "code": "D.0005",
       "name": "Pola Napas Tidak Efektif",
-      "definition": "Pola napas tidak efektif adalah inspirasi dan/atau ekspirasi yang tidak memberikan ventilasi adekuat. Pola napas tidak efektif dapat terjadi",
+      "definition": "Inspirasi, ekspirasi, atau keduanya tidak menghasilkan ventilasi yang memadai.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Mengeluh sesak (dispnea)"
+        ],
         "objective": [
           "Penggunaan otot bantu pernapasan",
           "Fase ekspirasi memanjang",
@@ -355,6 +430,76 @@
           "Adanya bunyi napas tambahan (mis. wheezing, rales)"
         ]
       },
+      "expected_outcomes": {
+        "code": "L.01004",
+        "name": "Pola napas membaik",
+        "criteria": [
+          "Dispnea menurun",
+          "Penggunaan otot bantu napas menurun",
+          "Pemanjangan fase ekspirasi menurun",
+          "Frekuensi napas membaik",
+          "Kedalaman napas membaik"
+        ]
+      },
+      "interventions": [
+        {
+          "code": "I.01011",
+          "name": "Manajemen Jalan Napas",
+          "tindakan": {
+            "observasi": [
+              "Monitor pola napas (frekuensi, kedalaman, usaha napas)",
+              "Monitor bunyi napas tambahan (misalnya: gurgling, mengi, wheezing, ronchi kering)",
+              "Monitor sputum (jumlah, warna, aroma)"
+            ],
+            "terapeutik": [
+              "Pertahankan kepatenan jalan napas dengan head-tilt dan chin-lift (jaw thrust jika curiga trauma fraktur servikal)",
+              "Posisikan semi-fowler atau fowler",
+              "Berikan minum hangat",
+              "Lakukan fisioterapi dada, jika perlu",
+              "Lakukan penghisapan lendir kurang dari 15 detik",
+              "Lakukan hiperoksigenasi sebelum penghisapan endotrakeal",
+              "Keluarkan sumbatan benda padat dengan forsep McGill",
+              "Berikan oksigen, jika perlu"
+            ],
+            "edukasi": [
+              "Anjurkan asupan cairan 2000 ml/hari, jika tidak ada kontraindikasi",
+              "Ajarkan Teknik batuk efektif"
+            ],
+            "kolaborasi": [
+              "Kolaborasi pemberian bronkodilator, ekspektoran, mukolitik, jika perlu."
+            ]
+          }
+        },
+        {
+          "code": "I.01014",
+          "name": "Pemantauan Respirasi",
+          "tindakan": {
+            "observasi": [
+              "Monitor frekuensi, irama, kedalaman dan upaya napas",
+              "Monitor pola napas (seperti bradypnea, takipnea, hiperventilasi, kussmaul, Cheyne-stokes, biot, ataksik)",
+              "Monitor kemampuan batuk efektif",
+              "Monitor adanya produksi sputum",
+              "Monitor adanya sumbatan jalan napas",
+              "Palpasi kesimetrisan ekspansi paru",
+              "Auskultasi bunyi napas",
+              "Monitor saturasi oksigen",
+              "Monitor nilai analisa gas darah",
+              "Monitor hasil x-ray thoraks"
+            ],
+            "terapeutik": [
+              "Atur interval pemantauan respirasi sesuai kondisi pasien",
+              "Dokumentasikan hasil pemantauan"
+            ],
+            "edukasi": [
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Informasikan hasil pemantauan, jika perlu."
+            ]
+          }
+        }
+      ],
+      "category": "Respirasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/pola-napas-tidak-efektif/",
       "related_factors": [
         "Depresi pusat pernapasan",
         "Hambatan upaya napas (mis. nyeri saat bernapas, kelemahan otot pernapasan)",
@@ -371,57 +516,12 @@
         "Cidera pada medula spinalis",
         "Efek agen farmakologis",
         "Kecemasan"
-      ],
-      "expected_outcomes": {
-        "code": "L.01004",
-        "name": "Pola napas membaik",
-        "criteria": [
-          "Dispnea menurun",
-          "Penggunaan otot bantu napas menurun",
-          "Pemanjangan fase ekspirasi menurun",
-          "Frekuensi napas membaik",
-          "Kedalaman napas membaik"
-        ]
-      },
-      "interventions": [
-        {
-          "code": "I.01011",
-          "name": "Manajemen Jalan Napas",
-          "tindakan": {}
-        },
-        {
-          "code": "I.01014",
-          "name": "Pemantauan Respirasi",
-          "tindakan": {}
-        }
-      ],
-      "category": "Respirasi"
+      ]
     },
     "D.0006": {
       "code": "D.0006",
       "name": "Risiko Aspirasi",
-      "definition": "Risiko aspirasi didefinisikan sebagai risiko mengalami masuknya benda cair atau padat ke dalam saluran trakeobronkhial akibat",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Penurunan tingkat kesadaran",
-        "Penurunan refleks muntah dan/atau batuk",
-        "Gangguan menelan",
-        "Disfagia",
-        "Kerusakan mobilitas fisik",
-        "Peningkatan residu lambung",
-        "Peningkatan tekanan intragastrik",
-        "Penurunan motilitas gastrointestinal",
-        "Sfingter esofagus bawah inkompeten",
-        "Perlambatan pengosongan lambung",
-        "Terpasang selang nasogastrik",
-        "Terpasang trakeostomi atau ETT",
-        "Trauma/pembedahan leher, mulut, dan/atau wajah",
-        "Efek agen farmakologis",
-        "Ketidakmatangan koordinasi menghisap, menelan, dan bernapas"
-      ],
+      "definition": "Risiko masuknya sekresi saluran cerna atau orofaring, cairan, atau benda padat ke saluran trakeobronkial akibat gangguan mekanisme perlindungan jalan napas.",
       "expected_outcomes": {
         "code": "L.01006",
         "name": "Tingkat aspirasi menurun",
@@ -437,15 +537,84 @@
         {
           "code": "I.01011",
           "name": "Manajemen Jalan Napas",
-          "tindakan": {}
+          "tindakan": {
+            "observasi": [
+              "Monitor pola napas (frekuensi, kedalaman, usaha napas)",
+              "Monitor bunyi napas tambahan (misalnya: gurgling, mengi, wheezing, ronchi kering)",
+              "Monitor sputum (jumlah, warna, aroma)"
+            ],
+            "terapeutik": [
+              "Pertahankan kepatenan jalan napas dengan head-tilt dan chin-lift (jaw thrust jika curiga trauma fraktur servikal)",
+              "Posisikan semi-fowler atau fowler",
+              "Berikan minum hangat",
+              "Lakukan fisioterapi dada, jika perlu",
+              "Lakukan penghisapan lendir kurang dari 15 detik",
+              "Lakukan hiperoksigenasi sebelum penghisapan endotrakeal",
+              "Keluarkan sumbatan benda padat dengan forsep McGill",
+              "Berikan oksigen, jika perlu"
+            ],
+            "edukasi": [
+              "Anjurkan asupan cairan 2000 ml/hari, jika tidak ada kontraindikasi",
+              "Ajarkan Teknik batuk efektif"
+            ],
+            "kolaborasi": [
+              "Kolaborasi pemberian bronkodilator, ekspektoran, mukolitik, jika perlu."
+            ]
+          }
         },
         {
           "code": "I.01018",
           "name": "Pencegahan Aspirasi",
-          "tindakan": {}
+          "tindakan": {
+            "observasi": [
+              "Monitor tingkat kesadaran, batuk, muntah, dan kemampuan menelan",
+              "Monitor status pernapasan",
+              "Monitor bunyi napas, terutama setelah makan/minum",
+              "Periksa residu gaster sebelum memberi asupan oral",
+              "Periksa kepatenan selang nasogastric sebelum memberi asupan oral"
+            ],
+            "terapeutik": [
+              "Posisikan semi fowler (30 – 45 derajat) 30 menit sebelum memberi asupan oral",
+              "Pertahankan posisi semi fowler (30 – 45 derajat) pada pasien tidak sadar",
+              "Pertahankan kepatenan jalan napas (mis. Teknik head-tilt chin-lift, jaw thrust, in line)",
+              "Pertahankan pengembangan balon endotracheal tube (ETT)",
+              "Lakukan penghisapan jalan napas, jika produksi sekret meningkat",
+              "Sediakan suction di ruangan",
+              "Hindari memberi makan melalui selang gastrointestinal, jika residu banyak",
+              "Berikan makanan dengan ukuran kecil dan lunak",
+              "Berikan obat oral dalam bentuk cair"
+            ],
+            "edukasi": [
+              "Ajarkan makan secara perlahan",
+              "Ajarkan strategi mencegah aspirasi",
+              "Ajarkan Teknik mengunyah atau menelan, jika perlu"
+            ],
+            "kolaborasi": [
+              "Kolaborasi pemberian bronkodilator, jika perlu"
+            ]
+          }
         }
       ],
-      "category": "Respirasi"
+      "category": "Respirasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-aspirasi/",
+      "risk_factors": [
+        "Penurunan tingkat kesadaran",
+        "Penurunan refleks muntah dan/atau batuk",
+        "Gangguan menelan",
+        "Disfagia",
+        "Kerusakan mobilitas fisik",
+        "Peningkatan residu lambung",
+        "Peningkatan tekanan intragastrik",
+        "Penurunan motilitas gastrointestinal",
+        "Sfingter esofagus bawah inkompeten",
+        "Perlambatan pengosongan lambung",
+        "Terpasang selang nasogastrik",
+        "Terpasang trakeostomi atau ETT",
+        "Trauma/pembedahan leher, mulut, dan/atau wajah",
+        "Efek agen farmakologis",
+        "Ketidakmatangan koordinasi menghisap, menelan, dan bernapas"
+      ]
     }
   }
 }

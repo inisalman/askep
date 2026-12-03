@@ -16,21 +16,6 @@
           "Tidak berminat melakukan kontak emosi dan fisik"
         ]
       },
-      "related_factors": [
-        "Defisiensi bicara",
-        "Hambatan perkembangan/maturase",
-        "Ketiadaan orang terdekat",
-        "Perubahan neurologis (mis: kelahiran prematur, distres fetal, persalinan cepat, atau persalinan lama)",
-        "Disfungsi sistem keluarga",
-        "Ketidakteraturan atau kekacauan lingkungan",
-        "Penganiayaan atau pengabaian anak",
-        "Hubungan orang tua-anak tidak memuaskan",
-        "Model peran negatif",
-        "Impulsif",
-        "Perilaku menentang",
-        "Perilaku agresif",
-        "Keengganan berpisah dengan orang terdekat"
-      ],
       "expected_outcomes": {
         "code": "L.13115",
         "name": "Interaksi sosial meningkat",
@@ -54,15 +39,15 @@
             "terapeutik": [
               "Motivasi untuk berlatih keterampilan sosial",
               "Beri umpan balik positif (mis: pujian atau penghargaan) terhadap kemampuan sosialisasi",
-              "Edukasi keluarga untuk dukungan keterampilan sosial",
-              "Latih keterampilan sosial secara bertahap"
+              "Libatkan keluarga selama Latihan keterampilan sosial, jika perlu"
             ],
             "edukasi": [
-              "Libatkan keluarga selama Latihan keterampilan sosial, jika perlu",
               "Jelaskan tujuan melatih keterampilan sosial",
               "Jelaskan respons dan konsekuensi keterampilan sosial",
               "Anjurkan mengungkapkan perasaan akibat masalah yang dialami",
-              "Anjurkan mengevaluasi pencapaian setiap interaksi"
+              "Anjurkan mengevaluasi pencapaian setiap interaksi",
+              "Edukasi keluarga untuk dukungan keterampilan sosial",
+              "Latih keterampilan sosial secara bertahap"
             ]
           }
         },
@@ -79,48 +64,54 @@
               "Motivasi kesabaran dalam mengembangkan suatu hubungan",
               "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
               "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-              "Berikan umpan balik positif dalam perawatan diri",
-              "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-              "Latih mengekspresikan marah dengan tepat"
-            ],
-            "edukasi": [
               "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
               "Diskusikan perencanaan kegiatan di masa depan",
+              "Berikan umpan balik positif dalam perawatan diri",
+              "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+            ],
+            "edukasi": [
               "Anjurkan berinteraksi dengan orang lain secara bertahap",
               "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
               "Anjurkan berbagi pengalaman dengan orang lain",
               "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
               "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+              "Latih mengekspresikan marah dengan tepat"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-interaksi-sosial/",
+      "related_factors": [
+        "Defisiensi bicara",
+        "Hambatan perkembangan/maturase",
+        "Ketiadaan orang terdekat",
+        "Perubahan neurologis (mis: kelahiran prematur, distres fetal, persalinan cepat, atau persalinan lama)",
+        "Disfungsi sistem keluarga",
+        "Ketidakteraturan atau kekacauan lingkungan",
+        "Penganiayaan atau pengabaian anak",
+        "Hubungan orang tua-anak tidak memuaskan",
+        "Model peran negatif",
+        "Impulsif",
+        "Perilaku menentang",
+        "Perilaku agresif",
+        "Keengganan berpisah dengan orang terdekat"
+      ]
     },
     "D.0119": {
       "code": "D.0119",
       "name": "Gangguan Komunikasi Verbal",
       "definition": "Penurunan, perlambatan, atau ketiadaan kemampuan untuk menerima, memproses, mengirim, dan/atau menggunakan sistem simbol",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Tidak mampu berbicara atau mendengar",
           "Menunjukkan respon tidak sesuai"
         ]
       },
-      "related_factors": [
-        "Penurunan sirkulasi serebral",
-        "Gangguan neuromuskuler",
-        "Gangguan pendengaran",
-        "Gangguan muskuloskeletal",
-        "Kelainan palatum",
-        "Hambatan fisik (misal: terpasang trakeostomi, intubasi, krikotiroidektomi)",
-        "Hambatan individu (misal: ketakutan, kecemasan, merasa malu, emosional, kurang privasi)",
-        "Hambatan psikologis (misal: gangguan psikotik, gangguan konsep diri, harga diri rendah, gangguan emosi)",
-        "Hambatan lingkungan (misal: ketidakcukupan informasi,ketiadaan orang terdekat, ketidaksesuaian budaya, Bahasa asing)"
-      ],
       "expected_outcomes": {
         "code": "L.13118",
         "name": "Komunikasi verbal meningkat",
@@ -143,16 +134,18 @@
             ],
             "terapeutik": [
               "Gunakan metode komunikasi alternatif (mis: menulis, mata berkedip, papan komunikasi dengan gambar dan huruf, isyarat tangan, dan komputer)",
-              "Sesuaikan gaya komunikasi dengan kebutuhan (mis: berdiri di depan pasien, dengarkan dengan seksama, tunjukkan satu gagasan atau pemikiran sekaligus,  bicaralah dengan perlahan sambal menghindari teriakan, gunakan komunikasi tertulis, atau meminta bantuan keluarga untuk memahami ucapan pasien)",
+              "Sesuaikan gaya komunikasi dengan kebutuhan (mis: berdiri di depan pasien, dengarkan dengan seksama, tunjukkan satu gagasan atau pemikiran sekaligus, bicaralah dengan perlahan sambal menghindari teriakan, gunakan komunikasi tertulis, atau meminta bantuan keluarga untuk memahami ucapan pasien)",
               "Modifikasi lingkungan untuk meminimalkan bantuan",
               "Ulangi apa yang disampaikan pasien",
               "Berikan dukungan psikologis",
-              "Gunakan juru bicara, jika perlu",
-              "Rujuk ke ahli patologi bicara atau terapis"
+              "Gunakan juru bicara, jika perlu"
             ],
             "edukasi": [
               "Anjurkan berbicara perlahan",
               "Ajarkan pasien dan keluarga proses kognitif, anatomis, dan fisiologis yang berhubungan dengan kemampuan bicara"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli patologi bicara atau terapis"
             ]
           }
         },
@@ -201,41 +194,44 @@
               "Sediakan alat bantu (mis: jam, telepon)",
               "Fasilitasi membaca surat, surat kabar, atau media informasi lainnya",
               "Gunakan warna terang dan kontras di lingkungan",
-              "Sediakan kaca pembesar, jika perlu",
-              "Rujuk pasien pada terapis, jika perlu"
+              "Sediakan kaca pembesar, jika perlu"
             ],
             "edukasi": [
               "Jelaskan lingkungan pada pasien",
               "Ajarkan keluarga cara membantu pasien berkomunikasi"
+            ],
+            "kolaborasi": [
+              "Rujuk pasien pada terapis, jika perlu"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-komunikasi-verbal/",
+      "related_factors": [
+        "Penurunan sirkulasi serebral",
+        "Gangguan neuromuskuler",
+        "Gangguan pendengaran",
+        "Gangguan muskuloskeletal",
+        "Kelainan palatum",
+        "Hambatan fisik (misal: terpasang trakeostomi, intubasi, krikotiroidektomi)",
+        "Hambatan individu (misal: ketakutan, kecemasan, merasa malu, emosional, kurang privasi)",
+        "Hambatan psikologis (misal: gangguan psikotik, gangguan konsep diri, harga diri rendah, gangguan emosi)",
+        "Hambatan lingkungan (misal: ketidakcukupan informasi,ketiadaan orang terdekat, ketidaksesuaian budaya, Bahasa asing)"
+      ]
     },
     "D.0120": {
       "code": "D.0120",
       "name": "Gangguan Proses Keluarga",
       "definition": "Gangguan proses keluarga merupakan diagnosis keperawatan yang didefinisikan sebagai perubahan dalam hubungan atau fungsi keluarga.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Keluarga tidak mampu beradaptasi terhadap situasi",
           "Tidak mampu berkomunikasi secara terbuka diantara anggota keluarga"
         ]
       },
-      "related_factors": [
-        "Perubahan status Kesehatan anggota keluarga",
-        "Perubahan finansial keluarga",
-        "Perubahan status sosial keluarga",
-        "Perubahan interaksi dengan masyarakat",
-        "Krisis perkembangan",
-        "Transisi perkembangan",
-        "Peralihan pengambil keputusan dalam keluarga",
-        "Perubahan peran keluarga",
-        "Krisis situasional",
-        "Transisi situasional"
-      ],
       "expected_outcomes": {
         "code": "L.13124",
         "name": "Proses keluarga membaik",
@@ -253,26 +249,28 @@
               "Identifikasi respons emosional terhadap kondisi saat ini",
               "Identifikasi beban prognosis secara psikologis",
               "Identifikasi pemahaman tentang keputusan perawatan setelah pulang",
-              "Identifikasi kesesuaian antara harapan pasien,  keluarga, dan tenaga  kesehatan"
+              "Identifikasi kesesuaian antara harapan pasien, keluarga, dan tenaga kesehatan"
             ],
             "terapeutik": [
               "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
               "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+              "Diskusikan rencana medis dan perawatan",
               "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
               "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
               "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
               "Fasilitasi pemenuhan kebutuhan dasar keluarga (mis: tempat tinggal, makanan, pakaian)",
-              "Fasilitasi anggota keluarga melalui  proses kematian dan berduka, jika perlu",
+              "Fasilitasi anggota keluarga melalui proses kematian dan berduka, jika perlu",
               "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
               "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
               "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-              "Berikan kesempatan berkunjung bagi anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Berikan kesempatan berkunjung bagi anggota keluarga"
             ],
             "edukasi": [
-              "Diskusikan rencana medis dan perawatan",
               "Informasikan kemajuan pasien secara berkala",
               "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -289,12 +287,12 @@
               "Pertahankan interaksi yang berkelanjutan dengan anggota keluarga",
               "Motivasi anggota keluarga untuk melakukan aktivitas bersama seperti makan bersama, diskusi bersama keluarga",
               "Fasilitasi anggota keluarga melakukan kunjungan rumah sakit",
-              "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga",
-              "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
+              "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga"
             ],
             "edukasi": [
               "Jelaskan strategi mengembalikan kehidupan keluarga yang normal kepada anggota keluarga",
-              "Diskusikan dukungan sosial dari sekitar keluarga"
+              "Diskusikan dukungan sosial dari sekitar keluarga",
+              "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
             ]
           }
         },
@@ -323,14 +321,14 @@
               "Fasilitasi diskusi keluarga",
               "Fasilitasi strategi menurunkan stres",
               "Fasilitasi restrukturisasi sistem keluarga, jika sesuai",
-              "Rencanakan strategi menghentikan terapi"
-            ],
-            "edukasi": [
               "Diskusikan cara terbaik dalam menangani disfungsi perilaku dalam keluarga",
               "Diskusikan Batasan keluarga",
               "Diskusikan strategi penyelesaian masalah yang konstruktif",
               "Diskusikan rencana terapi dengan keluarga",
               "Diskusikan cara membudayakan perilaku baru",
+              "Rencanakan strategi menghentikan terapi"
+            ],
+            "edukasi": [
               "Anjurkan berkomunikasi lebih efektif",
               "Anjurkan anggota memprioritaskan dan memilih masalah keluarga",
               "Anjurkan semua anggota keluarga berpartisipasi dalam pekerjaan rumah tangga Bersama-sama (mis: makan Bersama)",
@@ -339,7 +337,21 @@
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-proses-keluarga/",
+      "related_factors": [
+        "Perubahan status Kesehatan anggota keluarga",
+        "Perubahan finansial keluarga",
+        "Perubahan status sosial keluarga",
+        "Perubahan interaksi dengan masyarakat",
+        "Krisis perkembangan",
+        "Transisi perkembangan",
+        "Peralihan pengambil keputusan dalam keluarga",
+        "Perubahan peran keluarga",
+        "Krisis situasional",
+        "Transisi situasional"
+      ]
     },
     "D.0121": {
       "code": "D.0121",
@@ -355,16 +367,6 @@
           "Tidak berminat/menolak berinteraksi dengan orang lain atau lingkungan"
         ]
       },
-      "related_factors": [
-        "Keterlambatan perkembangan",
-        "Ketidakmampuan menjalin hubungan yang memuaskan",
-        "Ketidaksesuaian minat dengan tahap perkembangan",
-        "Ketidaksesuaian nilai-nilai dengan norma",
-        "Ketidaksesuaian perilaku sosial dengan norma",
-        "Perubahan penampilan fisik",
-        "Perubahan status mental",
-        "Ketidakadekuatan sumber daya personal (mis: disfungsi berduka, pengendalian diri buruk)"
-      ],
       "expected_outcomes": {
         "code": "L.13116",
         "name": "Keterlibatan sosial meningkat",
@@ -389,25 +391,25 @@
               "Motivasi kesabaran dalam mengembangkan suatu hubungan",
               "Motivasi berpartisipasi dalam aktivitas baru dan kegiatan kelompok",
               "Motivasi berinteraksi di luar lingkungan (mis: jalan-jalan, ke toko buku)",
-              "Berikan umpan balik positif dalam perawatan diri",
-              "Berikan umpan balik positif pada setiap peningkatan kemampuan",
-              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
-              "Latih mengekspresikan marah dengan tepat"
-            ],
-            "edukasi": [
               "Diskusikan kekuatan dan keterbatasan dalam berkomunikasi dengan orang lain",
               "Diskusikan perencanaan kegiatan di masa depan",
+              "Berikan umpan balik positif dalam perawatan diri",
+              "Berikan umpan balik positif pada setiap peningkatan kemampuan"
+            ],
+            "edukasi": [
               "Anjurkan berinteraksi dengan orang lain secara bertahap",
               "Anjurkan ikut serta kegiatan sosial dan kemasyarakatan",
               "Anjurkan berbagi pengalaman dengan orang lain",
               "Anjurkan meningkatkan kejujuran diri dan menghormati hak orang lain",
               "Anjurkan penggunaan alat bantu (mis: kacamata dan alat bantu dengar)",
-              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus"
+              "Anjurkan membuat perencanaan kelompok kecil untuk kegiatan khusus",
+              "Latih bermain peran untuk meningkatkan keterampilan komunikasi",
+              "Latih mengekspresikan marah dengan tepat"
             ]
           }
         },
         {
-          "code": "I.01026",
+          "code": "I.05186",
           "name": "Terapi Aktivitas",
           "tindakan": {
             "observasi": [
@@ -434,27 +436,39 @@
               "Fasilitasi aktivitas aktivitas dengan komponen memori implisit dan emosional (mis: kegiatan keagamaan khusus) untuk pasien demensia, jika sesuai",
               "Libatkan dalam permainan kelompok yang tidak kompetitif, terstruktur, dan aktif",
               "Tingkatkan keterlibatan dalam aktivitas rekreasi dan diversifikasi untuk menurunkan kecemasan (mis: vocal group, bola voli, tenis meja, jogging, berenang, tugas sederhana, permainan sederhana, tugas rutin, tugas rumah tangga, perawatan diri, dan teka-teki dan kartu)",
+              "Libatkan keluarga dalam aktivitas, jika perlu",
               "Fasilitasi mengembangkan motivasi dan penguatan diri",
               "Fasilitasi pasien dan keluarga memantau kemajuannya sendiri untuk mencapai tujuan",
               "Jadwalkan aktivitas dalam rutinitas sehari-hari",
-              "Berikan penguatan positif atas partisipasi dalam aktivitas",
-              "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
+              "Berikan penguatan positif atas partisipasi dalam aktivitas"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam aktivitas, jika perlu",
               "Jelaskan metode aktivitas fisik sehari-hari, jika perlu",
               "Ajarkan cara melakukan aktivitas yang dipilih",
-              "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan  Kesehatan",
+              "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan Kesehatan",
               "Anjurkan terlibat dalam aktivitas kelompok atau terapi, jika sesuai",
               "Anjurkan keluarga untuk memberi penguatan positif atas partisipasi dalam aktivitas"
             ],
             "kolaborasi": [
-              "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai"
+              "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai",
+              "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/isolasi-sosial/",
+      "related_factors": [
+        "Keterlambatan perkembangan",
+        "Ketidakmampuan menjalin hubungan yang memuaskan",
+        "Ketidaksesuaian minat dengan tahap perkembangan",
+        "Ketidaksesuaian nilai-nilai dengan norma",
+        "Ketidaksesuaian perilaku sosial dengan norma",
+        "Perubahan penampilan fisik",
+        "Perubahan status mental",
+        "Ketidakadekuatan sumber daya personal (mis: disfungsi berduka, pengendalian diri buruk)"
+      ]
     },
     "D.0122": {
       "code": "D.0122",
@@ -468,7 +482,6 @@
           "Tampak adanya dukungan emosi dan pengertian pada anak atau anggota keluarga"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.13120",
         "name": "Peran menjadi orang tua membaik",
@@ -489,12 +502,14 @@
             ],
             "terapeutik": [
               "Fasilitasi dalam memutus strategi pemecahan masalah yang dihadapi keluarga",
-              "Buat jadwal aktivitas bersama keluarga terkait masalah  Kesehatan yang dihadapi",
-              "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
+              "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
+              "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi"
             ],
             "edukasi": [
-              "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
-              "Jelaskan perkembangan dan perilaku yang normal pada  keluarga"
+              "Jelaskan perkembangan dan perilaku yang normal pada keluarga"
+            ],
+            "kolaborasi": [
+              "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
             ]
           }
         },
@@ -524,7 +539,9 @@
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-menjadi-orang-tua/"
     },
     "D.0123": {
       "code": "D.0123",
@@ -541,7 +558,6 @@
           "Terlihat adanya respek dengan anggota keluarga"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.13123",
         "name": "Proses keluarga membaik",
@@ -565,12 +581,14 @@
               "Hargai privasi keluarga",
               "Fasilitasi kunjungan keluarga",
               "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
             ],
             "edukasi": [
               "Informasikan kondisi pasien secara berkala kepada keluarga",
               "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -587,17 +605,19 @@
               "Pertahankan interaksi yang berkelanjutan dengan anggota keluarga",
               "Motivasi anggota keluarga untuk melakukan aktivitas bersama seperti makan bersama, diskusi bersama keluarga",
               "Fasilitasi anggota keluarga melakukan kunjungan rumah sakit",
-              "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga",
-              "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
+              "Susun jadwal aktivitas perawatan mandiri di rumah untuk mengurangi gangguan rutinitas keluarga"
             ],
             "edukasi": [
               "Jelaskan strategi mengembalikan kehidupan keluarga yang normal kepada anggota keluarga",
-              "Diskusikan dukungan sosial dari sekitar keluarga"
+              "Diskusikan dukungan sosial dari sekitar keluarga",
+              "Latih keluarga manajemen waktu jika perawatan di rumah dibutuhkan"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-proses-keluarga/"
     },
     "D.0124": {
       "code": "D.0124",
@@ -609,17 +629,8 @@
           "Khawatir tentang kelanjutan perawatan klien",
           "Khawatir tentang ketidakmampuan pemberi asuhan"
         ],
-        "objective": []
+        "objective": null
       },
-      "related_factors": [
-        "Beratnya penyakit penerima asuhan",
-        "Kronisnya penyakit penerima asuhan",
-        "Pemberi asuhan kurang mendapatkan waktu istirahat dan rekreasi",
-        "Persaingan komitmen peran pemberi asuhan",
-        "Ketidakadekuatan lingkungan fisik dalam pemberian asuhan",
-        "Keluarga atau pemberi asuhan jauh dari kerabat lain",
-        "Kompleksitas dan jumlah aktivitas pemberi asuhan"
-      ],
       "expected_outcomes": {
         "code": "L.13121",
         "name": "Peran pemberi asuhan membaik",
@@ -677,7 +688,18 @@
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketegangan-peran-pemberi-asuhan/",
+      "related_factors": [
+        "Beratnya penyakit penerima asuhan",
+        "Kronisnya penyakit penerima asuhan",
+        "Pemberi asuhan kurang mendapatkan waktu istirahat dan rekreasi",
+        "Persaingan komitmen peran pemberi asuhan",
+        "Ketidakadekuatan lingkungan fisik dalam pemberian asuhan",
+        "Keluarga atau pemberi asuhan jauh dari kerabat lain",
+        "Kompleksitas dan jumlah aktivitas pemberi asuhan"
+      ]
     },
     "D.0125": {
       "code": "D.0125",
@@ -695,16 +717,6 @@
           "Strategi koping tidak efektif"
         ]
       },
-      "related_factors": [
-        "Harapan peran tidak realistis",
-        "Hambatan fisik",
-        "Harga diri rendah",
-        "Perubahan citra tubuh",
-        "Ketidakadekuatan sistem pendukung (support system)",
-        "Stres",
-        "Perubahan peran",
-        "Faktor ekonomi"
-      ],
       "expected_outcomes": {
         "code": "L.13119",
         "name": "Penampilan peran membaik",
@@ -734,8 +746,7 @@
               "Fasilitasi diskusi perubahan peran anak terhadap bayi baru lahir, jika perlu",
               "Fasilitasi diskusi tentang peran orang tua, jika perlu",
               "Fasilitasi diskusi tentang adaptasi peran saat anak meninggalkan rumah, jika perlu",
-              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik",
-              "Rujuk dalam kelompok untuk mempelajari peran baru"
+              "Fasilitasi diskusi harapan dengan keluarga dan peran timbal balik"
             ],
             "edukasi": [
               "Diskusikan perilaku yang dibutuhkan untuk pengembangan peran",
@@ -743,27 +754,38 @@
               "Diskusikan perubahan peran dalam menerima ketergantungan orang tua",
               "Diskusikan strategi positif untuk mengelola perubahan peran",
               "Ajarkan perilaku baru yang dibutuhkan oleh pasien/orang tua untuk memenuhi peran"
+            ],
+            "kolaborasi": [
+              "Rujuk dalam kelompok untuk mempelajari peran baru"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/penampilan-peran-tidak-efektif/",
+      "related_factors": [
+        "Harapan peran tidak realistis",
+        "Hambatan fisik",
+        "Harga diri rendah",
+        "Perubahan citra tubuh",
+        "Ketidakadekuatan sistem pendukung (support system)",
+        "Stres",
+        "Perubahan peran",
+        "Faktor ekonomi"
+      ]
     },
     "D.0126": {
       "code": "D.0126",
       "name": "Pencapaian Peran Menjadi Orang Tua",
       "definition": "Terjadinya proses interaktif antar anggota keluarga (suami-isteri, anggota keluarga dan bayi) yang ditunjukkan dengan perkembangan bayi yang optimal",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Bounding attachment optimal",
           "Perilaku positif menjadi orang tua",
           "Saling berinteraksi dalam merawat bayi"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.13120",
         "name": "Peran menjadi orang tua membaik",
@@ -784,12 +806,14 @@
             ],
             "terapeutik": [
               "Fasilitasi dalam memutus strategi pemecahan masalah yang dihadapi keluarga",
-              "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi",
-              "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
+              "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
+              "Buat jadwal aktivitas bersama keluarga terkait masalah Kesehatan yang dihadapi"
             ],
             "edukasi": [
-              "Libatkan seluruh anggota keluarga dalam upaya antisipasi masalah Kesehatan, jika memungkinkan",
               "Jelaskan perkembangan dan perilaku yang normal pada keluarga"
+            ],
+            "kolaborasi": [
+              "Kerjasama dengan tenaga Kesehatan terkait lainnya, jika perlu"
             ]
           }
         },
@@ -816,27 +840,14 @@
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/pencapaian-peran-menjadi-orang-tua/"
     },
     "D.0127": {
       "code": "D.0127",
       "name": "Risiko Gangguan Perlekatan",
       "definition": "Berisiko mengalami gangguan interaksi antara orang tua atau orang terdekat dengan bayi/anak yang dapat mempengaruhi proses asah, asih, dan asuh",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kekhawatiran menjalankan peran sebagai orang tua",
-        "Perpisahan antara ibu dan bayi/anak akibat hospitalisasi",
-        "Penghalang fisik (mis: incubator, baby warmer)",
-        "Ketidakmampuan orang tua memenuhi kebutuhan bayi/anak",
-        "Perawatan dalam ruang isolasi",
-        "Prematuritas",
-        "Penyalahgunaan zat",
-        "Konflik hubungan antara orang tua dan anak",
-        "Perilaku bayi tidak terkoordinasi"
-      ],
       "expected_outcomes": {
         "code": "L.13122",
         "name": "Perlekatan meningkat",
@@ -862,13 +873,13 @@
               "Monitor kegiatan menyusui",
               "Identifikasi kemampuan bayi menghisap dan menelan ASI",
               "Identifikasi payudara ibu (mis: bengkak, puting lecet, mastitis, nyeri pada payudara)",
-              "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut  bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
+              "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
             ],
             "terapeutik": [
-              "Hindari memegang kepala bayi"
+              "Hindari memegang kepala bayi",
+              "Diskusikan dengan ibu masalah selama proses menyusui"
             ],
             "edukasi": [
-              "Diskusikan dengan ibu masalah selama proses menyusui",
               "Ajarkan ibu menopang seluruh tubuh bayi",
               "Anjurkan ibu melepas pakaian bagian atas agar bayi dapat menyentuh payudara ibu",
               "Anjurkan bayi yang mendekati kearah payudara ibu dari bagian bawah",
@@ -892,39 +903,37 @@
               "Hargai privasi keluarga",
               "Fasilitasi kunjungan keluarga",
               "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
             ],
             "edukasi": [
               "Informasikan kondisi pasien secara berkala kepada keluarga",
               "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-gangguan-perlekatan/",
+      "risk_factors": [
+        "Kekhawatiran menjalankan peran sebagai orang tua",
+        "Perpisahan antara ibu dan bayi/anak akibat hospitalisasi",
+        "Penghalang fisik (mis: incubator, baby warmer)",
+        "Ketidakmampuan orang tua memenuhi kebutuhan bayi/anak",
+        "Perawatan dalam ruang isolasi",
+        "Prematuritas",
+        "Penyalahgunaan zat",
+        "Konflik hubungan antara orang tua dan anak",
+        "Perilaku bayi tidak terkoordinasi"
+      ]
     },
     "D.0128": {
       "code": "D.0128",
       "name": "Risiko Proses Pengasuhan Tidak Efektif",
       "definition": "Berisiko mengalami proses kehamilan, persalinan, dan setelah melahirkan termasuk perawatan bayi baru lahir yang tidak sesuai dengan konteks norma dan harapan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kekerasan dalam rumah tangga",
-        "Kehamilan tidak diinginkan/direncanakan",
-        "Kurang terpapar informasi tentang proses persalinan/pengasuhan",
-        "Ketidakberdayaan maternal",
-        "Distres psikologis",
-        "Penyalahgunaan obat",
-        "Ketidakadekuatan manajemen ketidaknyamanan selama persalinan",
-        "Akses pelayanan Kesehatan sulit dijangkau",
-        "Kurangnya minat/proaktif dalam proses persalinan",
-        "Ketidaksesuaian kondisi bayi dengan harapan",
-        "Ketidakamanan lingkungan untuk bayi"
-      ],
       "expected_outcomes": {
         "code": "L.13124",
         "name": "Proses pengasuhan membaik",
@@ -949,12 +958,14 @@
               "Hargai privasi keluarga",
               "Fasilitasi kunjungan keluarga",
               "Fasilitasi keluarga melakukan pengambilan keputusan dan pemecahan masalah",
-              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga",
-              "Rujuk untuk terapi  keluarga, jika perlu"
+              "Fasilitasi komunikasi terbuka antara setiap anggota keluarga"
             ],
             "edukasi": [
               "Informasikan kondisi pasien secara berkala kepada keluarga",
               "Anjurkan anggota keluarga mempertahankan keharmonisan keluarga"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -964,15 +975,15 @@
           "tindakan": {
             "observasi": [
               "Monitor kegiatan menyusui",
-              "Identifikasi kemampuan  bayi menghisap dan menelan ASI",
+              "Identifikasi kemampuan bayi menghisap dan menelan ASI",
               "Identifikasi payudara ibu (mis: bengkak, puting lecet, mastitis, nyeri pada payudara)",
               "Monitor perlekatan saat menyusui (mis: areola bagian bawah lebih kecil daripada areola bagian atas, mulut bayi terbuka lebar, bibir bayi berputar keluar dan dagu bayi menempel pada payudara ibu)"
             ],
             "terapeutik": [
-              "Hindari memegang kepala bayi"
+              "Hindari memegang kepala bayi",
+              "Diskusikan dengan ibu masalah selama proses menyusui"
             ],
             "edukasi": [
-              "Diskusikan dengan ibu masalah selama proses menyusui",
               "Ajarkan ibu menopang seluruh tubuh bayi",
               "Anjurkan ibu melepas pakaian bagian atas agar bayi dapat menyentuh payudara ibu",
               "Anjurkan bayi yang mendekati kearah payudara ibu dari bagian bawah",
@@ -983,7 +994,22 @@
           }
         }
       ],
-      "category": "Interaksi Sosial"
+      "category": "Interaksi Sosial",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-proses-pengasuhan-tidak-efektif/",
+      "risk_factors": [
+        "Kekerasan dalam rumah tangga",
+        "Kehamilan tidak diinginkan/direncanakan",
+        "Kurang terpapar informasi tentang proses persalinan/pengasuhan",
+        "Ketidakberdayaan maternal",
+        "Distres psikologis",
+        "Penyalahgunaan obat",
+        "Ketidakadekuatan manajemen ketidaknyamanan selama persalinan",
+        "Akses pelayanan Kesehatan sulit dijangkau",
+        "Kurangnya minat/proaktif dalam proses persalinan",
+        "Ketidaksesuaian kondisi bayi dengan harapan",
+        "Ketidakamanan lingkungan untuk bayi"
+      ]
     }
   }
 }

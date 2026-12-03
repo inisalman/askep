@@ -14,15 +14,6 @@
           "Gelisah"
         ]
       },
-      "related_factors": [
-        "Gejala penyakit",
-        "Kurang pengendalian situasional/lingkungan",
-        "Ketidakadekuatan sumber daya (mis: dukungan finansial, sosial, dan pengetahuan)",
-        "Kurangnya privasi",
-        "Gangguan stimulus lingkungan",
-        "Efek samping terapi (mis: medikasi, radiasi, kemoterapi)",
-        "Gangguan adaptasi kehamilan"
-      ],
       "expected_outcomes": {
         "code": "L.08064",
         "name": "Status kenyamanan meningkat",
@@ -39,13 +30,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -125,20 +116,31 @@
               "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
               "Gunakan pakaian longgar",
               "Gunakan nada suara lembut dengan irama lambat dan berirama",
-              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
               "Jelaskan secara rinci intervensi relaksasi yang dipilih",
               "Anjurkan mengambil posisi nyaman",
               "Anjurkan rileks dan merasakan sensasi relaksasi",
-              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
             ]
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-rasa-nyaman/",
+      "related_factors": [
+        "Gejala penyakit",
+        "Kurang pengendalian situasional/lingkungan",
+        "Ketidakadekuatan sumber daya (mis: dukungan finansial, sosial, dan pengetahuan)",
+        "Kurangnya privasi",
+        "Gangguan stimulus lingkungan",
+        "Efek samping terapi (mis: medikasi, radiasi, kemoterapi)",
+        "Gangguan adaptasi kehamilan"
+      ]
     },
     "D.0075": {
       "code": "D.0075",
@@ -155,14 +157,6 @@
           "Payudara bengkak"
         ]
       },
-      "related_factors": [
-        "Trauma perineum selama persalinan dan kelahiran",
-        "Involusi uterus, proses pengembalian ukuran Rahim ke ukuran semula",
-        "Pembengkakan payudara dimana alveoli mulai terisi ASI",
-        "Kekurangan dukungan dari keluarga dan tenaga Kesehatan",
-        "Ketidaktepatan posisi duduk",
-        "Faktor budaya"
-      ],
       "expected_outcomes": {
         "code": "L.07061",
         "name": "Status kenyamanan pasca partum meningkat",
@@ -182,13 +176,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -224,20 +218,30 @@
               "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
               "Gunakan pakaian longgar",
               "Gunakan nada suara lembut dengan irama lambat dan berirama",
-              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
               "Jelaskan secara rinci intervensi relaksasi yang dipilih",
               "Anjurkan mengambil posisi nyaman",
               "Anjurkan rileks dan merasakan sensasi relaksasi",
-              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
             ]
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketidaknyamanan-pasca-partum/",
+      "related_factors": [
+        "Trauma perineum selama persalinan dan kelahiran",
+        "Involusi uterus, proses pengembalian ukuran Rahim ke ukuran semula",
+        "Pembengkakan payudara dimana alveoli mulai terisi ASI",
+        "Kekurangan dukungan dari keluarga dan tenaga Kesehatan",
+        "Ketidaktepatan posisi duduk",
+        "Faktor budaya"
+      ]
     },
     "D.0076": {
       "code": "D.0076",
@@ -248,31 +252,8 @@
           "Mengeluh mual",
           "Merasa ingin muntah",
           "Tidak berminat makan"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Gangguan biokimiawi (mis: uremia, ketoasidosis diabetic)",
-        "Gangguan pada esofagus",
-        "Distensi lambung",
-        "Iritasi lambung",
-        "Gangguan pankreas",
-        "Peregangan kapsul limpa",
-        "Tumor terlokalisasi (mis: neuroma akustik, tumor otak primer atau sekunder, metastasis tulang di dasar tengkorak)",
-        "Peningkatan tekanan intraabdominal (mis: keganasan intraabdomen)",
-        "Peningkatan tekanan intrakranial",
-        "Peningkatan tekanan intraorbital (mis: glaukoma)",
-        "Mabuk perjalanan",
-        "Kehamilan",
-        "Aroma tidak sedap",
-        "Rasa makanan/minuman yang tidak enak",
-        "Stimulus penglihatan tidak menyenangkan",
-        "Faktor psikologis (mis: kecemasan, ketakutan, stres)",
-        "Efek agen farmakologis",
-        "Efek toksin"
-      ],
       "expected_outcomes": {
         "code": "L.08065",
         "name": "Tingkat nausea menurun",
@@ -343,7 +324,29 @@
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/nausea/",
+      "related_factors": [
+        "Gangguan biokimiawi (mis: uremia, ketoasidosis diabetic)",
+        "Gangguan pada esofagus",
+        "Distensi lambung",
+        "Iritasi lambung",
+        "Gangguan pankreas",
+        "Peregangan kapsul limpa",
+        "Tumor terlokalisasi (mis: neuroma akustik, tumor otak primer atau sekunder, metastasis tulang di dasar tengkorak)",
+        "Peningkatan tekanan intraabdominal (mis: keganasan intraabdomen)",
+        "Peningkatan tekanan intrakranial",
+        "Peningkatan tekanan intraorbital (mis: glaukoma)",
+        "Mabuk perjalanan",
+        "Kehamilan",
+        "Aroma tidak sedap",
+        "Rasa makanan/minuman yang tidak enak",
+        "Stimulus penglihatan tidak menyenangkan",
+        "Faktor psikologis (mis: kecemasan, ketakutan, stres)",
+        "Efek agen farmakologis",
+        "Efek toksin"
+      ]
     },
     "D.0077": {
       "code": "D.0077",
@@ -361,11 +364,6 @@
           "Sulit tidur"
         ]
       },
-      "related_factors": [
-        "Agen pencedera fisiologis (mis: inflamasi, iskemia, neoplasma)",
-        "Agen pencedera kimiawi (mis: terbakar, bahan kimia iritan)",
-        "Agen pencedera fisik (mis: abses, amputasi, terbakar, terpotong, mengangkat berat, prosedur operasi, trauma, Latihan fisik berlebihan)"
-      ],
       "expected_outcomes": {
         "code": "L.08066",
         "name": "Tingkat nyeri menurun",
@@ -386,13 +384,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -418,18 +416,18 @@
           "tindakan": {
             "observasi": [
               "Identifikasi karakteristik nyeri (mis: pencetus, pereda, kualitas, lokasi, intensitas, frekuensi, durasi)",
-              "Identifikasi Riwayat alergi  obat",
+              "Identifikasi Riwayat alergi obat",
               "Identifikasi kesesuaian jenis analgesik (mis: narkotika, non-narkotik, atau NSAID) dengan tingkat keparahan nyeri",
               "Monitor tanda-tanda vital sebelum dan sesudah pemberian analgesik",
               "Monitor efektifitas analgesik"
             ],
             "terapeutik": [
+              "Diskusikan jenis analgesik yang disukai untuk mencapai analgesia optimal, jika perlu",
               "Pertimbangkan penggunaan infus kontinu, atau bolus opioid untuk mempertahankan kadar dalam serum",
               "Tetapkan target efektifitas analgesik untuk mengoptimalkan respons pasien",
               "Dokumentasikan respons terhadap efek analgesik dan efek yang tidak diinginkan"
             ],
             "edukasi": [
-              "Diskusikan jenis analgesik yang disukai untuk mencapai analgesia optimal, jika perlu",
               "Jelaskan efek terapi dan efek samping obat"
             ],
             "kolaborasi": [
@@ -438,7 +436,14 @@
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/nyeri-akut/",
+      "related_factors": [
+        "Agen pencedera fisiologis (mis: inflamasi, iskemia, neoplasma)",
+        "Agen pencedera kimiawi (mis: terbakar, bahan kimia iritan)",
+        "Agen pencedera fisik (mis: abses, amputasi, terbakar, terpotong, mengangkat berat, prosedur operasi, trauma, Latihan fisik berlebihan)"
+      ]
     },
     "D.0078": {
       "code": "D.0078",
@@ -455,21 +460,6 @@
           "Tidak mampu menuntaskan aktivitas"
         ]
       },
-      "related_factors": [
-        "Kondisi muskuloskeletal kronis",
-        "Kerusakan sistem saraf",
-        "Penekanan saraf",
-        "Infiltrasi tumor",
-        "Ketidakseimbangan neurotransmiter, neuromodulator, dan reseptor",
-        "Gangguan imunitas (mis: neuropati terkait HIV, virus varicella-zoster)",
-        "Gangguan fungsi metabolik",
-        "Riwayat posisi kerja statis",
-        "Peningkatan indeks massa tubuh",
-        "Kondisi pasca trauma",
-        "Tekanan emosional",
-        "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
-        "Riwayat penyalahgunaan obat/zat"
-      ],
       "expected_outcomes": {
         "code": "L.08066",
         "name": "Tingkat nyeri menurun",
@@ -489,13 +479,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -531,10 +521,10 @@
               "Berikan pemijatan",
               "Berikan terapi akupresur",
               "Berikan terapi hipnosis",
-              "Dukung keluarga dan pengasuh terlibat dalam terapi/pengobatan"
+              "Dukung keluarga dan pengasuh terlibat dalam terapi/pengobatan",
+              "Diskusikan mengenai situasi dan pilihan terapi/pengobatan yang diinginkan"
             ],
             "edukasi": [
-              "Diskusikan mengenai situasi dan pilihan terapi/pengobatan yang diinginkan",
               "Jelaskan mengenai kondisi dan pilihan terapi/pengobatan",
               "Ajarkan terapi relaksasi",
               "Ajarkan Latihan pernapasan",
@@ -561,20 +551,37 @@
               "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
               "Gunakan pakaian longgar",
               "Gunakan nada suara lembut dengan irama lambat dan berirama",
-              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
               "Jelaskan secara rinci intervensi relaksasi yang dipilih",
               "Anjurkan mengambil posisi nyaman",
               "Anjurkan rileks dan merasakan sensasi relaksasi",
-              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
             ]
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/nyeri-kronis/",
+      "related_factors": [
+        "Kondisi muskuloskeletal kronis",
+        "Kerusakan sistem saraf",
+        "Penekanan saraf",
+        "Infiltrasi tumor",
+        "Ketidakseimbangan neurotransmiter, neuromodulator, dan reseptor",
+        "Gangguan imunitas (mis: neuropati terkait HIV, virus varicella-zoster)",
+        "Gangguan fungsi metabolik",
+        "Riwayat posisi kerja statis",
+        "Peningkatan indeks massa tubuh",
+        "Kondisi pasca trauma",
+        "Tekanan emosional",
+        "Riwayat penganiayaan (mis: fisik, psikologis, seksual)",
+        "Riwayat penyalahgunaan obat/zat"
+      ]
     },
     "D.0079": {
       "code": "D.0079",
@@ -591,10 +598,6 @@
           "Uterus teraba membulat"
         ]
       },
-      "related_factors": [
-        "Dilatasi serviks",
-        "Pengeluaran janin"
-      ],
       "expected_outcomes": {
         "code": "L.08066",
         "name": "Tingkat nyeri menurun",
@@ -614,13 +617,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -700,20 +703,26 @@
               "Berikan informasi tertulis tentang persiapan dan prosedur teknik relaksasi",
               "Gunakan pakaian longgar",
               "Gunakan nada suara lembut dengan irama lambat dan berirama",
-              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai",
-              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
+              "Gunakan relaksasi sebagai strategi penunjang dengan analgetik atau Tindakan medis lain, jika sesuai"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, Batasan, dan jenis relaksasi yang tersedia (mis: musik, meditasi, napas dalam, relaksasi otot progresif)",
               "Jelaskan secara rinci intervensi relaksasi yang dipilih",
               "Anjurkan mengambil posisi nyaman",
               "Anjurkan rileks dan merasakan sensasi relaksasi",
-              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih"
+              "Anjurkan sering mengulangi atau melatih Teknik yang dipilih",
+              "Demonstrasikan dan latih Teknik relaksasi (mis: napas dalam, peregangan, atau imajinasi terbimbing)"
             ]
           }
         }
       ],
-      "category": "Nyeri dan Kenyamanan"
+      "category": "Nyeri dan Kenyamanan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/nyeri-melahirkan/",
+      "related_factors": [
+        "Dilatasi serviks",
+        "Pengeluaran janin"
+      ]
     }
   }
 }

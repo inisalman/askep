@@ -7,7 +7,9 @@
       "name": "Gangguan Sirkulasi Spontan",
       "definition": "Diagnosis gangguan sirkulasi spontan adalah ketidakmampuan untuk mempertahankan sirkulasi yang adekuat untuk menunjang kehidupan.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Tidak berespon (unrespon)"
+        ],
         "objective": [
           "Frekuensi nadi < 50 kali/menit atau > 150 kali/menit",
           "Tekanan darah sistolik < 60 mmHg atau > 200 mmHg",
@@ -15,11 +17,6 @@
           "Kesadaran menurun atau tidak sadar"
         ]
       },
-      "related_factors": [
-        "Abnormalitas kelistrikan jantung",
-        "Abnormalitas struktur jantung",
-        "Penurunan fungsi ventrikel"
-      ],
       "expected_outcomes": {
         "code": "L.02015",
         "name": "Sirkulasi spontan meningkat",
@@ -113,14 +110,28 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-sirkulasi-spontan/",
+      "related_factors": [
+        "Abnormalitas kelistrikan jantung",
+        "Abnormalitas struktur jantung",
+        "Penurunan fungsi ventrikel"
+      ]
     },
     "D.0008": {
       "code": "D.0008",
       "name": "Penurunan Curah Jantung",
       "definition": "ketidakmampuan jantung memompa darah untuk memenuhi kebutuhan metabolisme tubuh",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Palpitasi (dada terasa berdebar kencang)",
+          "Lelah",
+          "Dispnea (sesak napas)",
+          "Paroxysmal nocturnal dyspnea (PND)",
+          "Ortopnea",
+          "Batuk"
+        ],
         "objective": [
           "Bradikardia/takikardia",
           "Gambaran EKG Aritmia atau gangguan konduksi",
@@ -133,19 +144,55 @@
           "Capillary refill time (CRT) > 3 detik",
           "Oliguria",
           "Warna kulit pucat dan/atau sianosis",
-          "Paroxysmal nocturnal dyspnea (PND)",
-          "Ortopnea",
-          "Batuk",
           "Terdengar suara jantung S3 dan/atau S4",
           "Ejection fraction (EF) menurun"
-        ]
+        ],
+        "groups": {
+          "Perubahan Irama Jantung": {
+            "subjective": [
+              "Palpitasi (dada terasa berdebar kencang)"
+            ],
+            "objective": [
+              "Bradikardia/takikardia",
+              "Gambaran EKG Aritmia atau gangguan konduksi"
+            ]
+          },
+          "Perubahan Preload": {
+            "subjective": [
+              "Lelah"
+            ],
+            "objective": [
+              "Edema",
+              "Distensi vena jugularis",
+              "Central venous pressure (CVP) meningkat/menurun",
+              "Hepatomegali"
+            ]
+          },
+          "Perubahan Afterload": {
+            "subjective": [
+              "Dispnea (sesak napas)"
+            ],
+            "objective": [
+              "Tekanan darah meningkat/menurun",
+              "Nadi perifer teraba lemah",
+              "Capillary refill time (CRT) > 3 detik",
+              "Oliguria",
+              "Warna kulit pucat dan/atau sianosis"
+            ]
+          },
+          "Penurunan Kontraktilitas": {
+            "subjective": [
+              "Paroxysmal nocturnal dyspnea (PND)",
+              "Ortopnea",
+              "Batuk"
+            ],
+            "objective": [
+              "Terdengar suara jantung S3 dan/atau S4",
+              "Ejection fraction (EF) menurun"
+            ]
+          }
+        }
       },
-      "related_factors": [
-        "Perubahan irama jantung",
-        "Perubahan preload",
-        "Perubahan afterload",
-        "Perubahan kontraktilitas"
-      ],
       "expected_outcomes": {
         "code": "L.02008",
         "name": "Curah jantung meningkat",
@@ -198,8 +245,7 @@
               "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
               "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
               "Berikan dukungan emosional dan spiritual",
-              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-              "Rujuk ke program rehabilitasi jantung"
+              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
             ],
             "edukasi": [
               "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -209,7 +255,8 @@
               "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
             ],
             "kolaborasi": [
-              "Kolaborasi pemberian antiaritmia, jika perlu"
+              "Kolaborasi pemberian antiaritmia, jika perlu",
+              "Rujuk ke program rehabilitasi jantung"
             ]
           }
         },
@@ -253,14 +300,22 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/penurunan-curah-jantung/",
+      "related_factors": [
+        "Perubahan irama jantung",
+        "Perubahan preload",
+        "Perubahan afterload",
+        "Perubahan kontraktilitas"
+      ]
     },
     "D.0009": {
       "code": "D.0009",
       "name": "Perfusi Perifer Tidak Efektif",
       "definition": "Perfusi perifer tidak efektif adalah penurunan sirkulasi darah pada level kapiler yang dapat mengganggu metabolisme tubuh.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Pengisian kapiler (cappilary refill) >3 detik",
           "Nadi perifer menurun atau tidak teraba",
@@ -269,16 +324,6 @@
           "Turgor kulit menurun"
         ]
       },
-      "related_factors": [
-        "Hiperglikemia",
-        "Penurunan konsentrasi hemoglobin",
-        "Peningkatan tekanan darah",
-        "Kekurangan volume cairan",
-        "Penurunan aliran arteri dan/atau vena",
-        "Kurang terpapar informasi tentang faktor pemberat (mis. merokok, gaya hidup monoton, trauma, obesitas, asupan garam, imobilitas)",
-        "Kurang terpapar informasi tentang proses penyakit (mis. diabetes melitus, hiperlipidemia)",
-        "Kurang aktivitas fisik"
-      ],
       "expected_outcomes": {
         "code": "L.02011",
         "name": "Perfusi perifer meningkat",
@@ -351,29 +396,24 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/perfusi-perifer-tidak-efektif/",
+      "related_factors": [
+        "Hiperglikemia",
+        "Penurunan konsentrasi hemoglobin",
+        "Peningkatan tekanan darah",
+        "Kekurangan volume cairan",
+        "Penurunan aliran arteri dan/atau vena",
+        "Kurang terpapar informasi tentang faktor pemberat (mis. merokok, gaya hidup monoton, trauma, obesitas, asupan garam, imobilitas)",
+        "Kurang terpapar informasi tentang proses penyakit (mis. diabetes melitus, hiperlipidemia)",
+        "Kurang aktivitas fisik"
+      ]
     },
     "D.0010": {
       "code": "D.0010",
       "name": "Risiko Gangguan Sirkulasi Spontan",
       "definition": "Risiko gangguan sirkulasi spontan didefinisikan sebagai risiko mengalami ketidakmampuan untuk mempertahankan sirkulasi yang adekuat",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kekurangan volume cairan",
-        "Hipoksia",
-        "Hipotermia",
-        "Hipokalemia/Hiperkalemia",
-        "Hipoglikemia / Hiperglikemia",
-        "Asidosis",
-        "Toksin (mis. keracunan, overdosis obat)",
-        "Tamponade Jantung",
-        "Tension Pneumothorax",
-        "Trombosis Jantung",
-        "Trombosis Paru (Emboli Paru)"
-      ],
       "expected_outcomes": {
         "code": "L.02015",
         "name": "Sirkulasi spontan meningkat",
@@ -423,7 +463,7 @@
               "Kolaborasi pemberian antianginal (mis: nitrogliserin, beta blocker, calcium channel blocker)",
               "Kolaborasi pemberian morfin, jika perlu",
               "Kolaborasi pemberian inotropic, jika perlu",
-              "Kolaborasi pemberian  obat untuk mencegah manuver Valsava (mis: pelunak tinja, antiemetik)",
+              "Kolaborasi pemberian obat untuk mencegah manuver Valsava (mis: pelunak tinja, antiemetik)",
               "Kolaborasi pencegahan trombus dengan antikoagulan, jika perlu",
               "Kolaborasi pemeriksaan x-ray dada, jika perlu"
             ]
@@ -456,23 +496,27 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-gangguan-sirkulasi-spontan/",
+      "risk_factors": [
+        "Kekurangan volume cairan",
+        "Hipoksia",
+        "Hipotermia",
+        "Hipokalemia/Hiperkalemia",
+        "Hipoglikemia / Hiperglikemia",
+        "Asidosis",
+        "Toksin (mis. keracunan, overdosis obat)",
+        "Tamponade Jantung",
+        "Tension Pneumothorax",
+        "Trombosis Jantung",
+        "Trombosis Paru (Emboli Paru)"
+      ]
     },
     "D.0011": {
       "code": "D.0011",
       "name": "Risiko Penurunan Curah Jantung",
       "definition": "Risiko mengalami pemompaan jantung yang tidak adekuat untuk memenuhi kebutuhan metabolisme tubuh",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Perubahan afterload",
-        "Perubahan frekuensi jantung",
-        "Perubahan irama jantung",
-        "Perubahan kontraktilitas",
-        "Perubahan preload"
-      ],
       "expected_outcomes": {
         "code": "L.02008",
         "name": "Curah jantung meningkat",
@@ -525,8 +569,7 @@
               "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
               "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
               "Berikan dukungan emosional dan spiritual",
-              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-              "Rujuk ke program rehabilitasi jantung"
+              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
             ],
             "edukasi": [
               "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -536,7 +579,8 @@
               "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
             ],
             "kolaborasi": [
-              "Kolaborasi pemberian antiaritmia, jika perlu"
+              "Kolaborasi pemberian antiaritmia, jika perlu",
+              "Rujuk ke program rehabilitasi jantung"
             ]
           }
         },
@@ -580,29 +624,21 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-penurunan-curah-jantung/",
+      "risk_factors": [
+        "Perubahan afterload",
+        "Perubahan frekuensi jantung",
+        "Perubahan irama jantung",
+        "Perubahan kontraktilitas",
+        "Perubahan preload"
+      ]
     },
     "D.0012": {
       "code": "D.0012",
       "name": "Risiko Perdarahan",
       "definition": "Risiko perdarahan adalah diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami kehilangan darah baik internal maupun eksternal",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Aneurisma",
-        "Gangguan gastrointestinal (misalnya ulkus lambung, polip, varises)",
-        "Gangguan fungsi hati (misalnya sirosis hepatis)",
-        "Komplikasi kehamilan (misalnya ketuban pecah sebelum waktunya)",
-        "Komplikasi pasca partum (misalnya atoni uterus, retensi plasenta)",
-        "Gangguan koagulasi (misalnya trombositopenia)",
-        "Efek agen farmakologis",
-        "Tindakan pembedahan",
-        "Trauma",
-        "Kurang terpapar informasi tentang pencegahan perdarahan",
-        "Proses keganasan"
-      ],
       "expected_outcomes": {
         "code": "L.02017",
         "name": "Tingkat perdarahan menurun",
@@ -649,34 +685,27 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perdarahan/",
+      "risk_factors": [
+        "Aneurisma",
+        "Gangguan gastrointestinal (misalnya ulkus lambung, polip, varises)",
+        "Gangguan fungsi hati (misalnya sirosis hepatis)",
+        "Komplikasi kehamilan (misalnya ketuban pecah sebelum waktunya)",
+        "Komplikasi pasca partum (misalnya atoni uterus, retensi plasenta)",
+        "Gangguan koagulasi (misalnya trombositopenia)",
+        "Efek agen farmakologis",
+        "Tindakan pembedahan",
+        "Trauma",
+        "Kurang terpapar informasi tentang pencegahan perdarahan",
+        "Proses keganasan"
+      ]
     },
     "D.0013": {
       "code": "D.0013",
       "name": "Risiko Perfusi Gastrointestinal Tidak Efektif",
       "definition": "Risiko perfusi gastrointestinal tidak efektif adalah didefinisikan sebagai berisiko mengalami penurunan sirkulasi gastrointestinal.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Varises gastroesofagus",
-        "Aneurisma aorta abdomen",
-        "Diabetes melitus",
-        "Sirosis hepatis",
-        "Perdarahan gastrointestinal akut",
-        "Gagal jantung kongestif",
-        "Koagulasi intravaskuler diseminata",
-        "Ulkus duodenum atau ulkus lambung",
-        "Kolitis iskemik",
-        "Pankreatitis iskemik",
-        "Ginjal polikistik",
-        "Stenosis arteri ginjal",
-        "Gagal ginjal",
-        "Sindroma kompartemen abdomen",
-        "Trauma abdomen",
-        "Anemia"
-      ],
       "expected_outcomes": {
         "code": "L.02010",
         "name": "Perfusi gastrointestinal meningkat",
@@ -735,42 +764,44 @@
               "Sepakati lama waktu pemberian konseling",
               "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
               "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan  gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-              "Rujuk pada ahli gizi, jika perlu"
+              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
             ],
             "edukasi": [
               "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
               "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+            ],
+            "kolaborasi": [
+              "Rujuk pada ahli gizi, jika perlu"
             ]
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perfusi-gastrointestinal-tidak-efektif/",
+      "risk_factors": [
+        "Varises gastroesofagus",
+        "Aneurisma aorta abdomen",
+        "Diabetes melitus",
+        "Sirosis hepatis",
+        "Perdarahan gastrointestinal akut",
+        "Gagal jantung kongestif",
+        "Koagulasi intravaskuler diseminata",
+        "Ulkus duodenum atau ulkus lambung",
+        "Kolitis iskemik",
+        "Pankreatitis iskemik",
+        "Ginjal polikistik",
+        "Stenosis arteri ginjal",
+        "Gagal ginjal",
+        "Sindroma kompartemen abdomen",
+        "Trauma abdomen",
+        "Anemia"
+      ]
     },
     "D.0014": {
       "code": "D.0014",
       "name": "Risiko Perfusi Miokard Tidak Efektif",
       "definition": "Berisiko mengalami penurunan sirkulasi arteri koroner yang dapat mengganggu metabolisme miokard",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Hipertensi",
-        "Hiperlipidemia",
-        "Hiperglikemia",
-        "Hipoksemia",
-        "Hipoksia",
-        "Kekurangan volume cairan",
-        "Pembedahan jantung",
-        "Penyalahgunaan zat",
-        "Spasme arteri koroner",
-        "Peningkatan protein C-reaktif",
-        "Tamponade jantung",
-        "Efek agen farmakologis",
-        "Riwayat penyakit kardiovaskuler pada keluarga",
-        "Kurang terpapar informasi tentang faktor risiko yang dapat diubah (misalnya merokok, gaya hidup kurang gerak, obesitas)"
-      ],
       "expected_outcomes": {
         "code": "L.02011",
         "name": "Perfusi miokard meningkat",
@@ -795,8 +826,7 @@
               "Monitor keluhan nyeri dada (intensitas, lokasi, faktor pencetus, dan faktor Pereda)",
               "Monitor respon hemodinamik akibat aritmia",
               "Monitor saturasi oksigen",
-              "Monitor kadar elektrolit",
-              "Periksa interval QT sebelum dan sesudah pemberian obat yang dapat memperpanjang interval QT"
+              "Monitor kadar elektrolit"
             ],
             "terapeutik": [
               "Berikan lingkungan yang tenang",
@@ -804,6 +834,7 @@
               "Pasang akses intravena",
               "Pasang monitor jantung",
               "Rekam EKG 12 sadapan",
+              "Periksa interval QT sebelum dan sesudah pemberian obat yang dapat memperpanjang interval QT",
               "Lakukan maneuver valsava",
               "Lakukan masase karotis unilateral",
               "Berikan oksigen, sesuai indikasi",
@@ -908,8 +939,7 @@
               "Fasilitasi pasien dan keluarga untuk modifikasi gaya hidup sehat",
               "Berikan terapi relaksasi untuk mengurangi stress, jika perlu",
               "Berikan dukungan emosional dan spiritual",
-              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%",
-              "Rujuk ke program rehabilitasi jantung"
+              "Berikan oksigen untuk mempertahankan saturasi oksigen > 94%"
             ],
             "edukasi": [
               "Anjurkan beraktivitas fisik sesuai toleransi",
@@ -919,30 +949,36 @@
               "Ajarkan pasien dan keluarga mengukur intake dan output cairan harian"
             ],
             "kolaborasi": [
-              "Kolaborasi pemberian antiaritmia, jika perlu"
+              "Kolaborasi pemberian antiaritmia, jika perlu",
+              "Rujuk ke program rehabilitasi jantung"
             ]
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perfusi-miokard-tidak-efektif/",
+      "risk_factors": [
+        "Hipertensi",
+        "Hiperlipidemia",
+        "Hiperglikemia",
+        "Hipoksemia",
+        "Hipoksia",
+        "Kekurangan volume cairan",
+        "Pembedahan jantung",
+        "Penyalahgunaan zat",
+        "Spasme arteri koroner",
+        "Peningkatan protein C-reaktif",
+        "Tamponade jantung",
+        "Efek agen farmakologis",
+        "Riwayat penyakit kardiovaskuler pada keluarga",
+        "Kurang terpapar informasi tentang faktor risiko yang dapat diubah (misalnya merokok, gaya hidup kurang gerak, obesitas)"
+      ]
     },
     "D.0015": {
       "code": "D.0015",
       "name": "Risiko Perfusi Perifer Tidak Efektif",
       "definition": "Berisiko mengalami penurunan sirkulasi darah pada level kapiler yang dapat mengganggu metabolisme tubuh",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Hiperglikemia",
-        "Gaya hidup kurang gerak",
-        "Hipertensi",
-        "Merokok",
-        "Prosedur endovaskuler",
-        "Trauma",
-        "Kurang terpapat informasi tentang faktor pemberat (misalnya merokok, gaya hidup kurang gerak, obesitas, imobilitas)"
-      ],
       "expected_outcomes": {
         "code": "L.02011",
         "name": "Perfusi perifer meningkat",
@@ -1019,38 +1055,23 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perfusi-perifer-tidak-efektif/",
+      "risk_factors": [
+        "Hiperglikemia",
+        "Gaya hidup kurang gerak",
+        "Hipertensi",
+        "Merokok",
+        "Prosedur endovaskuler",
+        "Trauma",
+        "Kurang terpapat informasi tentang faktor pemberat (misalnya merokok, gaya hidup kurang gerak, obesitas, imobilitas)"
+      ]
     },
     "D.0016": {
       "code": "D.0016",
       "name": "Risiko Perfusi Renal Tidak Efektif",
       "definition": "Risiko perfusi renal tidak efektif didefinisikan sebagai berisiko mengalami penurunan sirkulasi darah ke ginjal.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kekurangan volume cairan",
-        "Embolisme vaskuler",
-        "Vaskulitis",
-        "Hipertensi",
-        "Disfungsi ginjal",
-        "Hiperglikemia",
-        "Keganasan",
-        "Pembedahan jantung",
-        "Bypass kardiopulmonal",
-        "Hipoksemia",
-        "Hipoksia",
-        "Asidosis metabolik",
-        "Trauma",
-        "Sindrom kompartemen abdomen",
-        "Luka bakar",
-        "Sepsis",
-        "Sindrom respon inflamasi sistemik",
-        "Lanjut usia",
-        "Merokok",
-        "Penyalahgunaan zat"
-      ],
       "expected_outcomes": {
         "code": "L.02012",
         "name": "Perfusi renal meningkat",
@@ -1129,43 +1150,36 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perfusi-renal-tidak-efektif/",
+      "risk_factors": [
+        "Kekurangan volume cairan",
+        "Embolisme vaskuler",
+        "Vaskulitis",
+        "Hipertensi",
+        "Disfungsi ginjal",
+        "Hiperglikemia",
+        "Keganasan",
+        "Pembedahan jantung",
+        "Bypass kardiopulmonal",
+        "Hipoksemia",
+        "Hipoksia",
+        "Asidosis metabolik",
+        "Trauma",
+        "Sindrom kompartemen abdomen",
+        "Luka bakar",
+        "Sepsis",
+        "Sindrom respon inflamasi sistemik",
+        "Lanjut usia",
+        "Merokok",
+        "Penyalahgunaan zat"
+      ]
     },
     "D.0017": {
       "code": "D.0017",
       "name": "Risiko Perfusi Serebral Tidak Efektif",
       "definition": "Risiko perfusi serebral tidak efektif didefinisikan sebagai berisiko mengalami penurunan sirkulasi darah ke otak.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Keabnormalan masa protrombin dan/atau masa protrombin parsial",
-        "Penurunan kinerja ventrikel kiri",
-        "Aterosklerosis aorta",
-        "Diseksi arteri",
-        "Fibrilasi atrium",
-        "Tumor otak",
-        "Stenosis karotis",
-        "Miksoma atrium",
-        "Aneurisma serebri",
-        "Koagulopati (misalnya anemia sel sabit)",
-        "Dilatasi kardiomiopati",
-        "Koagulasi intravaskuler diseminata",
-        "Embolisme",
-        "Cidera kepala",
-        "Hiperkolesteronemia",
-        "Hipertensi",
-        "Endokarditis infektif",
-        "Katup prostetik mekanis",
-        "Stenosis mitral",
-        "Neoplasma otak",
-        "Infark miokard akut",
-        "Sindrom sick sinus",
-        "Penyalahgunaan zat",
-        "Terapi trombolitik",
-        "Penyalahgunaan zat"
-      ],
       "expected_outcomes": {
         "code": "L.02014",
         "name": "Perfusi serebral meningkat",
@@ -1245,7 +1259,36 @@
           }
         }
       ],
-      "category": "Sirkulasi"
+      "category": "Sirkulasi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perfusi-serebral-tidak-efektif/",
+      "risk_factors": [
+        "Keabnormalan masa protrombin dan/atau masa protrombin parsial",
+        "Penurunan kinerja ventrikel kiri",
+        "Aterosklerosis aorta",
+        "Diseksi arteri",
+        "Fibrilasi atrium",
+        "Tumor otak",
+        "Stenosis karotis",
+        "Miksoma atrium",
+        "Aneurisma serebri",
+        "Koagulopati (misalnya anemia sel sabit)",
+        "Dilatasi kardiomiopati",
+        "Koagulasi intravaskuler diseminata",
+        "Embolisme",
+        "Cidera kepala",
+        "Hiperkolesteronemia",
+        "Hipertensi",
+        "Endokarditis infektif",
+        "Katup prostetik mekanis",
+        "Stenosis mitral",
+        "Neoplasma otak",
+        "Infark miokard akut",
+        "Sindrom sick sinus",
+        "Penyalahgunaan zat",
+        "Terapi trombolitik",
+        "Penyalahgunaan zat"
+      ]
     }
   }
 }

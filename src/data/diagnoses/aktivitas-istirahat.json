@@ -7,9 +7,6 @@
       "name": "Disorganisasi Perilaku Bayi",
       "definition": "Disintegrasi respon fisiologis dan neurobehaviour bayi terhadap lingkungan",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Hiperekstensi ekstremitas",
           "Jari-jari meregang atau tangan menggenggam",
@@ -17,19 +14,6 @@
           "Gerakan tidak terkoordinasi"
         ]
       },
-      "related_factors": [
-        "Keterbatasan lingkungan fisik",
-        "Ketidaktepatan sensori",
-        "Kelebihan stimulasi sensorik",
-        "Imaturitas sistem sensoris",
-        "Prematuritas",
-        "Prosedur invasif",
-        "Malnutrisi",
-        "Gangguan motorik",
-        "Kelainan kongenital",
-        "Kelainan genetik",
-        "Terpatar teratogenik"
-      ],
       "expected_outcomes": {
         "code": "L.05043",
         "name": "Organisasi perilaku bayi meningkat",
@@ -50,7 +34,7 @@
             ],
             "terapeutik": [
               "Mandikan bayi dengan suhu ruangan 21 – 24°C",
-              "Mandikan  bayi dalam waktu 5 – 10 menit dan 2 kali dalam sehari",
+              "Mandikan bayi dalam waktu 5 – 10 menit dan 2 kali dalam sehari",
               "Rawat tali pusat secara terbuka (tali pusat tidak dibungkus apapun)",
               "Bersihkan pangkal tali pusat dengan lidi kapas yang telah diberi air matang",
               "Kenakan popok bayi di bawah umbilicus jika tali pusat belum terlepas",
@@ -66,12 +50,27 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/disorganisasi-perilaku-bayi/",
+      "related_factors": [
+        "Keterbatasan lingkungan fisik",
+        "Ketidaktepatan sensori",
+        "Kelebihan stimulasi sensorik",
+        "Imaturitas sistem sensoris",
+        "Prematuritas",
+        "Prosedur invasif",
+        "Malnutrisi",
+        "Gangguan motorik",
+        "Kelainan kongenital",
+        "Kelainan genetik",
+        "Terpatar teratogenik"
+      ]
     },
     "D.0054": {
       "code": "D.0054",
       "name": "Gangguan Mobilitas Fisik",
-      "definition": "Keterbatasan dalam melakukan pergerakan fisik secara mandiri",
+      "definition": "Keterbatasan untuk menggerakkan satu atau beberapa ekstremitas secara mandiri.",
       "signs_and_symptoms": {
         "subjective": [
           "Mengeluh sulit menggerakkan ekstremitas"
@@ -81,29 +80,6 @@
           "Rentang gerak (ROM) menurun"
         ]
       },
-      "related_factors": [
-        "Kerusakan integritas struktur tulang",
-        "Perubahan metabolisme",
-        "Ketidakbugaran fisik",
-        "Penurunan kendali otot",
-        "Penurunan massa otot",
-        "Penurunan kekuatan otot",
-        "Keterlambatan perkembangan",
-        "Kekakuan sendi",
-        "Kontraktur",
-        "Malnutrisi",
-        "Gangguan musculoskeletal",
-        "Gangguan neuromuscular",
-        "Indeks masa tubuh diatas persentil ke-75 sesuai usia",
-        "Efek agen farmakologis",
-        "Program pembatasan gerak",
-        "Nyeri",
-        "Kurang terpapar informasi tentang aktivitas fisik",
-        "Kecemasan",
-        "Gangguan kognitif",
-        "Keengganan melakukan pergerakan",
-        "Gangguan sensori-persepsi"
-      ],
       "expected_outcomes": {
         "code": "L.05042",
         "name": "Mobilitas fisik meningkat",
@@ -126,10 +102,10 @@
             ],
             "terapeutik": [
               "Fasilitasi aktivitas ambulasi dengan alat bantu (mis: tongkat, kruk)",
-              "Fasilitasi melakukan mobilisasi  fisik, jika perlu"
+              "Fasilitasi melakukan mobilisasi fisik, jika perlu",
+              "Libatkan keluarga untuk membantu pasien dalam meningkatkan ambulasi"
             ],
             "edukasi": [
-              "Libatkan keluarga untuk membantu pasien dalam meningkatkan ambulasi",
               "Jelaskan tujuan dan prosedur ambulasi",
               "Anjurkan melakukan ambulasi dini",
               "Ajarkan ambulasi sederhana yang harus dilakukan (mis: berjalan dari tempat tidur ke kursi roda, berjalan dari tempat tidur ke kamar mandi, berjalan sesuai toleransi)"
@@ -148,10 +124,10 @@
             ],
             "terapeutik": [
               "Fasilitasi aktivitas mobilisasi dengan alat bantu (mis: pagar tempat tidur)",
-              "Fasilitasi melakukan pergerakan, jika perlu"
+              "Fasilitasi melakukan pergerakan, jika perlu",
+              "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan"
             ],
             "edukasi": [
-              "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan",
               "Jelaskan tujuan dan prosedur mobilisasi",
               "Anjurkan melakukan mobilisasi dini",
               "Ajarkan mobilisasi sederhana yang harus dilakukan (mis: duduk di tempat tidur, duduk di sisi tempat tidur, pindah dari tempat tidur ke kursi)"
@@ -159,12 +135,37 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-mobilitas-fisik/",
+      "related_factors": [
+        "Kerusakan integritas struktur tulang",
+        "Perubahan metabolisme",
+        "Ketidakbugaran fisik",
+        "Penurunan kendali otot",
+        "Penurunan massa otot",
+        "Penurunan kekuatan otot",
+        "Keterlambatan perkembangan",
+        "Kekakuan sendi",
+        "Kontraktur",
+        "Malnutrisi",
+        "Gangguan musculoskeletal",
+        "Gangguan neuromuscular",
+        "Indeks masa tubuh diatas persentil ke-75 sesuai usia",
+        "Efek agen farmakologis",
+        "Program pembatasan gerak",
+        "Nyeri",
+        "Kurang terpapar informasi tentang aktivitas fisik",
+        "Kecemasan",
+        "Gangguan kognitif",
+        "Keengganan melakukan pergerakan",
+        "Gangguan sensori-persepsi"
+      ]
     },
     "D.0055": {
       "code": "D.0055",
       "name": "Gangguan Pola Tidur",
-      "definition": "Gangguan pada pola tidur yang menyebabkan ketidaknyamanan",
+      "definition": "Kualitas dan jumlah waktu tidur terganggu akibat faktor dari luar individu.",
       "signs_and_symptoms": {
         "subjective": [
           "Mengeluh sulit tidur",
@@ -172,19 +173,8 @@
           "Mengeluh tidak puas tidur",
           "Mengeluh pola tidur berubah",
           "Mengeluh istirahat tidak cukup"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Hambatan lingkungan (mis: kelembaban lingkungan sekitar, suhu lingkungan, pencahayaan, kebisingan, bau tidak sedap, jadwal pemantauan/pemeriksaan/Tindakan)",
-        "Kurang control tidur",
-        "Kurang privasi",
-        "Restraint fisik",
-        "Ketiadaan teman tidur",
-        "Tidak familiar dengan peralatan tidur"
-      ],
       "expected_outcomes": {
         "code": "",
         "name": "",
@@ -228,7 +218,7 @@
             ],
             "terapeutik": [
               "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-              "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+              "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
             ],
             "edukasi": [
@@ -241,7 +231,17 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-pola-tidur/",
+      "related_factors": [
+        "Hambatan lingkungan (mis: kelembaban lingkungan sekitar, suhu lingkungan, pencahayaan, kebisingan, bau tidak sedap, jadwal pemantauan/pemeriksaan/Tindakan)",
+        "Kurang control tidur",
+        "Kurang privasi",
+        "Restraint fisik",
+        "Ketiadaan teman tidur",
+        "Tidak familiar dengan peralatan tidur"
+      ]
     },
     "D.0056": {
       "code": "D.0056",
@@ -255,13 +255,6 @@
           "Frekuensi jantung meningkat > 20% dari kondisi istirahat"
         ]
       },
-      "related_factors": [
-        "Ketidakseimbangan antara suplai dan kebutuhan oksigen",
-        "Tirah baring",
-        "Kelemahan",
-        "Imobilitas",
-        "Gaya hidup monoton"
-      ],
       "expected_outcomes": {
         "code": "L.05047",
         "name": "Toleransi aktivitas meningkat",
@@ -301,7 +294,7 @@
           }
         },
         {
-          "code": "I.01026",
+          "code": "I.05186",
           "name": "Terapi Aktivitas",
           "tindakan": {
             "observasi": [
@@ -321,21 +314,20 @@
               "Fasilitasi transportasi untuk menghadiri aktivitas, jika sesuai",
               "Fasilitasi pasien dan keluarga dalam menyesuaikan lingkungan untuk mengakomodasi aktivitas yang dipilih",
               "Fasilitasi aktivitas rutin (mis: ambulasi, mobilisasi, dan perawatan diri), sesuai kebutuhan",
-              "Fasilitasi aktivitas pengganti saat mengalami keterbatasan waktu,  energi, atau gerak",
+              "Fasilitasi aktivitas pengganti saat mengalami keterbatasan waktu, energi, atau gerak",
               "Fasilitasi aktivitas motorik kasar untuk pasien hiperaktif",
               "Tingkatkan aktivitas fisik untuk memelihara berat badan, jika sesuai",
               "Fasilitasi aktivitas motorik untuk merelaksasi otot",
               "Fasilitasi aktivitas aktivitas dengan komponen memori implisit dan emosional (mis: kegiatan keagamaan khusus) untuk pasien demensia, jika sesuai",
               "Libatkan dalam permainan kelompok yang tidak kompetitif, terstruktur, dan aktif",
               "Tingkatkan keterlibatan dalam aktivitas rekreasi dan diversifikasi untuk menurunkan kecemasan (mis: vocal group, bola voli, tenis meja, jogging, berenang, tugas sederhana, permainan sederhana, tugas rutin, tugas rumah tangga, perawatan diri, dan teka-teki dan kartu)",
+              "Libatkan keluarga dalam aktivitas, jika perlu",
               "Fasilitasi mengembangkan motivasi dan penguatan diri",
               "Fasilitasi pasien dan keluarga memantau kemajuannya sendiri untuk mencapai tujuan",
               "Jadwalkan aktivitas dalam rutinitas sehari-hari",
-              "Berikan penguatan positif atas partisipasi dalam aktivitas",
-              "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
+              "Berikan penguatan positif atas partisipasi dalam aktivitas"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam aktivitas, jika perlu",
               "Jelaskan metode aktivitas fisik sehari-hari, jika perlu",
               "Ajarkan cara melakukan aktivitas yang dipilih",
               "Anjurkan melakukan aktivitas fisik, sosial, spiritual, dan kognitif dalam menjaga fungsi dan Kesehatan",
@@ -343,17 +335,27 @@
               "Anjurkan keluarga untuk memberi penguatan positif atas partisipasi dalam aktivitas"
             ],
             "kolaborasi": [
-              "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai"
+              "Kolaborasi dengan terapis okupasi dalam merencanakan dan memonitor program aktivitas, jika sesuai",
+              "Rujuk pada pusat atau program aktivitas komunitas, jika perlu"
             ]
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/intoleransi-aktivitas/",
+      "related_factors": [
+        "Ketidakseimbangan antara suplai dan kebutuhan oksigen",
+        "Tirah baring",
+        "Kelemahan",
+        "Imobilitas",
+        "Gaya hidup monoton"
+      ]
     },
     "D.0057": {
       "code": "D.0057",
       "name": "Keletihan",
-      "definition": "Perasaan lelah yang berkelanjutan dan tidak hilang dengan istirahat",
+      "definition": "Kapasitas kerja fisik dan mental menurun dan belum pulih setelah beristirahat.",
       "signs_and_symptoms": {
         "subjective": [
           "Merasa energi tidak pulih walaupun telah tidur",
@@ -365,15 +367,6 @@
           "Tampak lesu"
         ]
       },
-      "related_factors": [
-        "Gangguan tidur",
-        "Gaya hidup monoton",
-        "Kondisi fisiologis (mis: penyakit kronis, penyakit terminal, anemia, malnutrisi, kehamilan)",
-        "Program perawatan/pengobatan jangka Panjang",
-        "Peristiwa hidup negatif",
-        "Stres berlebihan",
-        "Depresi"
-      ],
       "expected_outcomes": {
         "code": "L.05046",
         "name": "Tingkat keletihan menurun",
@@ -395,14 +388,14 @@
             ],
             "terapeutik": [
               "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-              "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+              "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
             ],
             "edukasi": [
               "Jelaskan pentingnya melakukan aktivitas fisik/olahraga secara rutin",
               "Anjurkan terlibat dalam aktivitas kelompok, aktivitas bermain atau aktivitas lainnya",
               "Anjurkan menyusun jadwal aktivitas dan istirahat",
-              "Ajarkan cara mengidentifikasi kebutuhan istirahat (mis:  kelelahan, sesak napas saat aktivitas)",
+              "Ajarkan cara mengidentifikasi kebutuhan istirahat (mis: kelelahan, sesak napas saat aktivitas)",
               "Ajarkan cara mengidentifikasi target dan jenis aktivitas sesuai kemampuan"
             ]
           }
@@ -435,12 +428,23 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/keletihan/",
+      "related_factors": [
+        "Gangguan tidur",
+        "Gaya hidup monoton",
+        "Kondisi fisiologis (mis: penyakit kronis, penyakit terminal, anemia, malnutrisi, kehamilan)",
+        "Program perawatan/pengobatan jangka Panjang",
+        "Peristiwa hidup negatif",
+        "Stres berlebihan",
+        "Depresi"
+      ]
     },
     "D.0058": {
       "code": "D.0058",
       "name": "Kesiapan Peningkatan Tidur",
-      "definition": "Pola penurunan kesadaran alamiah dan periodik yang memungkinkan istirahat adekuat dan dapat ditingkatkan",
+      "definition": "Pola tidur yang memberi istirahat cukup, mendukung gaya hidup yang diinginkan, dan masih dapat ditingkatkan.",
       "signs_and_symptoms": {
         "subjective": [
           "Mengekspresikan keinginan untuk meningkatkan tidur",
@@ -450,7 +454,6 @@
           "Jumlah waktu tidur sesuai dengan pertumbuhan perkembangan"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.05045",
         "name": "Pola tidur membaik",
@@ -500,7 +503,7 @@
             ],
             "terapeutik": [
               "Sediakan materi dan media pengaturan aktivitas dan istirahat",
-              "Jadwalkan pemberian Pendidikan  Kesehatan sesuai kesepakatan",
+              "Jadwalkan pemberian Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan kepada pasien dan keluarga untuk bertanya"
             ],
             "edukasi": [
@@ -513,24 +516,14 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-tidur/"
     },
     "D.0059": {
       "code": "D.0059",
       "name": "Risiko Disorganisasi Perilaku Bayi",
       "definition": "Berisiko mengalami disintegrasi respon fisiologis dan neurobehaviour bayi terhadap lingkungan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kelebihan stimulasi sensorik",
-        "Prematuritas",
-        "Prosedur invasif",
-        "Gangguan motorik",
-        "Kelainan kongenital",
-        "Kelainan genetik"
-      ],
       "expected_outcomes": {
         "code": "L.05043",
         "name": "Organisasi perilaku bayi meningkat",
@@ -593,23 +586,22 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-disorganisasi-perilaku-bayi/",
+      "risk_factors": [
+        "Kelebihan stimulasi sensorik",
+        "Prematuritas",
+        "Prosedur invasif",
+        "Gangguan motorik",
+        "Kelainan kongenital",
+        "Kelainan genetik"
+      ]
     },
     "D.0060": {
       "code": "D.0060",
       "name": "Risiko Intoleransi Aktivitas",
       "definition": "Berisiko mengalami ketidakcukupan energi untuk melakukan aktivitas sehari-hari",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Gangguan sirkulasi",
-        "Ketidakbugaran status fisik",
-        "Riwayat intoleransi aktivitas sebelumnya",
-        "Tidak berpengalaman dengan suatu aktivitas",
-        "Gangguan pernapasan"
-      ],
       "expected_outcomes": {
         "code": "L.05047",
         "name": "Toleransi aktivitas meningkat",
@@ -653,7 +645,7 @@
           "name": "Promosi Latihan fisik",
           "tindakan": {
             "observasi": [
-              "Identifikasi keyakinan  Kesehatan tentang Latihan fisik",
+              "Identifikasi keyakinan Kesehatan tentang Latihan fisik",
               "Identifikasi pengalaman olahraga sebelumnya",
               "Identifikasi motivasi individu untuk memulai atau melanjutkan program olahraga",
               "Identifikasi hambatan untuk berolahraga",
@@ -669,10 +661,10 @@
               "Fasilitasi dalam menjadwalkan periode regular Latihan rutin mingguan",
               "Fasilitasi dalam mempertahankan kemajuan program Latihan",
               "Lakukan aktivitas olahraga Bersama pasien, jika perlu",
+              "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
               "Berikan umpan balik positif terhadap segala upaya yang dijalankan pasien"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
               "Jelaskan manfaat Kesehatan dan efek fisiologis olahraga",
               "Jelaskan jenis Latihan yang sesuai dengan kondisi Kesehatan",
               "Jelaskan frekuensi, durasi, dan intensitas program Latihan yang diinginkan",
@@ -686,7 +678,16 @@
           }
         }
       ],
-      "category": "Aktivitas dan Istirahat"
+      "category": "Aktivitas dan Istirahat",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-intoleransi-aktivitas/",
+      "risk_factors": [
+        "Gangguan sirkulasi",
+        "Ketidakbugaran status fisik",
+        "Riwayat intoleransi aktivitas sebelumnya",
+        "Tidak berpengalaman dengan suatu aktivitas",
+        "Gangguan pernapasan"
+      ]
     }
   }
 }

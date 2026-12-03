@@ -7,22 +7,11 @@
       "name": "Gangguan Tumbuh Kembang",
       "definition": "Kondisi individu mengalami gangguan kemampuan bertumbuh dan berkembang sesuai dengan kelompok usia",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Tidak mampu melakukan keterampilan atau perilaku khas sesuai usia (fisik, bahasa, motorik, psikososial)",
           "Pertumbuhan fisik terganggu"
         ]
       },
-      "related_factors": [
-        "Efek ketidakmampuan fisik",
-        "Keterbatasan lingkungan",
-        "Inkonsistensi respon",
-        "Pengabaian",
-        "Terpisah dari orang tua dan/atau orang terdekat",
-        "Defisiensi stimulus"
-      ],
       "expected_outcomes": {
         "code": "",
         "name": "Status perkembangan membaik",
@@ -54,8 +43,7 @@
               "Fasilitasi anak melatih keterampilan pemenuhan kebutuhan secara mandiri (mis: makan, sikat gigi, cuci tangan, memakai baju)",
               "Bernyanyi Bersama anak lagu-lagu yang disukai",
               "Bacakan cerita atau dongeng",
-              "Dukung partisipasi anak di sekolah, ekstrakulikuler dan aktivitas komunitas",
-              "Rujuk untuk konseling, jika perlu"
+              "Dukung partisipasi anak di sekolah, ekstrakulikuler dan aktivitas komunitas"
             ],
             "edukasi": [
               "Jelaskan orang tua dan/atau pengasuh tentang milestone perkembangan anak dan perilaku anak",
@@ -63,6 +51,9 @@
               "Anjurkan orang tua berinteraksi dengan anaknya",
               "Ajarkan anak keterampilan berinteraksi",
               "Ajarkan anak teknik asertif"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling, jika perlu"
             ]
           }
         },
@@ -82,18 +73,20 @@
               "Berikan mainan yang sesuai dengan usia anak",
               "Bernyanyi Bersama anak lagu-lagu yang disukai anak",
               "Bacakan cerita/dongeng untuk anak",
+              "Diskusikan bersama remaja tujuan dan harapannya",
               "Sediakan kesempatan dan alat-alat untuk menggambar, melukis, dan mewarnai",
-              "Sediakan mainan berupa puzzle dan maze",
-              "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh",
-              "Rujuk untuk konseling, jika perlu"
+              "Sediakan mainan berupa puzzle dan maze"
             ],
             "edukasi": [
-              "Diskusikan bersama remaja tujuan dan harapannya",
               "Jelaskan nama-nama benda obyek yang ada di lingkungan sekitar",
               "Ajarkan pengasuh milestones perkembangan dan perilaku yang dibentuk",
               "Ajarkan sikap kooperatif, bukan kompetisi diantara anak",
               "Ajarkan anak cara meminta bantuan dari anak lain, jika perlu",
-              "Ajarkan teknik asertif pada anak dan remaja"
+              "Ajarkan teknik asertif pada anak dan remaja",
+              "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling, jika perlu"
             ]
           }
         },
@@ -105,7 +98,7 @@
               "Identifikasi tahap perkembangan remaja"
             ],
             "terapeutik": [
-              "Sediakan bimbingan dan konseling  Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
+              "Sediakan bimbingan dan konseling Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
               "Tingkatkan personal hygiene dan penampilan diri",
               "Dukung partisipasi dalam olahraga yang aman secara teratur",
               "Fasilitasi kemampuan pembuatan keputusan",
@@ -114,51 +107,35 @@
               "Fasilitasi rasa tanggung jawab pada diri dan orang lain",
               "Dukung respons anti-kekerasan dalam menyelesaikan konflik",
               "Dukung perkembangan dan pertahankan hubungan sosial",
-              "Dukung aktivitas ekstrakulikuler",
-              "Rujuk untuk konseling atau hipnoterapi, jika perlu"
+              "Dukung aktivitas ekstrakulikuler"
             ],
             "edukasi": [
               "Jelaskan perkembangan normal remaja",
               "Ajarkan untuk mengenali masalah Kesehatan dan penyimpangan pada masa remaja (mis: anemia, masalah Kesehatan gigi, kematangan seksual abnormal, alkohol, rokok, penyalahgunaan obat-obatan, gangguan citra tubuh, harga diri rendah)",
               "Ajarkan strategi pencegahan penyalahgunaan obat, alkohol, dan rokok."
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling atau hipnoterapi, jika perlu"
             ]
           }
         }
       ],
-      "category": "Pertumbuhan dan Perkembangan"
+      "category": "Pertumbuhan dan Perkembangan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-tumbuh-kembang/",
+      "related_factors": [
+        "Efek ketidakmampuan fisik",
+        "Keterbatasan lingkungan",
+        "Inkonsistensi respon",
+        "Pengabaian",
+        "Terpisah dari orang tua dan/atau orang terdekat",
+        "Defisiensi stimulus"
+      ]
     },
     "D.0107": {
       "code": "D.0107",
       "name": "Risiko Gangguan Perkembangan",
       "definition": "Berisiko mengalami gangguan untuk berkembang sesuai dengan kelompok usianya",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Ketidakadekuatan nutrisi",
-        "Ketidakadekuatan perawatan prenatal",
-        "Keterlambatan perawatan prenatal",
-        "Usia hamil di bawah 15 tahun",
-        "Usia hamil di atas 35 tahun",
-        "Kehamilan tidak terencana",
-        "Kehamilan tidak diinginkan",
-        "Gangguan endokrin",
-        "Prematuritas",
-        "Kelainan genetik/kongenital",
-        "Kerusakan otak (mis: perdarahan selama periode pascanatal, penganiayaan, kecelakaan)",
-        "Penyakit kronis",
-        "Infeksi",
-        "Efek samping terapi (mis: kemoterapi, terapi radiasi, agen farmakologis)",
-        "Penganiayaan (mis: fisik, psikologis, seksual)",
-        "Gangguan pendengaran",
-        "Gangguan penglihatan",
-        "Penyalahgunaan zat",
-        "Ketidakmampuan belajar",
-        "Anak adopsi",
-        "Kejadian bencana",
-        "Ekonomi lemah"
-      ],
       "expected_outcomes": {
         "code": "L.10101",
         "name": "Status perkembangan membaik",
@@ -184,18 +161,20 @@
               "Berikan mainan yang sesuai dengan usia anak",
               "Bernyanyi Bersama anak lagu-lagu yang disukai anak",
               "Bacakan cerita/dongeng untuk anak",
+              "Diskusikan bersama remaja tujuan dan harapannya",
               "Sediakan kesempatan dan alat-alat untuk menggambar, melukis, dan mewarnai",
-              "Sediakan mainan berupa puzzle dan maze",
-              "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh",
-              "Rujuk untuk konseling, jika perlu"
+              "Sediakan mainan berupa puzzle dan maze"
             ],
             "edukasi": [
-              "Diskusikan bersama remaja tujuan dan harapannya",
               "Jelaskan nama-nama benda obyek yang ada di lingkungan sekitar",
               "Ajarkan pengasuh milestones perkembangan dan perilaku yang dibentuk",
               "Ajarkan sikap kooperatif, bukan kompetisi diantara anak",
               "Ajarkan anak cara meminta bantuan dari anak lain, jika perlu",
-              "Ajarkan teknik asertif pada anak dan remaja"
+              "Ajarkan teknik asertif pada anak dan remaja",
+              "Demonstrasikan kegiatan yang meningkatkan perkembangan pada pengasuh"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling, jika perlu"
             ]
           }
         },
@@ -207,7 +186,7 @@
               "Identifikasi tahap perkembangan remaja"
             ],
             "terapeutik": [
-              "Sediakan bimbingan dan konseling  Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
+              "Sediakan bimbingan dan konseling Kesehatan remaja pada remaja dan keluarga/orang tua/pengasuh",
               "Tingkatkan personal hygiene dan penampilan diri",
               "Dukung partisipasi dalam olahraga yang aman secara teratur",
               "Fasilitasi kemampuan pembuatan keputusan",
@@ -216,42 +195,51 @@
               "Fasilitasi rasa tanggung jawab pada diri dan orang lain",
               "Dukung respons anti-kekerasan dalam menyelesaikan konflik",
               "Dukung perkembangan dan pertahankan hubungan sosial",
-              "Dukung aktivitas ekstrakulikuler",
-              "Rujuk untuk konseling atau hipnoterapi, jika perlu"
+              "Dukung aktivitas ekstrakulikuler"
             ],
             "edukasi": [
               "Jelaskan perkembangan normal remaja",
               "Ajarkan untuk mengenali masalah Kesehatan dan penyimpangan pada masa remaja (mis: anemia, masalah Kesehatan gigi, kematangan seksual abnormal, alkohol, rokok, penyalahgunaan obat-obatan, gangguan citra tubuh, harga diri rendah)",
               "Ajarkan strategi pencegahan penyalahgunaan obat, alkohol, dan rokok."
+            ],
+            "kolaborasi": [
+              "Rujuk untuk konseling atau hipnoterapi, jika perlu"
             ]
           }
         }
       ],
-      "category": "Pertumbuhan dan Perkembangan"
+      "category": "Pertumbuhan dan Perkembangan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-gangguan-perkembangan/",
+      "risk_factors": [
+        "Ketidakadekuatan nutrisi",
+        "Ketidakadekuatan perawatan prenatal",
+        "Keterlambatan perawatan prenatal",
+        "Usia hamil di bawah 15 tahun",
+        "Usia hamil di atas 35 tahun",
+        "Kehamilan tidak terencana",
+        "Kehamilan tidak diinginkan",
+        "Gangguan endokrin",
+        "Prematuritas",
+        "Kelainan genetik/kongenital",
+        "Kerusakan otak (mis: perdarahan selama periode pascanatal, penganiayaan, kecelakaan)",
+        "Penyakit kronis",
+        "Infeksi",
+        "Efek samping terapi (mis: kemoterapi, terapi radiasi, agen farmakologis)",
+        "Penganiayaan (mis: fisik, psikologis, seksual)",
+        "Gangguan pendengaran",
+        "Gangguan penglihatan",
+        "Penyalahgunaan zat",
+        "Ketidakmampuan belajar",
+        "Anak adopsi",
+        "Kejadian bencana",
+        "Ekonomi lemah"
+      ]
     },
     "D.0108": {
       "code": "D.0108",
       "name": "Risiko Gangguan Pertumbuhan",
       "definition": "Berisiko mengalami gangguan untuk bertumbuh sesuai dengan kelompok usianya",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Ketidakadekuatan nutrisi",
-        "Penyakit kronis",
-        "Nafsu makan tidak terkontrol",
-        "Prematuritas",
-        "Terpapar teratogen",
-        "Ketidakadekuatan nutrisi maternal",
-        "Proses infeksi",
-        "Proses infeksi maternal",
-        "Perilaku maladaptif",
-        "Penyalahgunaan zat",
-        "Kelainan genetik/kongenital",
-        "Penganiayaan (mis: fisik, psikologis, seksual)",
-        "Ekonomi lemah"
-      ],
       "expected_outcomes": {
         "code": "L.10102",
         "name": "Status pertumbuhan membaik",
@@ -275,12 +263,14 @@
               "Gunakan instrument skrining yang valid dan akurat",
               "Sediakan lingkungan yang nyaman selama prosedur skrining Kesehatan",
               "Lakukan anamnesia, Riwayat Kesehatan, faktor risiko, dan pengobatan, jika perlu",
-              "Lakukan pemeriksaan fisik, sesuai indikasi",
-              "Rujuk untuk pemeriksaan diagnostik lanjut (mis: pap smear, mamografi, prostat, EKG), jika perlu."
+              "Lakukan pemeriksaan fisik, sesuai indikasi"
             ],
             "edukasi": [
               "Jelaskan tujuan dan prosedur skrining Kesehatan",
               "Informasikan hasil skrining Kesehatan"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk pemeriksaan diagnostik lanjut (mis: pap smear, mamografi, prostat, EKG), jika perlu."
             ]
           }
         },
@@ -313,12 +303,29 @@
             ],
             "kolaborasi": [
               "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-              "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+              "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
             ]
           }
         }
       ],
-      "category": "Pertumbuhan dan Perkembangan"
+      "category": "Pertumbuhan dan Perkembangan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-gangguan-pertumbuhan/",
+      "risk_factors": [
+        "Ketidakadekuatan nutrisi",
+        "Penyakit kronis",
+        "Nafsu makan tidak terkontrol",
+        "Prematuritas",
+        "Terpapar teratogen",
+        "Ketidakadekuatan nutrisi maternal",
+        "Proses infeksi",
+        "Proses infeksi maternal",
+        "Perilaku maladaptif",
+        "Penyalahgunaan zat",
+        "Kelainan genetik/kongenital",
+        "Penganiayaan (mis: fisik, psikologis, seksual)",
+        "Ekonomi lemah"
+      ]
     }
   }
 }

@@ -7,28 +7,13 @@
       "name": "Berat Badan Lebih",
       "definition": "Akumulasi lemak berlebih atau abnormal yang tidak sesuai dengan usia dan jenis kelamin",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "IMT > 25 kg/m² (pada dewasa)",
           "Berat dan panjang badan lebih dari presentil 95 (pada anak < 2 tahun)",
           "IMT pada presentil ke 85 – 95 (pada anak 2 – 18 tahun)"
         ]
       },
-      "related_factors": [
-        "Kurang aktivitas fisik harian",
-        "Kelebihan konsumsi gula",
-        "Gangguan kebiasaan makan",
-        "Gangguan persepsi makan",
-        "Kelebihan konsumsi alkohol",
-        "Penggunaan energi kurang dari asupan",
-        "Sering mengemil",
-        "Sering memakan makanan berminyak/berlemak",
-        "Faktor keturunan (mis. distribusi jaringan adiposa, pengeluaran energi, aktivitas lipase lipoprotein, sintesis lipid, lipolisis)",
-        "Penggunaan makanan formula atau makanan campuran (pada bayi)",
-        "Asupan kalsium rendah (pada anak-anak)",
-        "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
-        "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
-      ],
       "expected_outcomes": {
         "code": "L.03018",
         "name": "Berat badan membaik",
@@ -53,12 +38,14 @@
               "Sepakati lama waktu pemberian konseling",
               "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
               "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan  gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-              "Rujuk pada ahli gizi, jika perlu"
+              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
             ],
             "edukasi": [
               "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
               "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+            ],
+            "kolaborasi": [
+              "Rujuk pada ahli gizi, jika perlu"
             ]
           }
         },
@@ -70,7 +57,7 @@
               "Identifikasi kondisi Kesehatan pasien yang dapat mempengaruhi berat badan"
             ],
             "terapeutik": [
-              "Hitung berat badan ideal pasien (LIHAT: kalkulator berat badan ideal)",
+              "Hitung berat badan ideal pasien (lihat kalkulator berat badan ideal)",
               "Hitung persentase lemak dan otot pasien",
               "Fasilitasi menentukan target berat badan yang realistis"
             ],
@@ -103,10 +90,10 @@
               "Fasilitasi dalam menjadwalkan periode regular Latihan rutin mingguan",
               "Fasilitasi dalam mempertahankan kemajuan program Latihan",
               "Lakukan aktivitas olahraga Bersama pasien, jika perlu",
+              "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
               "Berikan umpan balik positif terhadap segala upaya yang dijalankan pasien"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam merencanakan dan memelihara program Latihan",
               "Jelaskan manfaat Kesehatan dan efek fisiologis olahraga",
               "Jelaskan jenis Latihan yang sesuai dengan kondisi Kesehatan",
               "Jelaskan frekuensi, durasi, dan intensitas program Latihan yang diinginkan",
@@ -120,26 +107,35 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/berat-badan-lebih/",
+      "related_factors": [
+        "Kurang aktivitas fisik harian",
+        "Kelebihan konsumsi gula",
+        "Gangguan kebiasaan makan",
+        "Gangguan persepsi makan",
+        "Kelebihan konsumsi alkohol",
+        "Penggunaan energi kurang dari asupan",
+        "Sering mengemil",
+        "Sering memakan makanan berminyak/berlemak",
+        "Faktor keturunan (mis. distribusi jaringan adiposa, pengeluaran energi, aktivitas lipase lipoprotein, sintesis lipid, lipolisis)",
+        "Penggunaan makanan formula atau makanan campuran (pada bayi)",
+        "Asupan kalsium rendah (pada anak-anak)",
+        "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
+        "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
+      ]
     },
     "D.0019": {
       "code": "D.0019",
       "name": "Defisit Nutrisi",
       "definition": "Defisit nutrisi merupakan diagnosis keperawatan yang didefinisikan sebagai asupan nutrisi tidak cukup untuk memenuhi kebutuhan metabolisme. ",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Berat badan menurun minimal 10% dibawah rentang ideal."
         ]
       },
-      "related_factors": [
-        "Ketidakmampuan menelan makanan",
-        "Ketidakmampuan mencerna makanan",
-        "Ketidakmampuan mengabsorbsi nutrien",
-        "Peningkatan kebutuhan metabolisme",
-        "Faktor ekonomi (mis: finansial tidak mencukupi)",
-        "Faktor psikologis (mis:  stres, keengganan untuk makan)"
-      ],
       "expected_outcomes": {
         "code": "L.03030",
         "name": "Status nutrisi membaik",
@@ -166,7 +162,7 @@
             ],
             "terapeutik": [
               "Lakukan oral hygiene sebelum makan, jika perlu",
-              "Fasilitasi menentukan pedoman diet (mis: piramida  makanan)",
+              "Fasilitasi menentukan pedoman diet (mis: piramida makanan)",
               "Sajikan makanan secara menarik dan suhu yang sesuai",
               "Berikan makanan tinggi serat untuk mencegah konstipasi",
               "Berikan makanan tinggi kalori dan tinggi protein",
@@ -179,7 +175,7 @@
             ],
             "kolaborasi": [
               "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-              "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+              "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
             ]
           }
         },
@@ -208,34 +204,29 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/defisit-nutrisi/",
+      "related_factors": [
+        "Ketidakmampuan menelan makanan",
+        "Ketidakmampuan mencerna makanan",
+        "Ketidakmampuan mengabsorbsi nutrien",
+        "Peningkatan kebutuhan metabolisme",
+        "Faktor ekonomi (mis: finansial tidak mencukupi)",
+        "Faktor psikologis (mis:  stres, keengganan untuk makan)"
+      ]
     },
     "D.0020": {
       "code": "D.0020",
       "name": "Diare",
       "definition": "Diare adalah diagnosis keperawatan yang didefinisikan sebagai pengeluaran feses yang sering, lunak, dan tidak berbentuk.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Defekasi lebih dari tiga kali dalam 24 jam",
           "Feses lembek atau cair"
         ]
       },
-      "related_factors": [
-        "Inflamasi gastrointestinal",
-        "Iritasi gastrointestinal",
-        "Proses infeksi",
-        "Malabsorpsi",
-        "Kecemasan",
-        "Tingkat stres tinggi",
-        "Terpapar kontaminan",
-        "Terpapar toksin",
-        "Penyalahgunaan laksatif",
-        "Penyalahgunaan zat",
-        "Program pengobatan (agen tiroid, analgesik, pelunak feses, ferosulfat, antasida, cimetidine, dan antibiotik)",
-        "Perubahan air dan makanan",
-        "Bakteri pada air"
-      ],
       "expected_outcomes": {
         "code": "L.04033",
         "name": "Eliminasi fekal membaik",
@@ -283,7 +274,7 @@
           }
         },
         {
-          "code": "I.03101",
+          "code": "I.03121",
           "name": "Pemantauan Cairan",
           "tindakan": {
             "observasi": [
@@ -303,16 +294,33 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/diare/",
+      "related_factors": [
+        "Inflamasi gastrointestinal",
+        "Iritasi gastrointestinal",
+        "Proses infeksi",
+        "Malabsorpsi",
+        "Kecemasan",
+        "Tingkat stres tinggi",
+        "Terpapar kontaminan",
+        "Terpapar toksin",
+        "Penyalahgunaan laksatif",
+        "Penyalahgunaan zat",
+        "Program pengobatan (agen tiroid, analgesik, pelunak feses, ferosulfat, antasida, cimetidine, dan antibiotik)",
+        "Perubahan air dan makanan",
+        "Bakteri pada air"
+      ]
     },
     "D.0021": {
       "code": "D.0021",
@@ -327,17 +335,6 @@
           "Suara peristaltik berubah (tidak ada, hipoaktif, atau hiperaktif)"
         ]
       },
-      "related_factors": [
-        "Asupan enteral",
-        "Intoleransi makanan",
-        "Imobilisasi",
-        "Makanan kontaminan",
-        "Malnutrisi",
-        "Pembedahan",
-        "Efek agen farmakologis (mis. narkotik/opiat, antibiotik, laksatif, anestesia)",
-        "Proses penuaan",
-        "Kecemasan"
-      ],
       "expected_outcomes": {
         "code": "L.03023",
         "name": "Motilitas gastrointestinal membaik",
@@ -384,12 +381,12 @@
             ],
             "kolaborasi": [
               "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
-              "Kolaborasi dengan ahli  gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
+              "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
             ]
           }
         },
         {
-          "code": "I.01018",
+          "code": "I.14551",
           "name": "Pengontrolan Infeksi",
           "tindakan": {
             "observasi": [
@@ -410,7 +407,20 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/disfungsi-motilitas-gastrointestinal/",
+      "related_factors": [
+        "Asupan enteral",
+        "Intoleransi makanan",
+        "Imobilisasi",
+        "Makanan kontaminan",
+        "Malnutrisi",
+        "Pembedahan",
+        "Efek agen farmakologis (mis. narkotik/opiat, antibiotik, laksatif, anestesia)",
+        "Proses penuaan",
+        "Kecemasan"
+      ]
     },
     "D.0022": {
       "code": "D.0022",
@@ -429,13 +439,6 @@
           "Refleks hepatojugular positif"
         ]
       },
-      "related_factors": [
-        "Gangguan mekanisme regulasi",
-        "Kelebihan asupan cairan",
-        "Kelebihan asupan natrium",
-        "Gangguan aliran balik vena",
-        "Efek agen farmakologis (mis: kortikosteroid, chlorpropamide, tolbutamide, vincristine, tryptilinescarbamazepine)"
-      ],
       "expected_outcomes": {
         "code": "L.03020",
         "name": "Keseimbangan cairan meningkat",
@@ -486,7 +489,7 @@
           }
         },
         {
-          "code": "I.03101",
+          "code": "I.03121",
           "name": "Pemantauan Cairan",
           "tindakan": {
             "observasi": [
@@ -506,23 +509,32 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/hipervolemia/",
+      "related_factors": [
+        "Gangguan mekanisme regulasi",
+        "Kelebihan asupan cairan",
+        "Kelebihan asupan natrium",
+        "Gangguan aliran balik vena",
+        "Efek agen farmakologis (mis: kortikosteroid, chlorpropamide, tolbutamide, vincristine, tryptilinescarbamazepine)"
+      ]
     },
     "D.0023": {
       "code": "D.0023",
       "name": "Hipovolemia",
       "definition": "Penurunan volume cairan intravaskular, interstitial, dan/atau intraselular",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Frekuensi nadi meningkat",
           "Nadi teraba lemah",
@@ -534,13 +546,6 @@
           "Hematokrit meningkat"
         ]
       },
-      "related_factors": [
-        "Kehilangan cairan aktif",
-        "Kegagalan mekanisme regulasi",
-        "Peningkatan permeabilitas kapiler",
-        "Kekurangan intake cairan",
-        "Evaporasi"
-      ],
       "expected_outcomes": {
         "code": "L.03028",
         "name": "Status cairan membaik",
@@ -588,7 +593,7 @@
           }
         },
         {
-          "code": "I.03116",
+          "code": "I.02050",
           "name": "Manajemen Syok Hipovolemik",
           "tindakan": {
             "observasi": [
@@ -617,14 +622,23 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/hipovolemia/",
+      "related_factors": [
+        "Kehilangan cairan aktif",
+        "Kegagalan mekanisme regulasi",
+        "Peningkatan permeabilitas kapiler",
+        "Kekurangan intake cairan",
+        "Evaporasi"
+      ]
     },
     "D.0024": {
       "code": "D.0024",
       "name": "Ikterik Neonatus",
       "definition": "Kulit dan membran mukosa neonatus menguning setelah 24 jam kelahiran akibat bilirubin tidak terkonjugasi masuk ke dalam sirkulasi",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "Profil darah abnormal (hemolisis, bilirubin serum total > 2 mg/dL, bilirubin serum total pada rentang risiko tinggi menurut usia pada normogram spesifik waktu)",
           "Membran mukosa kuning",
@@ -632,13 +646,6 @@
           "Sklera kuning"
         ]
       },
-      "related_factors": [
-        "Penurunan berat badan abnormal ( > 7 – 8% pada bayi baru lahir yang menyusu ASI, > 15% pada bayi cukup bulan)",
-        "Pola makan tidak ditetapkan dengan baik",
-        "Kesulitan transisi ke kehidupan ekstra uterin",
-        "Usia kurang dari 7 hari",
-        "Keterlambatan pengeluaran feses (mekonium)"
-      ],
       "expected_outcomes": {
         "code": "L.14125",
         "name": "Integritas kulit dan jaringan meningkat",
@@ -653,10 +660,10 @@
           "name": "Fototerapi Neonatus",
           "tindakan": {
             "observasi": [
-              "Monitor ikterik pada sklera dan kulit  bayi",
+              "Monitor ikterik pada sklera dan kulit bayi",
               "Identifikasi kebutuhan cairan sesuai dengan usia gestasi dan berat badan",
               "Monitor suhu dan tanda vital setiap 4 jam sekali",
-              "Monitor efek samping fototerapi (mis: hipertermi, diare, rush pada kulit, penurunan berat badan lebih dari  8 – 10%"
+              "Monitor efek samping fototerapi (mis: hipertermi, diare, rush pada kulit, penurunan berat badan lebih dari 8 – 10%"
             ],
             "terapeutik": [
               "Siapkan lampu fototerapi dan incubator atau kotak bayi",
@@ -701,14 +708,25 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ikterik-neonatus/",
+      "related_factors": [
+        "Penurunan berat badan abnormal ( > 7 – 8% pada bayi baru lahir yang menyusu ASI, > 15% pada bayi cukup bulan)",
+        "Pola makan tidak ditetapkan dengan baik",
+        "Kesulitan transisi ke kehidupan ekstra uterin",
+        "Usia kurang dari 7 hari",
+        "Keterlambatan pengeluaran feses (mekonium)"
+      ]
     },
     "D.0025": {
       "code": "D.0025",
       "name": "Kesiapan Peningkatan Keseimbangan Cairan",
-      "definition": "Kesiapan peningkatan keseimbangan cairan adalah pola ekuilibrium antara volume cairan dan komposisi kimia cairan tubuh yang cukup untuk",
+      "definition": "Keseimbangan volume dan komposisi kimia cairan tubuh yang mencukupi kebutuhan fisik serta masih dapat ditingkatkan.",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Mengekspresikan keinginan untuk meningkatkan cairan"
+        ],
         "objective": [
           "Membran mukosa lembab",
           "Asupan makanan dan cairan adekuat untuk kebutuhan harian",
@@ -716,7 +734,6 @@
           "Tidak ada tanda edema atau dehidrasi"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.03020",
         "name": "Keseimbangan cairan meningkat",
@@ -757,7 +774,7 @@
           }
         },
         {
-          "code": "I.03101",
+          "code": "I.03121",
           "name": "Pemantauan Cairan",
           "tindakan": {
             "observasi": [
@@ -777,26 +794,31 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-keseimbangan-cairan/"
     },
     "D.0026": {
       "code": "D.0026",
       "name": "Kesiapan Peningkatan Nutrisi",
       "definition": "Kesiapan peningkatan nutrisi adalah pola asupan nutrisi yang cukup untuk memenuhi kebutuhan metabolisme dan dapat ditingkatkan.",
       "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
+        "subjective": [
+          "Mengekspresikan keinginan untuk meningkatkan nutrisi"
+        ],
+        "objective": [
+          "Makan teratur dan adekuat"
+        ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.03030",
         "name": "Status nutrisi membaik",
@@ -818,16 +840,16 @@
             "terapeutik": [
               "Persiapkan materi dan media seperti jenis-jenis nutrisi, tabel makanan penukar, cara mengelola, cara menakar makanan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-              "Berikan kesempatan untuk bertanya",
-              "Demonstrasikan cara membersihkan mulut",
-              "Demonstrasikan cara mengatur posisi saat makan"
+              "Berikan kesempatan untuk bertanya"
             ],
             "edukasi": [
               "Jelaskan kepada pasien dan keluarga alergi makanan, makanan yang harus di hindari, kebutuhan jumlah kalori, jenis makanan yang dibutuhkan pasien",
               "Ajarkan cara melaksanakan diet sesuai program (mis: makanan tinggi protein, rendah garam, rendah kalori)",
               "Jelaskan hal-hal yang dilakukan sebelum memberikan makan (mis: perawatan mulut, penggunaan gigi palsu, obat-obat yang harus diberikan sebelum makan)",
-              "Ajarkan pasien/keluarga memonitor asupan kalori dan  makanan (mis: menggunakan buku harian)",
-              "Ajarkan pasien dan keluarga memantau kondisi kekurangan  nutrisi",
+              "Demonstrasikan cara membersihkan mulut",
+              "Demonstrasikan cara mengatur posisi saat makan",
+              "Ajarkan pasien/keluarga memonitor asupan kalori dan makanan (mis: menggunakan buku harian)",
+              "Ajarkan pasien dan keluarga memantau kondisi kekurangan nutrisi",
               "Anjurkan mendemonstrasikan cara memberi makan, menghitung kalori, menyiapkan makanan sesuai program diet"
             ]
           }
@@ -846,17 +868,21 @@
               "Sepakati lama waktu pemberian konseling",
               "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
               "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-              "Rujuk pada ahli gizi, jika perlu"
+              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
             ],
             "edukasi": [
               "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
               "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+            ],
+            "kolaborasi": [
+              "Rujuk pada ahli gizi, jika perlu"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-nutrisi/"
     },
     "D.0027": {
       "code": "D.0027",
@@ -864,30 +890,36 @@
       "definition": "Ketidakstabilan kadar glukosa darah adalah variasi kadar glukosa darah naik atau turun dari rentang normal.",
       "signs_and_symptoms": {
         "subjective": [
-          "Lelah atau lesu"
+          "Lelah atau lesu",
+          "Mengantuk",
+          "Pusing"
         ],
         "objective": [
           "Kadar glukosa dalam darah/urin tinggi",
-          "Mengantuk",
-          "Pusing",
           "Gangguan koordinasi",
           "Kadar glukosa dalam darah/urin rendah"
-        ]
+        ],
+        "groups": {
+          "Hiperglikemia": {
+            "subjective": [
+              "Lelah atau lesu"
+            ],
+            "objective": [
+              "Kadar glukosa dalam darah/urin tinggi"
+            ]
+          },
+          "Hipoglikemia": {
+            "subjective": [
+              "Mengantuk",
+              "Pusing"
+            ],
+            "objective": [
+              "Gangguan koordinasi",
+              "Kadar glukosa dalam darah/urin rendah"
+            ]
+          }
+        }
       },
-      "related_factors": [
-        "Disfungsi pankreas",
-        "Resistensi insulin",
-        "Gangguan toleransi glukosa darah",
-        "Gangguan glukosa darah puasa",
-        "Penggunaan insulin atau obat glikemik oral",
-        "Hiperinsulinemia (mis. insulinoma)",
-        "Endokrinopati (mis. kerusakan adrenal atau pituitari)",
-        "Disfungsi hati",
-        "Disfungsi ginjal kronis",
-        "Efek agen farmakologis",
-        "TIndakan pembedahan neoplasma",
-        "Gangguan metabolik bawaan (mis. gangguan penyimpanan lisosomal, galaktosemia, gangguan penyimpanan glikogen)"
-      ],
       "expected_outcomes": {
         "code": "L.03022",
         "name": "Kestabilan kadar glukosa darah meningkat",
@@ -933,7 +965,7 @@
           }
         },
         {
-          "code": "I.03115",
+          "code": "I.03113",
           "name": "Manajemen Hipoglikemia",
           "tindakan": {
             "observasi": [
@@ -964,14 +996,32 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketidakstabilan-kadar-glukosa-darah/",
+      "related_factors": [
+        "Disfungsi pankreas",
+        "Resistensi insulin",
+        "Gangguan toleransi glukosa darah",
+        "Gangguan glukosa darah puasa",
+        "Penggunaan insulin atau obat glikemik oral",
+        "Hiperinsulinemia (mis. insulinoma)",
+        "Endokrinopati (mis. kerusakan adrenal atau pituitari)",
+        "Disfungsi hati",
+        "Disfungsi ginjal kronis",
+        "Efek agen farmakologis",
+        "TIndakan pembedahan neoplasma",
+        "Gangguan metabolik bawaan (mis. gangguan penyimpanan lisosomal, galaktosemia, gangguan penyimpanan glikogen)"
+      ]
     },
     "D.0028": {
       "code": "D.0028",
       "name": "Menyusui Efektif",
       "definition": "Pemberian ASI secara langsung dari payudara kepada bayi dan anak yang dapat memenuhi kebutuhan nutrisi",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": [
+          "Ibu merasa percaya diri selama proses menyusui"
+        ],
         "objective": [
           "Bayi melekat pada payudara ibu dengan benar",
           "Ibu mampu memposisikan bayi dengan benar",
@@ -982,7 +1032,6 @@
           "Puting tidak lecet setelah minggu kedua"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.03029",
         "name": "Status menyusui membaik",
@@ -1031,10 +1080,10 @@
               "Fasilitasi ibu untuk rawat gabung atau rooming in",
               "Gunakan sendok dan cangkir jika bayi belum bisa menyusu",
               "Dukung ibu menyusui dengan mendampingi ibu selama kegiatan menyusui berlangsung",
+              "Diskusikan dengan keluarga tentang ASI eksklusif",
               "Siapkan kelas menyusui pada masa prenatal minimal 2 kali dan periode pascapartum minimal 3 kali"
             ],
             "edukasi": [
-              "Diskusikan dengan keluarga tentang ASI eksklusif",
               "Jelaskan manfaat menyusui bagi ibu dan bayi",
               "Jelaskan pentingnya menyusui di malam hari untuk mempertahankan dan meningkatkan produksi ASI",
               "Jelaskan tanda-tanda bayi cukup ASI (mis: berat badan meningkat, BAK lebih dari 10 kali/hari, warna urine tidak pekat)",
@@ -1057,13 +1106,13 @@
               "Fasilitasi ibu saat melakukan IMD (inisiasi menyusu dini)",
               "Fasilitasi ibu untuk rawat gabung atau rooming in",
               "Gunakan sendok dan cangkir jika bayi belum bisa menyusu",
-              "Damping ibu selama kegiatan menyusui berlangsung",
-              "Adakan kelas edukasi tentang manfaat dan posisi menyusui pada masa prenatal dan periode post partum"
+              "Damping ibu selama kegiatan menyusui berlangsung"
             ],
             "edukasi": [
               "Jelaskan pentingnya menyusui sampai 2 tahun",
               "Jelaskan manfaat rawat gabung (rooming in)",
               "Anjurkan ibu menyusui minimal 2 kali selama hamil, dan setelah melahirkan 3-4 kali",
+              "Adakan kelas edukasi tentang manfaat dan posisi menyusui pada masa prenatal dan periode post partum",
               "Anjurkan ibu menjaga produksi ASI dengan memerah ASI",
               "Anjurkan ibu untuk memberikan nutrisi kepada bayi hanya dengan ASI eksklusif selama 6 bulan dan dilanjurkan sampai 2 tahun",
               "Anjurkan ibu memberikan makanan pendamping ASI setelah 6 bulan",
@@ -1072,7 +1121,9 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/menyusui-efektif/"
     },
     "D.0029": {
       "code": "D.0029",
@@ -1090,20 +1141,6 @@
           "Nyeri dan/atau lecet terus menerus setelah minggu kedua"
         ]
       },
-      "related_factors": [
-        "Ketidakadekuatan suplai ASI",
-        "Hambatan pada neonatus (mis: prematuritas, sumbing)",
-        "Anomali payudara ibu (misL puting yang masuk ke dalam)",
-        "Ketidakadekuatan refleks oksitosin",
-        "Ketidakadekuatan refleks menghisap bayi",
-        "Payudara bengkak",
-        "Riwayat operasi payudara",
-        "Kelahiran kembar",
-        "Tidak rawat gabung",
-        "Kurang terpapar informasi tentang pentingnya menyusui dan/atau metode menyusui",
-        "Kurangnya dukungan keluarga",
-        "Faktor budaya"
-      ],
       "expected_outcomes": {
         "code": "L.03029",
         "name": "Status menyusui membaik",
@@ -1135,10 +1172,10 @@
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan untuk bertanya",
               "Dukung ibu meningkatkan kepercayaan diri dalam menyusui",
-              "Berikan konseling menyusui"
+              "Libatkan sistem pendukung: suami, keluarga, tenaga Kesehatan, dan masyarakat"
             ],
             "edukasi": [
-              "Libatkan sistem pendukung: suami, keluarga, tenaga Kesehatan, dan masyarakat",
+              "Berikan konseling menyusui",
               "Jelaskan manfaat menyusui bagi ibu dan bayi",
               "Ajarkan 4 posisi menyusui dan perlekatan (latch on) dengan benar",
               "Ajarkan perawatan payudara antepartum dengan mengkompres dengan kapas yang telah diberikan minyak kelapa",
@@ -1165,34 +1202,35 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/menyusui-tidak-efektif/",
+      "related_factors": [
+        "Ketidakadekuatan suplai ASI",
+        "Hambatan pada neonatus (mis: prematuritas, sumbing)",
+        "Anomali payudara ibu (misL puting yang masuk ke dalam)",
+        "Ketidakadekuatan refleks oksitosin",
+        "Ketidakadekuatan refleks menghisap bayi",
+        "Payudara bengkak",
+        "Riwayat operasi payudara",
+        "Kelahiran kembar",
+        "Tidak rawat gabung",
+        "Kurang terpapar informasi tentang pentingnya menyusui dan/atau metode menyusui",
+        "Kurangnya dukungan keluarga",
+        "Faktor budaya"
+      ]
     },
     "D.0030": {
       "code": "D.0030",
       "name": "Obesitas",
       "definition": "Obesitas merupakan diagnosis keperawatan yang didefinisikan sebagai akumulasi lemak berlebih yang tidak sesuai dengan usia dan jenis kelamin",
       "signs_and_symptoms": {
-        "subjective": [],
+        "subjective": null,
         "objective": [
           "IMT > 27 kg/m² (pada dewasa)",
           "IMT lebih dari presentil 95 untuk usia dan jenis kelamin (pada anak)"
         ]
       },
-      "related_factors": [
-        "Kurang aktivitas fisik harian",
-        "Kelebihan konsumsi gula",
-        "Gangguan kebiasaan makan",
-        "Gangguan persepsi makan",
-        "Kelebihan konsumsi alkohol",
-        "Penggunaan energi kurang dari asupan",
-        "Sering mengemil",
-        "Sering memakan makanan berminyak/berlemak",
-        "Faktor keturunan (mis. distribusi jaringan adiposa, pengeluaran energi, aktivitas lipase lipoprotein, sintesis lipid, lipolisis)",
-        "Penggunaan makanan formula atau makanan campuran (pada bayi)",
-        "Asupan kalsium rendah (pada anak-anak)",
-        "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
-        "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
-      ],
       "expected_outcomes": {
         "code": "L.03018",
         "name": "Berat badan membaik",
@@ -1212,7 +1250,7 @@
             ],
             "terapeutik": [
               "Sediakan materi dan media edukasi",
-              "Jadwalkan Pendidikan  Kesehatan sesuai kesepakatan",
+              "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Beri kesempatan pada keluarga untuk bertanya"
             ],
             "edukasi": [
@@ -1245,16 +1283,9 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
-    },
-    "D.0031": {
-      "code": "D.0031",
-      "name": "Risiko Berat Badan Lebih",
-      "definition": "Risiko Berat badan lebih adalah diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami akumulasi lemak berlebih atau abnormal",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
+      "category": "Nutrisi/Cairan",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/obesitas/",
       "related_factors": [
         "Kurang aktivitas fisik harian",
         "Kelebihan konsumsi gula",
@@ -1269,7 +1300,12 @@
         "Asupan kalsium rendah (pada anak-anak)",
         "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
         "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
-      ],
+      ]
+    },
+    "D.0031": {
+      "code": "D.0031",
+      "name": "Risiko Berat Badan Lebih",
+      "definition": "Risiko Berat badan lebih adalah diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami akumulasi lemak berlebih atau abnormal",
       "expected_outcomes": {
         "code": "L.03018",
         "name": "Berat badan membaik",
@@ -1295,9 +1331,7 @@
               "Persiapkan materi dan media dan alat peraga",
               "Jadwalkan waktu yang tepat untuk memberikan Pendidikan Kesehatan",
               "Berikan kesempatan pasien dan keluarga bertanya",
-              "Sediakan rencana makan tertulis, jika perlu",
-              "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu",
-              "Rujuk ke ahli  gizi dan sertakan keluarga, jika perlu"
+              "Sediakan rencana makan tertulis, jika perlu"
             ],
             "edukasi": [
               "Jelaskan tujuan kepatuhan diet terhadap Kesehatan",
@@ -1307,7 +1341,11 @@
               "Anjurkan mengganti bahan makanan sesuai dengan diet yang diprogramkan",
               "Anjurkan melakukan olahraga sesuai toleransi",
               "Ajarkan cara membaca label dan memilih makanan yang sesuai",
-              "Ajarkan cara merencanakan makanan yang sesuai program"
+              "Ajarkan cara merencanakan makanan yang sesuai program",
+              "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli gizi dan sertakan keluarga, jika perlu"
             ]
           }
         },
@@ -1325,34 +1363,41 @@
               "Sepakati lama waktu pemberian konseling",
               "Tetapkan tujuan jangka pendek dan jangka Panjang yang realistis",
               "Gunakan standar nutrisi sesuai program diet dalam mengevaluasi kecukupan asupan makanan",
-              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)",
-              "Rujuk pada ahli gizi, jika perlu"
+              "Pertimbangkan faktor-faktor yang mempengaruhi pemenuhan kebutuhan gizi (mis. Usia, tahap pertumbuhan dan perkembangan, penyakit)"
             ],
             "edukasi": [
               "Informasikan perlunya modifikasi diet (misal: penurunan atau penambahan berat badan, pembatasan natrium atau cairan, pengurangan kolesterol",
               "Jelaskan program gizi dan persepsi pasien terhadap diet yang diprogramkan"
+            ],
+            "kolaborasi": [
+              "Rujuk pada ahli gizi, jika perlu"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-berat-badan-lebih/",
+      "risk_factors": [
+        "Kurang aktivitas fisik harian",
+        "Kelebihan konsumsi gula",
+        "Gangguan kebiasaan makan",
+        "Gangguan persepsi makan",
+        "Kelebihan konsumsi alkohol",
+        "Penggunaan energi kurang dari asupan",
+        "Sering mengemil",
+        "Sering memakan makanan berminyak/berlemak",
+        "Faktor keturunan (mis. distribusi jaringan adiposa, pengeluaran energi, aktivitas lipase lipoprotein, sintesis lipid, lipolisis)",
+        "Penggunaan makanan formula atau makanan campuran (pada bayi)",
+        "Asupan kalsium rendah (pada anak-anak)",
+        "Berat badan bertambah cepat (selama masa anak-anak, selama masa bayi, termasuk minggu pertama, 4 bulan pertama, dan tahun pertama)",
+        "Makanan padat sebagai sumber makanan utama pada usia < 5 bulan"
+      ]
     },
     "D.0032": {
       "code": "D.0032",
       "name": "Risiko Defisit Nutrisi",
       "definition": "Berisiko mengalami asupan nutrisi tidak cukup untuk memenuhi kebutuhan metabolisme",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Ketidakmampuan menelan makanan",
-        "Ketidakmampuan mencerna makanan",
-        "Ketidakmampuan mengabsorbsi nutrien",
-        "Peningkatan kebutuhan metabolisme",
-        "Faktor ekonomi (mis: finansial tidak mencukupi)",
-        "Faktor psikologis (mis:  stres, keengganan untuk makan)"
-      ],
       "expected_outcomes": {
         "code": "L.03030",
         "name": "Status nutrisi membaik",
@@ -1372,6 +1417,7 @@
             ],
             "terapeutik": [
               "Timbang berat badan secara rutin",
+              "Diskusikan perilaku makan dan jumlah aktivitas fisik (termasuk olahraga) yang sesuai",
               "Lakukan kontrak perilaku (mis: target berat badan, tanggungjawab perilaku)",
               "Damping ke kamar mandi untuk pengamatan perilaku memuntahkan Kembali makanan",
               "Berikan penguatan positif terhadap keberhasilan target dan perubahan perilaku",
@@ -1379,13 +1425,12 @@
               "Rencanakan program pengobatan untuk perawatan di rumah (mis: medis, konseling)"
             ],
             "edukasi": [
-              "Diskusikan perilaku makan dan jumlah aktivitas fisik (termasuk olahraga) yang sesuai",
               "Anjurkan membuat catatan harian tentang perasaan dan situasi pemicu pengeluaran makanan (mis: pengeluaran yang disengaja, muntah, aktivitas berlebihan)",
               "Ajarkan pengaturan diet yang tepat",
-              "Ajarkan keterampilan koping untuk penyelesaian masalah perilaku  makan"
+              "Ajarkan keterampilan koping untuk penyelesaian masalah perilaku makan"
             ],
             "kolaborasi": [
-              "Kolaborasi dengan ahli  gizi tentang target berat badan, kebutuhan kalori dan pilihan makanan"
+              "Kolaborasi dengan ahli gizi tentang target berat badan, kebutuhan kalori dan pilihan makanan"
             ]
           }
         },
@@ -1423,31 +1468,22 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-defisit-nutrisi/",
+      "risk_factors": [
+        "Ketidakmampuan menelan makanan",
+        "Ketidakmampuan mencerna makanan",
+        "Ketidakmampuan mengabsorbsi nutrien",
+        "Peningkatan kebutuhan metabolisme",
+        "Faktor ekonomi (mis: finansial tidak mencukupi)",
+        "Faktor psikologis (mis:  stres, keengganan untuk makan)"
+      ]
     },
     "D.0033": {
       "code": "D.0033",
       "name": "Risiko Disfungsi Motilitas Gastrointestinal",
       "definition": "Berisiko mengalami peningkatan, penurunan, tidak efektifnya aktivitas peristaltik gastrointestinal",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Pembedahan abdomen",
-        "Penurunan sirkulasi gastrointestinal",
-        "Intoleransi makanan",
-        "Refluks gastrointestinal",
-        "Hiperglikemia",
-        "Imobilitas",
-        "Proses penuaan",
-        "Infeksi gastrointestinal",
-        "Efek agen farmakologis (mis: antibiotik, laksatif, narkotika/opiat)",
-        "Prematuritas",
-        "Kecemasan",
-        "Stress",
-        "Kurangnya sanitasi pada persiapan makanan"
-      ],
       "expected_outcomes": {
         "code": "L.03023",
         "name": "Motilitas gastrointestinal membaik",
@@ -1480,9 +1516,7 @@
               "Persiapkan materi dan media dan alat peraga",
               "Jadwalkan waktu yang tepat untuk memberikan Pendidikan Kesehatan",
               "Berikan kesempatan pasien dan keluarga bertanya",
-              "Sediakan rencana makan tertulis, jika perlu",
-              "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu",
-              "Rujuk ke ahli  gizi dan sertakan keluarga, jika perlu"
+              "Sediakan rencana makan tertulis, jika perlu"
             ],
             "edukasi": [
               "Jelaskan tujuan kepatuhan diet terhadap Kesehatan",
@@ -1492,12 +1526,16 @@
               "Anjurkan mengganti bahan makanan sesuai dengan diet yang diprogramkan",
               "Anjurkan melakukan olahraga sesuai toleransi",
               "Ajarkan cara membaca label dan memilih makanan yang sesuai",
-              "Ajarkan cara merencanakan makanan yang sesuai program"
+              "Ajarkan cara merencanakan makanan yang sesuai program",
+              "Rekomendasikan resep makanan yang sesuai dengan diet, jika perlu"
+            ],
+            "kolaborasi": [
+              "Rujuk ke ahli gizi dan sertakan keluarga, jika perlu"
             ]
           }
         },
         {
-          "code": "I.01018",
+          "code": "I.14551",
           "name": "Pengontrolan Infeksi",
           "tindakan": {
             "observasi": [
@@ -1518,27 +1556,29 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-disfungsi-motilitas-gastrointestinal/",
+      "risk_factors": [
+        "Pembedahan abdomen",
+        "Penurunan sirkulasi gastrointestinal",
+        "Intoleransi makanan",
+        "Refluks gastrointestinal",
+        "Hiperglikemia",
+        "Imobilitas",
+        "Proses penuaan",
+        "Infeksi gastrointestinal",
+        "Efek agen farmakologis (mis: antibiotik, laksatif, narkotika/opiat)",
+        "Prematuritas",
+        "Kecemasan",
+        "Stress",
+        "Kurangnya sanitasi pada persiapan makanan"
+      ]
     },
     "D.0034": {
       "code": "D.0034",
       "name": "Risiko Hipovolemia",
       "definition": "Berisiko mengalami penurunan volume cairan intravaskular, interstitial, dan/atau intraselular",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kehilangan cairan secara aktif",
-        "Gangguan absorpsi cairan",
-        "Usia lanjut",
-        "Kelebihan berat badan",
-        "Status hipermetabolik",
-        "Kegagalan mekanisme regulasi",
-        "Evaporasi",
-        "Kekurangan intake cairan",
-        "Efek agen farmakologis"
-      ],
       "expected_outcomes": {
         "code": "L.03028",
         "name": "Status cairan membaik",
@@ -1606,33 +1646,34 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-hipovolemia/",
+      "risk_factors": [
+        "Kehilangan cairan secara aktif",
+        "Gangguan absorpsi cairan",
+        "Usia lanjut",
+        "Kelebihan berat badan",
+        "Status hipermetabolik",
+        "Kegagalan mekanisme regulasi",
+        "Evaporasi",
+        "Kekurangan intake cairan",
+        "Efek agen farmakologis"
+      ]
     },
     "D.0035": {
       "code": "D.0035",
       "name": "Risiko Ikterik Neonatus",
       "definition": "Berisiko mengalami kulit dan membran mukosa neonatus menguning setelah 24 jam kelahiran akibat bilirubin tidak terkonjugasi masuk ke dalam sirkulasi",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Penurunan berat badan abnormal ( > 7 – 8% pada bayi baru lahir yang menyusu ASI, > 15% pada bayi cukup bulan)",
-        "Pola makan tidak ditetapkan dengan baik",
-        "Kesulitan transisi ke kehidupan ekstra uterin",
-        "Usia kurang dari 7 hari",
-        "Keterlambatan pengeluaran feses (mekonium)",
-        "Prematuritas (< 37 minggu)"
-      ],
       "expected_outcomes": {
         "code": "L.14125",
         "name": "Integritas kulit dan jaringan meningkat",
@@ -1696,27 +1737,22 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-ikterik-neonatus/",
+      "risk_factors": [
+        "Penurunan berat badan abnormal ( > 7 – 8% pada bayi baru lahir yang menyusu ASI, > 15% pada bayi cukup bulan)",
+        "Pola makan tidak ditetapkan dengan baik",
+        "Kesulitan transisi ke kehidupan ekstra uterin",
+        "Usia kurang dari 7 hari",
+        "Keterlambatan pengeluaran feses (mekonium)",
+        "Prematuritas (< 37 minggu)"
+      ]
     },
     "D.0036": {
       "code": "D.0036",
       "name": "Risiko Ketidakseimbangan Cairan",
       "definition": "Berisiko mengalami penurunan, peningkatan, atau percepatan perpindahan cairan dari intravaskuler, interstitial, atau intraseluler",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Prosedur pembedahan mayor",
-        "Trauma/perdarahan",
-        "Luka bakar",
-        "Aferesis",
-        "Asites",
-        "Obstruksi intestinal",
-        "Peradangan pancreas",
-        "Penyakit ginjal dan kelenjar",
-        "Disfungsi intestinal"
-      ],
       "expected_outcomes": {
         "code": "L.03020",
         "name": "Keseimbangan cairan meningkat",
@@ -1777,35 +1813,34 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-ketidakseimbangan-cairan/",
+      "risk_factors": [
+        "Prosedur pembedahan mayor",
+        "Trauma/perdarahan",
+        "Luka bakar",
+        "Aferesis",
+        "Asites",
+        "Obstruksi intestinal",
+        "Peradangan pancreas",
+        "Penyakit ginjal dan kelenjar",
+        "Disfungsi intestinal"
+      ]
     },
     "D.0037": {
       "code": "D.0037",
       "name": "Risiko Ketidakseimbangan Elektrolit",
       "definition": "Berisiko mengalami perubahan kadar serum elektrolit",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Ketidakseimbangan cairan (mis: dehidrasi dan intoksikasi air)",
-        "Kelebihan volume cairan",
-        "Gangguan mekanisme regulasi (mis: diabetes)",
-        "Efek samping prosedur (mis: pembedahan)",
-        "Diare",
-        "Muntah",
-        "Disfungsi ginjal",
-        "Disfungsi regulasi endokrin"
-      ],
       "expected_outcomes": {
         "code": "L.03021",
         "name": "Keseimbangan elektrolit meningkat",
@@ -1845,27 +1880,24 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-ketidakseimbangan-elektrolit/",
+      "risk_factors": [
+        "Ketidakseimbangan cairan (mis: dehidrasi dan intoksikasi air)",
+        "Kelebihan volume cairan",
+        "Gangguan mekanisme regulasi (mis: diabetes)",
+        "Efek samping prosedur (mis: pembedahan)",
+        "Diare",
+        "Muntah",
+        "Disfungsi ginjal",
+        "Disfungsi regulasi endokrin"
+      ]
     },
     "D.0038": {
       "code": "D.0038",
       "name": "Risiko Ketidakstabilan Kadar Glukosa Darah",
       "definition": "Risiko ketidakstabilan kadar glukosa darah merupakan diagnosis keperawatan yang didefinisikan sebagai risiko terhadap variasi kadar glukosa",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Kurang terpapar informasi tentang manajemen diabetes",
-        "Ketidaktepatan pemantauan glukosa darah",
-        "Kurang patuh pada rencana manajemen diabetes",
-        "Manajemen medikasi tidak terkontrol",
-        "Kehamilan",
-        "Periode pertumbuhan cepat",
-        "Stress berlebihan",
-        "Penambahan berat badan",
-        "Kurang dapat menerima diagnosis"
-      ],
       "expected_outcomes": {
         "code": "L.03022",
         "name": "Kestabilan kadar glukosa darah meningkat",
@@ -1901,7 +1933,7 @@
               "Anjurkan monitor kadar glukosa darah secara mandiri",
               "Anjurkan kepatuhan terhadap diet dan olahraga",
               "Ajarkan indikasi dan pentingnya pengujian keton urin, jika perlu",
-              "Ajarkan pengelolaan diabetes (mis: penggunaan insulin, obat oral, monitor asupan cairan, penggantian karbohidrat, dan bantuan professional  kesehatan"
+              "Ajarkan pengelolaan diabetes (mis: penggunaan insulin, obat oral, monitor asupan cairan, penggantian karbohidrat, dan bantuan professional kesehatan"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian insulin, jika perlu",
@@ -1911,7 +1943,7 @@
           }
         },
         {
-          "code": "I.03115",
+          "code": "I.03113",
           "name": "Manajemen Hipoglikemia",
           "tindakan": {
             "observasi": [
@@ -1942,24 +1974,25 @@
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-ketidakstabilan-kadar-glukosa-darah/",
+      "risk_factors": [
+        "Kurang terpapar informasi tentang manajemen diabetes",
+        "Ketidaktepatan pemantauan glukosa darah",
+        "Kurang patuh pada rencana manajemen diabetes",
+        "Manajemen medikasi tidak terkontrol",
+        "Kehamilan",
+        "Periode pertumbuhan cepat",
+        "Stress berlebihan",
+        "Penambahan berat badan",
+        "Kurang dapat menerima diagnosis"
+      ]
     },
     "D.0039": {
       "code": "D.0039",
       "name": "Risiko Syok",
       "definition": "Risiko syok merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami ketidakcukupan aliran darah ke jaringan tubuh",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Hipoksemia",
-        "Hipoksia",
-        "Hipotensi",
-        "Kekurangan volume cairan",
-        "Sepsis",
-        "Sindrom respons inflamasi sistemik (systemic inflammatory response syndrome/SIRS)"
-      ],
       "expected_outcomes": {
         "code": "L.03032",
         "name": "Tingkat syok menurun",
@@ -2032,16 +2065,26 @@
             ],
             "terapeutik": [
               "Atur interval waktu pemantauan sesuai dengan kondisi pasien",
-              "Dokumentasikan hasil pemantauan",
               "Dokumentasikan hasil pemantauan"
             ],
             "edukasi": [
-              "Jelaskan tujuan dan prosedur pemantauan"
+              "Jelaskan tujuan dan prosedur pemantauan",
+              "Dokumentasikan hasil pemantauan"
             ]
           }
         }
       ],
-      "category": "Nutrisi/Cairan"
+      "category": "Nutrisi/Cairan",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-syok/",
+      "risk_factors": [
+        "Hipoksemia",
+        "Hipoksia",
+        "Hipotensi",
+        "Kekurangan volume cairan",
+        "Sepsis",
+        "Sindrom respons inflamasi sistemik (systemic inflammatory response syndrome/SIRS)"
+      ]
     }
   }
 }

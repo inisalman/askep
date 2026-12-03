@@ -15,24 +15,8 @@
           "Mengeluhkan hasrat seksual menurun",
           "Mengungkapkan fungsi seksual berubah",
           "Mengeluh nyeri saat berhubungan seksual (dispareunia)"
-        ],
-        "objective": [
-          "Tidak tersedia"
         ]
       },
-      "related_factors": [
-        "Perubahan fungsi/struktur tubuh (mis: kehamilan, baru melahirkan, obat-obatan, pembedahan, anomali, proses penyakit, trauma, radiasi)",
-        "Perubahan biopsikososial seksualitas",
-        "Ketiadaan model peran",
-        "Model peran tidak dapat mempengaruhi",
-        "Kurang privasi",
-        "Ketiadaan pasangan",
-        "Kesalahan informasi",
-        "Kelainan seksual (mis: hubungan penuh kekerasan)",
-        "Konflik nilai",
-        "Penganiayaan fisik (mis: kekerasan dalam rumah tangga)",
-        "Kurang terpapar informasi"
-      ],
       "expected_outcomes": {
         "code": "L.07055",
         "name": "Fungsi seksual membaik",
@@ -57,158 +41,6 @@
             ],
             "terapeutik": [
               "Sediakan materi dan media Pendidikan Kesehatan",
-              "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-              "Berikan kesempatan untuk bertanya",
-              "Fasilitasi kesadaran keluarga terhadap anak dan remaja serta pengaruh media"
-            ],
-            "edukasi": [
-              "Jelaskan anatomi dan fisiologi sistem reproduksi laki-laki dan perempuan",
-              "Jelaskan perkembangan seksualitas sepanjang siklus kehidupan",
-              "Jelaskan perkembangan emosi masa anak dan remaja",
-              "Jelaskan pengaruh tekanan kelompok dan sosial terhadap aktivitas seksual",
-              "Jelaskan konsekuensi negatif mengasuh anak pada usia dini (mis: kemiskinan, kehilangan karir dan Pendidikan)",
-              "Jelaskan risiko tertular penyakit menular seksual dan AIDS akibat seks bebas",
-              "Anjurkan orang tua menjadi educator seksualitas bagi anak-anaknya",
-              "Anjurkan anak/remaja tidak melakukan aktivitas seksual di luar nikah",
-              "Ajarkan keterampilan komunikasi asertif untuk menolak tekanan teman sebaya dan sosial dalam aktivitas seksual"
-            ]
-          }
-        },
-        {
-          "code": "I.07214",
-          "name": "Konseling Seksualitas",
-          "tindakan": {
-            "observasi": [
-              "Identifikasi tingkat pengetahuan, masalah sistem reproduksi, masalah seksualitas, dan penyakit menular seksual",
-              "Identifikasi waktu disfungsi seksual dan kemungkinan penyebab",
-              "Monitor stres, kecemasan, depresi, dan penyebab disfungsi seksual"
-            ],
-            "terapeutik": [
-              "Fasilitasi komunikasi antara pasien dan pasangan",
-              "Berikan kesempatan kepada pasangan untuk menceritakan permasalahan seksual",
-              "Berikan pujian terhadap perilaku yang benar",
-              "Berikan saran yang sesuai kebutuhan pasangan dengan menggunakan Bahasa yang mudah diterima, dipahami, dan tidak menghakimi"
-            ],
-            "edukasi": [
-              "Jelaskan efek pengobatan,  Kesehatan dan penyakit terhadap disfungsi seksual",
-              "Informasikan pentingnya modifikasi pada aktivitas seksual"
-            ],
-            "kolaborasi": [
-              "Kolaborasi dengan spesialis seksologi, jika perlu"
-            ]
-          }
-        }
-      ],
-      "category": "Reproduksi dan Seksualitas"
-    },
-    "D.0070": {
-      "code": "D.0070",
-      "name": "Kesiapan Persalinan",
-      "definition": "Pola mempersiapkan, mempertahankan, dan memperkuat proses kehamilan dan persalinan serta perawatan bayi baru lahir",
-      "signs_and_symptoms": {
-        "subjective": [
-          "Menyatakan keinginan untuk menerapkan gaya hidup yang tepat untuk persalinan",
-          "Menyatakan keinginan untuk menerapkan penatalaksanaan gejala ketidaknyamanan selama persalinan",
-          "Menyatakan rasa percaya diri menjalani persalinan"
-        ],
-        "objective": [
-          "Tidak tersedia"
-        ]
-      },
-      "related_factors": [],
-      "expected_outcomes": {
-        "code": "L.07059",
-        "name": "Status antepartum membaik",
-        "criteria": [
-          "Kelekatan emosional dengan janin meningkat",
-          "Koping dengan ketidaknyamanan kehamilan meningkat",
-          "Nausea menurun",
-          "Muntah menurun",
-          "Edema menurun",
-          "Nyeri abdomen menurun",
-          "Nyeri epigastric menurun",
-          "Perdarahan vagina menurun",
-          "Konstipasi menurun",
-          "Berat badan membaik",
-          "Tekanan darah membaik",
-          "Hemoglobin membaik"
-        ]
-      },
-      "interventions": [
-        {
-          "code": "I.12437",
-          "name": "Edukasi Persalinan",
-          "tindakan": {
-            "observasi": [
-              "Identifikasi tingkat pengetahuan ibu",
-              "Identifikasi pemahaman ibu tentang persalinan"
-            ],
-            "terapeutik": [
-              "Sediakan materi dan media Pendidikan Kesehatan",
-              "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-              "Berikan kesempatan untuk bertanya",
-              "Berikan reinforcement positif terhadap perubahan perilaku ibu"
-            ],
-            "edukasi": [
-              "Jelaskan metode persalinan yang ibu inginkan",
-              "Jelaskan persiapan dan tempat persalinan",
-              "Anjurkan ibu mengikuti kelas ibu hamil pada usia  kehamilan lebih dari 36 minggu",
-              "Anjurkan ibu menggunakan Teknik manajemen nyeri persalinan tiap kala",
-              "Anjurkan ibu cukup nutrisi",
-              "Ajarkan Teknik relaksasi untuk meredakan kecemasan dan ketidaknyamanan persalinan",
-              "Ajarkan ibu cara mengenali tanda-tanda persalinan"
-            ]
-          }
-        }
-      ],
-      "category": "Reproduksi dan Seksualitas"
-    },
-    "D.0071": {
-      "code": "D.0071",
-      "name": "Pola Seksual Tidak Efektif",
-      "definition": "Pola seksual tidak efektif merupakan diagnosis keperawatan yang didefinisikan sebagai kekhawatiran individu melakukan hubungan seksual yang..",
-      "signs_and_symptoms": {
-        "subjective": [
-          "Mengeluh sulit melakukan aktivitas seksual",
-          "Mengungkapkan aktivitas seksual berubah",
-          "Mengungkapkan perilaku seksual berubah",
-          "Orientasi seksual berubah"
-        ],
-        "objective": [
-          "Tidak tersedia"
-        ]
-      },
-      "related_factors": [
-        "Kurang privasi",
-        "Ketiadaan pasangan",
-        "Konflik orientasi seksual",
-        "Takut hamil",
-        "Ketakutan terindeksi penyakit menular seksual",
-        "Hambatan hubungan dengan pasangan",
-        "Kurang terpapar informasi tentang seksualitas",
-        "Masalah = Pola seksual tidak efektif",
-        "Tanda/gejala = mengeluh sulit melakukan aktivitas seksual, dst",
-        "d.d = dibuktikan dengan"
-      ],
-      "expected_outcomes": {
-        "code": "L.07056",
-        "name": "Identitas seksual membaik",
-        "criteria": [
-          "Menunjukkan pendirian seksual yang jelas meningkat",
-          "Integrasi orientasi seksual ke dalam kehidupan sehari-hari meningkat",
-          "Menyusun Batasan-batasan sesuai jenis kelamin"
-        ]
-      },
-      "interventions": [
-        {
-          "code": "I.12447",
-          "name": "Edukasi Seksualitas",
-          "tindakan": {
-            "observasi": [
-              "Identifikasi kesiapan dan kemampuan menerima informasi"
-            ],
-            "terapeutik": [
-              "Sediakan materi dan media Pendidikan  Kesehatan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan untuk bertanya",
               "Fasilitasi kesadaran keluarga terhadap anak dan remaja serta pengaruh media"
@@ -251,34 +83,173 @@
           }
         }
       ],
-      "category": "Reproduksi dan Seksualitas"
+      "category": "Reproduksi dan Seksualitas",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/disfungsi-seksual/",
+      "related_factors": [
+        "Perubahan fungsi/struktur tubuh (mis: kehamilan, baru melahirkan, obat-obatan, pembedahan, anomali, proses penyakit, trauma, radiasi)",
+        "Perubahan biopsikososial seksualitas",
+        "Ketiadaan model peran",
+        "Model peran tidak dapat mempengaruhi",
+        "Kurang privasi",
+        "Ketiadaan pasangan",
+        "Kesalahan informasi",
+        "Kelainan seksual (mis: hubungan penuh kekerasan)",
+        "Konflik nilai",
+        "Penganiayaan fisik (mis: kekerasan dalam rumah tangga)",
+        "Kurang terpapar informasi"
+      ]
+    },
+    "D.0070": {
+      "code": "D.0070",
+      "name": "Kesiapan Persalinan",
+      "definition": "Pola mempersiapkan, mempertahankan, dan memperkuat proses kehamilan dan persalinan serta perawatan bayi baru lahir",
+      "signs_and_symptoms": {
+        "subjective": [
+          "Menyatakan keinginan untuk menerapkan gaya hidup yang tepat untuk persalinan",
+          "Menyatakan keinginan untuk menerapkan penatalaksanaan gejala ketidaknyamanan selama persalinan",
+          "Menyatakan rasa percaya diri menjalani persalinan"
+        ]
+      },
+      "expected_outcomes": {
+        "code": "L.07059",
+        "name": "Status antepartum membaik",
+        "criteria": [
+          "Kelekatan emosional dengan janin meningkat",
+          "Koping dengan ketidaknyamanan kehamilan meningkat",
+          "Nausea menurun",
+          "Muntah menurun",
+          "Edema menurun",
+          "Nyeri abdomen menurun",
+          "Nyeri epigastric menurun",
+          "Perdarahan vagina menurun",
+          "Konstipasi menurun",
+          "Berat badan membaik",
+          "Tekanan darah membaik",
+          "Hemoglobin membaik"
+        ]
+      },
+      "interventions": [
+        {
+          "code": "I.12437",
+          "name": "Edukasi Persalinan",
+          "tindakan": {
+            "observasi": [
+              "Identifikasi tingkat pengetahuan ibu",
+              "Identifikasi pemahaman ibu tentang persalinan"
+            ],
+            "terapeutik": [
+              "Sediakan materi dan media Pendidikan Kesehatan",
+              "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
+              "Berikan kesempatan untuk bertanya",
+              "Berikan reinforcement positif terhadap perubahan perilaku ibu"
+            ],
+            "edukasi": [
+              "Jelaskan metode persalinan yang ibu inginkan",
+              "Jelaskan persiapan dan tempat persalinan",
+              "Anjurkan ibu mengikuti kelas ibu hamil pada usia kehamilan lebih dari 36 minggu",
+              "Anjurkan ibu menggunakan Teknik manajemen nyeri persalinan tiap kala",
+              "Anjurkan ibu cukup nutrisi",
+              "Ajarkan Teknik relaksasi untuk meredakan kecemasan dan ketidaknyamanan persalinan",
+              "Ajarkan ibu cara mengenali tanda-tanda persalinan"
+            ]
+          }
+        }
+      ],
+      "category": "Reproduksi dan Seksualitas",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-persalinan/"
+    },
+    "D.0071": {
+      "code": "D.0071",
+      "name": "Pola Seksual Tidak Efektif",
+      "definition": "Pola seksual tidak efektif merupakan diagnosis keperawatan yang didefinisikan sebagai kekhawatiran individu melakukan hubungan seksual yang..",
+      "signs_and_symptoms": {
+        "subjective": [
+          "Mengeluh sulit melakukan aktivitas seksual",
+          "Mengungkapkan aktivitas seksual berubah",
+          "Mengungkapkan perilaku seksual berubah",
+          "Orientasi seksual berubah"
+        ]
+      },
+      "expected_outcomes": {
+        "code": "L.07056",
+        "name": "Identitas seksual membaik",
+        "criteria": [
+          "Menunjukkan pendirian seksual yang jelas meningkat",
+          "Integrasi orientasi seksual ke dalam kehidupan sehari-hari meningkat",
+          "Menyusun Batasan-batasan sesuai jenis kelamin"
+        ]
+      },
+      "interventions": [
+        {
+          "code": "I.12447",
+          "name": "Edukasi Seksualitas",
+          "tindakan": {
+            "observasi": [
+              "Identifikasi kesiapan dan kemampuan menerima informasi"
+            ],
+            "terapeutik": [
+              "Sediakan materi dan media Pendidikan Kesehatan",
+              "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
+              "Berikan kesempatan untuk bertanya",
+              "Fasilitasi kesadaran keluarga terhadap anak dan remaja serta pengaruh media"
+            ],
+            "edukasi": [
+              "Jelaskan anatomi dan fisiologi sistem reproduksi laki-laki dan perempuan",
+              "Jelaskan perkembangan seksualitas sepanjang siklus kehidupan",
+              "Jelaskan perkembangan emosi masa anak dan remaja",
+              "Jelaskan pengaruh tekanan kelompok dan sosial terhadap aktivitas seksual",
+              "Jelaskan konsekuensi negatif mengasuh anak pada usia dini (mis: kemiskinan, kehilangan karir dan Pendidikan)",
+              "Jelaskan risiko tertular penyakit menular seksual dan AIDS akibat seks bebas",
+              "Anjurkan orang tua menjadi educator seksualitas bagi anak-anaknya",
+              "Anjurkan anak/remaja tidak melakukan aktivitas seksual di luar nikah",
+              "Ajarkan keterampilan komunikasi asertif untuk menolak tekanan teman sebaya dan sosial dalam aktivitas seksual"
+            ]
+          }
+        },
+        {
+          "code": "I.07214",
+          "name": "Konseling Seksualitas",
+          "tindakan": {
+            "observasi": [
+              "Identifikasi tingkat pengetahuan, masalah sistem reproduksi, masalah seksualitas, dan penyakit menular seksual",
+              "Identifikasi waktu disfungsi seksual dan kemungkinan penyebab",
+              "Monitor stres, kecemasan, depresi, dan penyebab disfungsi seksual"
+            ],
+            "terapeutik": [
+              "Fasilitasi komunikasi antara pasien dan pasangan",
+              "Berikan kesempatan kepada pasangan untuk menceritakan permasalahan seksual",
+              "Berikan pujian terhadap perilaku yang benar",
+              "Berikan saran yang sesuai kebutuhan pasangan dengan menggunakan Bahasa yang mudah diterima, dipahami, dan tidak menghakimi"
+            ],
+            "edukasi": [
+              "Jelaskan efek pengobatan, Kesehatan dan penyakit terhadap disfungsi seksual",
+              "Informasikan pentingnya modifikasi pada aktivitas seksual"
+            ],
+            "kolaborasi": [
+              "Kolaborasi dengan spesialis seksologi, jika perlu"
+            ]
+          }
+        }
+      ],
+      "category": "Reproduksi dan Seksualitas",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/pola-seksual-tidak-efektif/",
+      "related_factors": [
+        "Kurang privasi",
+        "Ketiadaan pasangan",
+        "Konflik orientasi seksual",
+        "Takut hamil",
+        "Ketakutan terindeksi penyakit menular seksual",
+        "Hambatan hubungan dengan pasangan",
+        "Kurang terpapar informasi tentang seksualitas"
+      ]
     },
     "D.0072": {
       "code": "D.0072",
       "name": "Risiko Disfungsi Seksual",
       "definition": "Risiko disfungsi seksual merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami perubahan fungsi seksual selama fase..",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Gangguan neurologi",
-        "Gangguan urologi",
-        "Gangguan endokrin",
-        "Keganasan",
-        "Faktor ginekologi (mis: kehamilan, pasca persalinan)",
-        "Efek agen farmakologis",
-        "Depresi",
-        "Kecemasan",
-        "Penganiayaan psikologis/seksual",
-        "Penyalahgunaan obat/zat",
-        "Konflik hubungan",
-        "Kurangnya privasi",
-        "Pola seksual pasangan menyimpang",
-        "Ketiadaan pasangan",
-        "Ketidakadekuatan edukasi",
-        "Konflik nilai personal dalam keluarga, budaya, dan agama"
-      ],
       "expected_outcomes": {
         "code": "L.07055",
         "name": "Fungsi seksual membaik",
@@ -336,7 +307,7 @@
               "Berikan saran yang sesuai kebutuhan pasangan dengan menggunakan Bahasa yang mudah diterima, dipahami, dan tidak menghakimi"
             ],
             "edukasi": [
-              "Jelaskan efek pengobatan,  Kesehatan dan penyakit terhadap disfungsi seksual",
+              "Jelaskan efek pengobatan, Kesehatan dan penyakit terhadap disfungsi seksual",
               "Informasikan pentingnya modifikasi pada aktivitas seksual"
             ],
             "kolaborasi": [
@@ -345,25 +316,32 @@
           }
         }
       ],
-      "category": "Reproduksi dan Seksualitas"
+      "category": "Reproduksi dan Seksualitas",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-disfungsi-seksual/",
+      "risk_factors": [
+        "Gangguan neurologi",
+        "Gangguan urologi",
+        "Gangguan endokrin",
+        "Keganasan",
+        "Faktor ginekologi (mis: kehamilan, pasca persalinan)",
+        "Efek agen farmakologis",
+        "Depresi",
+        "Kecemasan",
+        "Penganiayaan psikologis/seksual",
+        "Penyalahgunaan obat/zat",
+        "Konflik hubungan",
+        "Kurangnya privasi",
+        "Pola seksual pasangan menyimpang",
+        "Ketiadaan pasangan",
+        "Ketidakadekuatan edukasi",
+        "Konflik nilai personal dalam keluarga, budaya, dan agama"
+      ]
     },
     "D.0073": {
       "code": "D.0073",
       "name": "Risiko Kehamilan Tidak Dikehendaki",
       "definition": "Berisiko mengalami kehamilan yang tidak diharapkan baik karena alasan waktu yang tidak tepat atau karena kehamilan yang tidak diinginkan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Pemerkosaan",
-        "Hubungan seksual sedarah (incest)",
-        "Gangguan jiwa",
-        "Kegagalan penggunaan alat kontrasepsi",
-        "Kekerasan dalam rumah tangga (KDRT)",
-        "Tidak menggunakan alat kontrasepsi",
-        "Faktor sosial-ekonomi"
-      ],
       "expected_outcomes": {
         "code": "L.07057",
         "name": "Penerimaan kehamilan meningkat",
@@ -389,10 +367,10 @@
               "Berikan kesempatan untuk bertanya",
               "Lakukan penapisan pada ibu dan pasangan untuk penggunaan alat kontrasepsi",
               "Lakukan pemeriksaan fisik",
-              "Fasilitasi ibu dan pasangan dalam mengambil keputusan menggunakan alat kontrasepsi"
+              "Fasilitasi ibu dan pasangan dalam mengambil keputusan menggunakan alat kontrasepsi",
+              "Diskusikan pertimbangan agama, budaya, perkembangan, sosial ekonomi terhadap pemilihan alat kontrasepsi"
             ],
             "edukasi": [
-              "Diskusikan pertimbangan agama, budaya, perkembangan, sosial ekonomi terhadap pemilihan alat kontrasepsi",
               "Jelaskan tentang sistem reproduksi",
               "Jelaskan metode-metode alat kontrasepsi",
               "Jelaskan aktivitas seksual setelah mengikuti program KB"
@@ -405,25 +383,38 @@
           "tindakan": {
             "observasi": [
               "Identifikasi nilai-nilai dan keyakinan terhadap kehamilan",
-              "Identifikasi pilihan terhadap  kehamilannya"
+              "Identifikasi pilihan terhadap kehamilannya"
             ],
             "terapeutik": [
               "Fasilitasi mengungkapkan perasaan",
-              "Fasilitasi mengembangkan Teknik penyelesaian masalah",
-              "Berikan konseling kehamilan",
-              "Fasilitasi mengidentifikasi sistem pendukung",
-              "Rujuk jika mengalami komplikasi kehamilan"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai dan keyakinan yang keliru terhadap kehamilan",
               "Diskusikan konflik yang terjadi dengan adanya kehamilan",
+              "Fasilitasi mengembangkan Teknik penyelesaian masalah",
+              "Berikan konseling kehamilan",
+              "Fasilitasi mengidentifikasi sistem pendukung"
+            ],
+            "edukasi": [
               "Informasikan pentingnya meningkatkan status nutrisi selama kehamilan",
               "Informasikan perubahan yang terjadi selama kehamilan"
+            ],
+            "kolaborasi": [
+              "Rujuk jika mengalami komplikasi kehamilan"
             ]
           }
         }
       ],
-      "category": "Reproduksi dan Seksualitas"
+      "category": "Reproduksi dan Seksualitas",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-kehamilan-tidak-dikehendaki/",
+      "risk_factors": [
+        "Pemerkosaan",
+        "Hubungan seksual sedarah (incest)",
+        "Gangguan jiwa",
+        "Kegagalan penggunaan alat kontrasepsi",
+        "Kekerasan dalam rumah tangga (KDRT)",
+        "Tidak menggunakan alat kontrasepsi",
+        "Faktor sosial-ekonomi"
+      ]
     }
   }
 }

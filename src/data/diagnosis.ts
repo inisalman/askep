@@ -31,12 +31,14 @@ export interface Diagnosis {
   tipe: 'Aktual' | 'Risiko' | 'Promosi Kesehatan';
   keluhan: string[]; // Keywords untuk pencarian
   tandaGejala?: {
-    subjektif: string[];
-    objektif: string[];
+    subjektif?: string[] | null;
+    objektif?: string[] | null;
+    kelompok?: { nama: string; subjektif?: string[]; objektif?: string[] }[];
   };
   faktorRisiko?: string[];
   faktorTerkait?: string[];
   kondisiKlinis?: string[];
+  sumber?: string;
   slki: Luaran;
   siki: Intervensi[];
 }
@@ -53,6 +55,7 @@ export function searchDiagnoses(query: string): Diagnosis[] {
   if (!normalizedQuery) return [];
 
   return diagnosisData.filter(diagnosis =>
+    diagnosis.kode.toLowerCase() === normalizedQuery ||
     diagnosis.keluhan.some(k =>
       k.toLowerCase().includes(normalizedQuery) ||
       normalizedQuery.includes(k.toLowerCase())

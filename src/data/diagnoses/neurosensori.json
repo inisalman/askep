@@ -18,11 +18,6 @@
           "Bradikardia dan/atau takikardia"
         ]
       },
-      "related_factors": [
-        "Cidera pada medulla spinalis",
-        "Pembedahan medulla spinalis pada T7 keatas",
-        "Proses keganasan pada medulla spinalis"
-      ],
       "expected_outcomes": {
         "code": "L.06053",
         "name": "Status neurologis membaik",
@@ -63,7 +58,14 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/disrefleksia-otonom/",
+      "related_factors": [
+        "Cidera pada medulla spinalis",
+        "Pembedahan medulla spinalis pada T7 keatas",
+        "Proses keganasan pada medulla spinalis"
+      ]
     },
     "D.0062": {
       "code": "D.0062",
@@ -81,18 +83,6 @@
           "Tidak mampu melakukan kemampuan yang dipelajari sebelumnya"
         ]
       },
-      "related_factors": [
-        "Ketidakadekuatan stimulasi intelektual",
-        "Gangguan sirkulasi ke otak",
-        "Gangguan volume cairan dan/atau elektrolit",
-        "Proses penuaan",
-        "Hipoksia",
-        "Gangguan neurologis (mis: EEG positif, cidera kepala, gangguan kejang)",
-        "Efek agen farmakologis",
-        "Penyalahgunaan zat",
-        "Faktor psikologis (mis: kecemasan, depresi, stress berlebihan, berduka, gangguan tidur)",
-        "Distraksi lingkungan"
-      ],
       "expected_outcomes": {
         "code": "L.09079",
         "name": "Memori meningkat",
@@ -119,14 +109,16 @@
               "Stimulasi memori dengan mengulang pikiran yang terakhir kali diucapkan, jika perlu",
               "Koreksi kesalahan orientasi",
               "Fasilitasi mengingat Kembali pengalaman masa lalu, jika perlu",
+              "Fasilitasi tugas pembelajaran (mis: mengingat informasi verbal dan gambar)",
               "Fasilitasi kemampuan konsentrasi (mis: bermain kartu pasangan), jika perlu",
-              "Stimulasi menggunakan memori pada peristiwa yang baru terjadi (mis: bertanya ke mana saja ia pergi akhir-akhir ini), jika perlu",
-              "Rujuk pada terapi okupasi, jika perlu"
+              "Stimulasi menggunakan memori pada peristiwa yang baru terjadi (mis: bertanya ke mana saja ia pergi akhir-akhir ini), jika perlu"
             ],
             "edukasi": [
-              "Fasilitasi tugas pembelajaran (mis: mengingat informasi verbal dan gambar)",
               "Jelaskan tujuan dan prosedur Latihan",
               "Ajarkan Teknik memori yang tepat (mis: imajinasi visual, perangkat mnemonic, permainan memori, isyarat memori, Teknik asosiasi, membuat daftar, computer, papan nama)"
+            ],
+            "kolaborasi": [
+              "Rujuk pada terapi okupasi, jika perlu"
             ]
           }
         },
@@ -157,7 +149,21 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-memori/",
+      "related_factors": [
+        "Ketidakadekuatan stimulasi intelektual",
+        "Gangguan sirkulasi ke otak",
+        "Gangguan volume cairan dan/atau elektrolit",
+        "Proses penuaan",
+        "Hipoksia",
+        "Gangguan neurologis (mis: EEG positif, cidera kepala, gangguan kejang)",
+        "Efek agen farmakologis",
+        "Penyalahgunaan zat",
+        "Faktor psikologis (mis: kecemasan, depresi, stress berlebihan, berduka, gangguan tidur)",
+        "Distraksi lingkungan"
+      ]
     },
     "D.0063": {
       "code": "D.0063",
@@ -174,23 +180,6 @@
           "Makanan tertinggal di rongga mulut"
         ]
       },
-      "related_factors": [
-        "Gangguan serebrovaskular",
-        "Gangguan saraf kranialis",
-        "Paralisis serebral",
-        "Akalasia",
-        "Abnormalitas laring",
-        "Abnormalitas orofaring",
-        "Anomali jalan napas atas",
-        "Defek anatomik kongenital",
-        "Defek laring",
-        "Defek nasal",
-        "Defek rongga nasofaring",
-        "Defek trakea",
-        "Refluk gastroesofagus",
-        "Obstruksi mekanis",
-        "Prematuritas"
-      ],
       "expected_outcomes": {
         "code": "L.06052",
         "name": "Status menelan membaik",
@@ -217,7 +206,7 @@
               "Atur posisi yang nyaman untuk makan/minum",
               "Lakukan oral hygiene sebelum makan, jika perlu",
               "Letakkan makanan di sisi mata yang sehat",
-              "Sediakan sedotan untuk  minum, sesuai kebutuhan",
+              "Sediakan sedotan untuk minum, sesuai kebutuhan",
               "Siapkan makanan dengan suhu yang meningkatkan nafsu makan",
               "Sediakan makanan dan minuman yang disukai",
               "Berikan bantuan saat makan/minum sesuai tingkat kemandirian, jika perlu",
@@ -264,7 +253,26 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-menelan/",
+      "related_factors": [
+        "Gangguan serebrovaskular",
+        "Gangguan saraf kranialis",
+        "Paralisis serebral",
+        "Akalasia",
+        "Abnormalitas laring",
+        "Abnormalitas orofaring",
+        "Anomali jalan napas atas",
+        "Defek anatomik kongenital",
+        "Defek laring",
+        "Defek nasal",
+        "Defek rongga nasofaring",
+        "Defek trakea",
+        "Refluk gastroesofagus",
+        "Obstruksi mekanis",
+        "Prematuritas"
+      ]
     },
     "D.0064": {
       "code": "D.0064",
@@ -281,13 +289,6 @@
           "Fluktuasi aktivitas psikomotorik"
         ]
       },
-      "related_factors": [
-        "Delirium",
-        "Demensia",
-        "Fluktuasi siklus tidur-bangun",
-        "Usia lebih dari 60 tahun",
-        "Penyalahgunaan zat"
-      ],
       "expected_outcomes": {
         "code": "L.06054",
         "name": "Tingkat konfusi menurun",
@@ -349,10 +350,10 @@
             "terapeutik": [
               "Pertahankan lingkungan yang aman",
               "Lakukan Tindakan keselamatan Ketika tidak dapat mengontrol perilaku (mis: limit setting, pembatasan wilayah, pengekangan fisik, seklusi)",
+              "Diskusikan perasaan dan respons terhadap halusinasi",
               "Hindari perdebatan tentang validitas halusinasi"
             ],
             "edukasi": [
-              "Diskusikan perasaan dan respons terhadap halusinasi",
               "Anjurkan memonitor sendiri situasi terjadinya halusinasi",
               "Anjurkan bicara pada orang yang dipercaya untuk memberi dukungan dan umpan balik korektif terhadap halusinasi",
               "Anjurkan melakukan distraksi (mis: mendengarkan music, melakukan aktivitas dan Teknik relaksasi)",
@@ -395,7 +396,16 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/konfusi-akut/",
+      "related_factors": [
+        "Delirium",
+        "Demensia",
+        "Fluktuasi siklus tidur-bangun",
+        "Usia lebih dari 60 tahun",
+        "Penyalahgunaan zat"
+      ]
     },
     "D.0065": {
       "code": "D.0065",
@@ -414,11 +424,6 @@
           "Respon terhadap stimulus berubah"
         ]
       },
-      "related_factors": [
-        "Cidera otak (mis: kerusakan kardiovaskular, penyakit neurologis, trauma, tumor)",
-        "Psikosis Korsakoff",
-        "Demensia multi infark"
-      ],
       "expected_outcomes": {
         "code": "L.06054",
         "name": "Tingkat konfusi menurun",
@@ -480,11 +485,11 @@
               "Sediakan lingkungan aman, nyaman, konsisten, dan rendah stimulus (mis: music tenang, dekorasi sederhana, pencahayaan memadai, makan Bersama pasien lain)",
               "Orientasikan waktu, tempat, dan orang",
               "Gunakan distraksi untuk mengatasi masalah perilaku",
+              "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
               "Fasilitasi orientasi dengan simbol-simbol (mis: dekorasi, papan petunjuk, foto diberi nama, huruf besar)",
               "Libatkan kegiatan individua tau kelompok sesuai kemampuan kognitif dan minat"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
               "Anjurkan memperbanyak istirahat",
               "Ajarkan keluarga cara perawatan demensia"
             ]
@@ -518,7 +523,14 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/konfusi-kronis/",
+      "related_factors": [
+        "Cidera otak (mis: kerusakan kardiovaskular, penyakit neurologis, trauma, tumor)",
+        "Psikosis Korsakoff",
+        "Demensia multi infark"
+      ]
     },
     "D.0066": {
       "code": "D.0066",
@@ -537,14 +549,6 @@
           "Refleks neurologis terganggu"
         ]
       },
-      "related_factors": [
-        "Lesi menempati ruang (mis: space-occupaying lesion – akibat tumor, abses)",
-        "Gangguan metabolisme (mis: akibat hiponatremia, ensefalofati uremikum, ensefalopati hepatikum, ketoasidosis diabetic, septikemia)",
-        "Edema serebral (mis: akibat cidera kepala [hematoma epidural, hematoma subdural, hematoma subarachnoid, hematoma intraserebral], stroke iskemik, stroke hemoragik, hipoksia, ensefalopati iskemik, pasca operasi)",
-        "Peningkatan tekanan vena (mis: akibat thrombosis sinus vena serebral, gagal jantung, thrombosis/obstruksi vena jugularis atau vena kava superior)",
-        "Obstruksi aliran cairan serebrospinalis",
-        "Hipertensi intrakranial idiopatik"
-      ],
       "expected_outcomes": {
         "code": "L.06049",
         "name": "Kapasitas adaptif intrakranial meningkat",
@@ -627,26 +631,22 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/penurunan-kapasitas-adaptif-intrakranial/",
+      "related_factors": [
+        "Lesi menempati ruang (mis: space-occupaying lesion – akibat tumor, abses)",
+        "Gangguan metabolisme (mis: akibat hiponatremia, ensefalofati uremikum, ensefalopati hepatikum, ketoasidosis diabetic, septikemia)",
+        "Edema serebral (mis: akibat cidera kepala [hematoma epidural, hematoma subdural, hematoma subarachnoid, hematoma intraserebral], stroke iskemik, stroke hemoragik, hipoksia, ensefalopati iskemik, pasca operasi)",
+        "Peningkatan tekanan vena (mis: akibat thrombosis sinus vena serebral, gagal jantung, thrombosis/obstruksi vena jugularis atau vena kava superior)",
+        "Obstruksi aliran cairan serebrospinalis",
+        "Hipertensi intrakranial idiopatik"
+      ]
     },
     "D.0067": {
       "code": "D.0067",
       "name": "Risiko Disfungsi Neurovaskuler Perifer",
       "definition": "Berisiko mengalami gangguan sirkulasi, sensasi, dan pergerakan pada ekstremitas",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Hiperglikemia",
-        "Obstruksi vaskuler",
-        "Fraktur",
-        "Imobilisasi",
-        "Penekanan mekanis (mis: torniket, gips, balutan, restraint)",
-        "Pembedahan ortopedi",
-        "Trauma",
-        "Luka bakar"
-      ],
       "expected_outcomes": {
         "code": "L.06051",
         "name": "Neurovaskuler perifer meningkat",
@@ -733,33 +733,24 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-disfungsi-neurovaskuler-perifer/",
+      "risk_factors": [
+        "Hiperglikemia",
+        "Obstruksi vaskuler",
+        "Fraktur",
+        "Imobilisasi",
+        "Penekanan mekanis (mis: torniket, gips, balutan, restraint)",
+        "Pembedahan ortopedi",
+        "Trauma",
+        "Luka bakar"
+      ]
     },
     "D.0068": {
       "code": "D.0068",
       "name": "Risiko Konfusi Akut",
       "definition": "Berisiko mengalami gangguan kesadaran, perhatian, kognisi, dan persepsi yang reversible dan terjadi dalam periode waktu singkat",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Usia di atas 60 tahun",
-        "Perubahan fungsi kognitif",
-        "Perubahan siklus tidur – bangun",
-        "Dehidrasi",
-        "Demensia",
-        "Riwayat stroke",
-        "Gangguan fungsi metabolik (mis: azotemia, penurunan hemoglobin, ketidakseimbangan elektrolit, peningkatan nitrogen urea darah [BUN]/kreatinin)",
-        "Gangguan mobilitas",
-        "Penggunaan restraint yang tidak tepat",
-        "Infeksi",
-        "Malnutrisi",
-        "Nyeri",
-        "Efek agen farmakologis",
-        "Deprivasi sensori",
-        "Penyalahgunaan zat"
-      ],
       "expected_outcomes": {
         "code": "L.06054",
         "name": "Tingkat konfusi menurun",
@@ -783,13 +774,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -821,11 +812,11 @@
               "Sediakan lingkungan aman, nyaman, konsisten, dan rendah stimulus (mis: music tenang, dekorasi sederhana, pencahayaan memadai, makan Bersama pasien lain)",
               "Orientasikan waktu, tempat, dan orang",
               "Gunakan distraksi untuk mengatasi masalah perilaku",
+              "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
               "Fasilitasi orientasi dengan simbol-simbol (mis: dekorasi, papan petunjuk, foto diberi nama, huruf besar)",
               "Libatkan kegiatan individua tau kelompok sesuai kemampuan kognitif dan minat"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam merencanakan, menyediakan, dan mengevaluasi perawatan",
               "Anjurkan memperbanyak istirahat",
               "Ajarkan keluarga cara perawatan demensia"
             ]
@@ -858,7 +849,26 @@
           }
         }
       ],
-      "category": "Neurosensori"
+      "category": "Neurosensori",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-konfusi-akut/",
+      "risk_factors": [
+        "Usia di atas 60 tahun",
+        "Perubahan fungsi kognitif",
+        "Perubahan siklus tidur – bangun",
+        "Dehidrasi",
+        "Demensia",
+        "Riwayat stroke",
+        "Gangguan fungsi metabolik (mis: azotemia, penurunan hemoglobin, ketidakseimbangan elektrolit, peningkatan nitrogen urea darah [BUN]/kreatinin)",
+        "Gangguan mobilitas",
+        "Penggunaan restraint yang tidak tepat",
+        "Infeksi",
+        "Malnutrisi",
+        "Nyeri",
+        "Efek agen farmakologis",
+        "Deprivasi sensori",
+        "Penyalahgunaan zat"
+      ]
     }
   }
 }

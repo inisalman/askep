@@ -7,29 +7,10 @@
       "name": "Gangguan Integritas Kulit/Jaringan",
       "definition": "Kerusakan kulit (dermis dan/atau epidermis) atau jaringan (membran mukosa, kornea, fasia, otot, tendon, tulang, kartilago, kapsul sendi, dan/atau ligamen).",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Kerusakan jaringan dan/atau lapisan kulit"
         ]
       },
-      "related_factors": [
-        "Perubahan sirkulasi",
-        "Perubahan status nutrisi (kelebihan atau kekurangan)",
-        "Kekurangan/kelebihan volume cairan",
-        "Penurunan mobilitas",
-        "Bahan kimia iritatif",
-        "Suhu lingkungan yang ekstrim",
-        "Faktor mekanis (mis: penekanan pada tonjolan tulang, gesekan) atau faktor elektris (elektrodiatermi, energi listrik bertegangan tinggi)",
-        "Efek samping terapi radiasi",
-        "Kelembaban",
-        "Proses penuaan",
-        "Neuropati perifer",
-        "Perubahan pigmentasi",
-        "Perubahan hormonal",
-        "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
-      ],
       "expected_outcomes": {
         "code": "L.14125",
         "name": "Integritas kulit/jaringan meningkat",
@@ -99,30 +80,35 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/gangguan-integritas-kulit-jaringan/",
+      "related_factors": [
+        "Perubahan sirkulasi",
+        "Perubahan status nutrisi (kelebihan atau kekurangan)",
+        "Kekurangan/kelebihan volume cairan",
+        "Penurunan mobilitas",
+        "Bahan kimia iritatif",
+        "Suhu lingkungan yang ekstrim",
+        "Faktor mekanis (mis: penekanan pada tonjolan tulang, gesekan) atau faktor elektris (elektrodiatermi, energi listrik bertegangan tinggi)",
+        "Efek samping terapi radiasi",
+        "Kelembaban",
+        "Proses penuaan",
+        "Neuropati perifer",
+        "Perubahan pigmentasi",
+        "Perubahan hormonal",
+        "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
+      ]
     },
     "D.0130": {
       "code": "D.0130",
       "name": "Hipertermia",
       "definition": "Hipertermia merupakan diagnosis keperawatan yang didefinisikan sebagai suhu tubuh meningkat diatas rentang normal tubuh.",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Suhu tubuh diatas nilai normal"
         ]
       },
-      "related_factors": [
-        "Dehidrasi",
-        "Terpapar lingkungan panas",
-        "Proses penyakit (mis: infeksi, kanker)",
-        "Ketidaksesuaian pakaian dengan suhu lingkungan",
-        "Peningkatan laju metabolisme",
-        "Respon trauma",
-        "Aktivitas berlebihan",
-        "Penggunaan inkubator"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Termoregulasi membaik",
@@ -186,12 +172,12 @@
               "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
               "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
               "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-              "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+              "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
             ],
             "edukasi": [
               "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian antipiretik, jika perlu"
@@ -199,38 +185,31 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/hipertermia/",
+      "related_factors": [
+        "Dehidrasi",
+        "Terpapar lingkungan panas",
+        "Proses penyakit (mis: infeksi, kanker)",
+        "Ketidaksesuaian pakaian dengan suhu lingkungan",
+        "Peningkatan laju metabolisme",
+        "Respon trauma",
+        "Aktivitas berlebihan",
+        "Penggunaan inkubator"
+      ]
     },
     "D.0131": {
       "code": "D.0131",
       "name": "Hipotermia",
       "definition": "Hipotermia merupakan diagnosis keperawatan yang didefinisikan sebagai suhu tubuh berada dibawah rentang normal tubuh",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Kulit teraba dingin",
           "Menggigil",
           "Suhu tubuh dibawah nilai normal"
         ]
       },
-      "related_factors": [
-        "Kerusakan hipotalamus",
-        "Konsumsi alkohol",
-        "Berat badan ekstrim",
-        "Kekurangan lemak subkutan",
-        "Terpapar suhu lingkungan rendah",
-        "Malnutrisi",
-        "Pemakaian pakaian tipis",
-        "Penurunan laju metabolisme",
-        "Tidak beraktivitas",
-        "Transfer panas (mis: konduksi, konveksi, evaporasi, radiasi)",
-        "Trauma",
-        "Proses penuaan",
-        "Efek agen farmakologis",
-        "Kurang terpapar informasi tentang pencegahan hipotermia"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Termoregulasi membaik",
@@ -288,7 +267,25 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/hipotermia/",
+      "related_factors": [
+        "Kerusakan hipotalamus",
+        "Konsumsi alkohol",
+        "Berat badan ekstrim",
+        "Kekurangan lemak subkutan",
+        "Terpapar suhu lingkungan rendah",
+        "Malnutrisi",
+        "Pemakaian pakaian tipis",
+        "Penurunan laju metabolisme",
+        "Tidak beraktivitas",
+        "Transfer panas (mis: konduksi, konveksi, evaporasi, radiasi)",
+        "Trauma",
+        "Proses penuaan",
+        "Efek agen farmakologis",
+        "Kurang terpapar informasi tentang pencegahan hipotermia"
+      ]
     },
     "D.0132": {
       "code": "D.0132",
@@ -308,14 +305,6 @@
           "Perilaku agresif/amuk"
         ]
       },
-      "related_factors": [
-        "Ketidakmampuan mengendalikan dorongan marah",
-        "Stimulus lingkungan",
-        "Konflik interpersonal",
-        "Perubahan status mental",
-        "Putus obat",
-        "Penyalahgunaan zat/alkohol"
-      ],
       "expected_outcomes": {
         "code": "L.09076",
         "name": "Kontrol diri meningkat",
@@ -336,7 +325,7 @@
           "name": "Manajemen Keselamatan Lingkungan",
           "tindakan": {
             "observasi": [
-              "Identifikasi kebutuhan  keselamatan (mis: kondisi fisik, fungsi kognitif, dan Riwayat perilaku)",
+              "Identifikasi kebutuhan keselamatan (mis: kondisi fisik, fungsi kognitif, dan Riwayat perilaku)",
               "Monitor perubahan status keselamatan lingkungan"
             ],
             "terapeutik": [
@@ -365,8 +354,7 @@
             ],
             "terapeutik": [
               "Fasilitasi pengisian kuesioner self-report (mis: beck depression inventory, skala status fungsional), jika perlu",
-              "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)",
-              "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
+              "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)"
             ],
             "edukasi": [
               "Jelaskan tentang gangguan mood dan penanganannya",
@@ -377,7 +365,8 @@
               "Ajarkan keterampilan koping dan penyelesaian masalah baru"
             ],
             "kolaborasi": [
-              "Kolaborasi pemberian obat, jika perlu"
+              "Kolaborasi pemberian obat, jika perlu",
+              "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
             ]
           }
         },
@@ -419,6 +408,7 @@
               "Identifikasi harapan untuk mengendalikan perilaku"
             ],
             "terapeutik": [
+              "Diskusikan tanggung jawab terhadap perilaku",
               "Jadwalkan kegiatan terstruktur",
               "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
               "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -433,13 +423,22 @@
               "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
             ],
             "edukasi": [
-              "Diskusikan tanggung jawab terhadap perilaku",
               "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
             ]
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/perilaku-kekerasan/",
+      "related_factors": [
+        "Ketidakmampuan mengendalikan dorongan marah",
+        "Stimulus lingkungan",
+        "Konflik interpersonal",
+        "Perubahan status mental",
+        "Putus obat",
+        "Penyalahgunaan zat/alkohol"
+      ]
     },
     "D.0133": {
       "code": "D.0133",
@@ -454,25 +453,6 @@
           "Waktu penyembuhan yang memanjang"
         ]
       },
-      "related_factors": [
-        "Skor klasifikasi status fisik American Society of Anesthesiologists (ASA) ≥ 3",
-        "Hiperglikemia",
-        "Edema pada lokasi pembedahan",
-        "Prosedur pembedahan ekstensif (luas)",
-        "Usia ekstrem",
-        "Riwayat perlambatan penyembuhan luka",
-        "Gangguan mobilitas",
-        "Malnutrisi",
-        "Obesitas",
-        "Infeksi luka perioperatif",
-        "Mual/muntah persisten",
-        "Respon emosional pascaoperasi",
-        "Pemanjangan proses operasi",
-        "Gangguan psikologis pascaoperasi",
-        "Kontaminasi bedah",
-        "Trauma pada luka operasi",
-        "Efek agen farmakologis"
-      ],
       "expected_outcomes": {
         "code": "L.14129",
         "name": "Pemulihan pascabedah meningkat",
@@ -527,6 +507,14 @@
               "Berikan makanan tinggi kalori dan tinggi protein",
               "Berikan suplemen makanan, jika perlu",
               "Hentikan pemberian makan melalui selang nasogastik jika asupan oral dapat ditoleransi"
+            ],
+            "edukasi": [
+              "Ajarkan posisi duduk, jika mampu",
+              "Ajarkan diet yang diprogramkan"
+            ],
+            "kolaborasi": [
+              "Kolaborasi pemberian medikasi sebelum makan (mis: Pereda nyeri, antiemetik), jika perlu",
+              "Kolaborasi dengan ahli gizi untuk menentukan jumlah kalori dan jenis nutrien yang dibutuhkan, jika perlu"
             ]
           }
         },
@@ -537,13 +525,13 @@
             "observasi": [
               "Identifikasi lokasi, karakteristik, durasi, frekuensi, kualitas, intensitas nyeri",
               "Identifikasi skala nyeri",
+              "Idenfitikasi respon nyeri non verbal",
               "Identifikasi faktor yang memperberat dan memperingan nyeri",
               "Identifikasi pengetahuan dan keyakinan tentang nyeri",
               "Identifikasi pengaruh budaya terhadap respon nyeri",
               "Identifikasi pengaruh nyeri pada kualitas hidup",
               "Monitor keberhasilan terapi komplementer yang sudah diberikan",
-              "Monitor efek samping penggunaan analgetik",
-              "Idenfitikasi respon nyeri non verbal"
+              "Monitor efek samping penggunaan analgetik"
             ],
             "terapeutik": [
               "Berikan Teknik nonfarmakologis untuk mengurangi nyeri (mis: TENS, hypnosis, akupresur, terapi music, biofeedback, terapi pijat, aromaterapi, Teknik imajinasi terbimbing, kompres hangat/dingin, terapi bermain)",
@@ -597,22 +585,33 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/perlambatan-pemulihan-pascabedah/",
+      "related_factors": [
+        "Skor klasifikasi status fisik American Society of Anesthesiologists (ASA) ≥ 3",
+        "Hiperglikemia",
+        "Edema pada lokasi pembedahan",
+        "Prosedur pembedahan ekstensif (luas)",
+        "Usia ekstrem",
+        "Riwayat perlambatan penyembuhan luka",
+        "Gangguan mobilitas",
+        "Malnutrisi",
+        "Obesitas",
+        "Infeksi luka perioperatif",
+        "Mual/muntah persisten",
+        "Respon emosional pascaoperasi",
+        "Pemanjangan proses operasi",
+        "Gangguan psikologis pascaoperasi",
+        "Kontaminasi bedah",
+        "Trauma pada luka operasi",
+        "Efek agen farmakologis"
+      ]
     },
     "D.0134": {
       "code": "D.0134",
       "name": "Risiko Alergi",
       "definition": "Risiko alergi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami stimulasi respon imunitas yang berlebihan akibat..",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Makanan (mis: alpukat, pisang, kiwi, kacang, makanan olahan laut, buah tropis, jamur)",
-        "Terpapar zat alergen (mis: zat kimia, agen farmakologis)",
-        "Terpapar alergen lingkungan (mis: debu, serbuk sari)",
-        "Sengatan serangga"
-      ],
       "expected_outcomes": {
         "code": "L.14131",
         "name": "Respon alergi lokal menurunRespon alergi sistemik menurun",
@@ -631,7 +630,7 @@
               "Monitor pemahaman pasien dan keluarga tentang alergi"
             ],
             "terapeutik": [
-              "Sediakan materi dan media Pendidikan  Kesehatan",
+              "Sediakan materi dan media Pendidikan Kesehatan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Fasilitasi mengenali penyebab alergi",
               "Berikan kesempatan pasien dan keluarga bertanya"
@@ -666,23 +665,20 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-alergi/",
+      "risk_factors": [
+        "Makanan (mis: alpukat, pisang, kiwi, kacang, makanan olahan laut, buah tropis, jamur)",
+        "Terpapar zat alergen (mis: zat kimia, agen farmakologis)",
+        "Terpapar alergen lingkungan (mis: debu, serbuk sari)",
+        "Sengatan serangga"
+      ]
     },
     "D.0135": {
       "code": "D.0135",
       "name": "Risiko Bunuh Diri",
       "definition": "Risiko melakukan upaya menyakiti diri sendiri untuk mengakhiri kehidupan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Gangguan perilaku (mis: euphoria mendadak setelah depresi, perilaku mencari senjata berbahaya, membeli obat dalam jumlah banyak, membuat surat warisan)",
-        "Demografi (mis: lansia, status perceraian, janda/duda, ekonomi rendah, pengangguran)",
-        "Gangguan fisik (mis: nyeri kronis, penyakit terminal)",
-        "Masalah sosial (mis: berduka, tidak berdaya, putus asa, kesepian, kehilangan hubungan yang penting, isolasi sosial)",
-        "Gangguan psikologis (mis: penganiayaan masa kanak-kanak, riwayat bunuh diri sebelumnya, remaja homoseksual, gangguan psikiatrik, penyakit psikiatrik, penyalahgunaan zat)"
-      ],
       "expected_outcomes": {
         "code": "L.09076",
         "name": "Verbalisasi keinginan bunuh diri menurunVerbalisasi isyarat bunuh diri menurunVerbalisasi ancaman bunuh diri menurunVerbalisasi rencana bunuh diri menurun",
@@ -706,19 +702,19 @@
             ],
             "terapeutik": [
               "Fasilitasi pengisian kuesioner self-report (mis: beck depression inventory, skala status fungsional), jika perlu",
-              "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)",
-              "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
+              "Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis: sandsack, terapi seni, aktivitas fisik)"
             ],
             "edukasi": [
               "Jelaskan tentang gangguan mood dan penanganannya",
               "Anjurkan berperan aktif dalam pengobatan dan rehabilitasi, jika perlu",
-              "Anjurkan rawat inap sesuai indikasi (mis: risiko  keselamatan, deficit perawatan diri, sosial)",
+              "Anjurkan rawat inap sesuai indikasi (mis: risiko keselamatan, deficit perawatan diri, sosial)",
               "Ajarkan mengenali pemicu gangguan mood (mis: situasi stres, masalah fisik)",
               "Ajarkan memonitor mood secara mandiri (mis: skala tingkat 1 – 10, membuat jurnal)",
               "Ajarkan keterampilan koping dan penyelesaian masalah baru"
             ],
             "kolaborasi": [
-              "Kolaborasi pemberian obat, jika perlu"
+              "Kolaborasi pemberian obat, jika perlu",
+              "Rujuk untuk psikoterapi (mis: perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu"
             ]
           }
         },
@@ -734,56 +730,45 @@
             ],
             "terapeutik": [
               "Libatkan dalam perencanaan perawatan mandiri",
+              "Libatkan keluarga dalam perencanaan perawatan",
               "Lakukan pendekatan langsung dan tidak menghakimi saat membahas bunuh diri",
-              "Berikan lingkungan dengan pengamanan ketat dan mudah dipantau (mis: tempat tidur dekat ruang  perawat)",
+              "Berikan lingkungan dengan pengamanan ketat dan mudah dipantau (mis: tempat tidur dekat ruang perawat)",
               "Tingkatkan pengawasan pada kondisi tertentu (mis: rapat staf, pergantian shift)",
               "Lakukan intervensi perlindungan (mis: pembatasan area, pengekangan fisik), jika diperlukan",
               "Hindari diskusi berulang tentang bunuh diri sebelumnya, diskusi berorientasi pada masa sekarang dan masa depan",
-              "Pastikan obat ditelan",
-              "Latih pencegahan risiko bunuh diri (mis: latihan asertif, relaksasi otot progresif)",
-              "Rujuk ke pelayanan kesehatan mental, jika perlu"
+              "Diskusikan rencana menghadapi ide bunuh diri di masa depan (mis: orang yang dihubungi, ke mana mencari bantuan)",
+              "Pastikan obat ditelan"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam perencanaan perawatan",
-              "Diskusikan rencana menghadapi ide bunuh diri di masa depan (mis: orang yang dihubungi, ke mana mencari bantuan)",
               "Anjurkan mendiskusikan perasaan yang dialami kepada orang lain",
               "Anjurkan menggunakan sumber pendukung (mis: layanan spiritual, penyedia layanan)",
               "Jelaskan tindakan pencegahan bunuh diri kepada keluarga atau orang terdekat",
-              "Informasikan sumber daya masyarakat dan program yang tersedia"
+              "Informasikan sumber daya masyarakat dan program yang tersedia",
+              "Latih pencegahan risiko bunuh diri (mis: latihan asertif, relaksasi otot progresif)"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian obat antiansietas, atau antipsikotik, sesuai indikasi",
-              "Kolaborasi tindakan keselamatan kepada PPA"
+              "Kolaborasi tindakan keselamatan kepada PPA",
+              "Rujuk ke pelayanan kesehatan mental, jika perlu"
             ]
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-bunuh-diri/",
+      "risk_factors": [
+        "Gangguan perilaku (mis: euphoria mendadak setelah depresi, perilaku mencari senjata berbahaya, membeli obat dalam jumlah banyak, membuat surat warisan)",
+        "Demografi (mis: lansia, status perceraian, janda/duda, ekonomi rendah, pengangguran)",
+        "Gangguan fisik (mis: nyeri kronis, penyakit terminal)",
+        "Masalah sosial (mis: berduka, tidak berdaya, putus asa, kesepian, kehilangan hubungan yang penting, isolasi sosial)",
+        "Gangguan psikologis (mis: penganiayaan masa kanak-kanak, riwayat bunuh diri sebelumnya, remaja homoseksual, gangguan psikiatrik, penyakit psikiatrik, penyalahgunaan zat)"
+      ]
     },
     "D.0136": {
       "code": "D.0136",
       "name": "Risiko Cedera",
       "definition": "berisiko mengalami bahaya atau kerusakan fisik yang menyebabkan seseorang tidak lagi sepenuhnya sehat atau dalam kondisi baik",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Terpapar patogen",
-        "Terpapar zat kimia toksik",
-        "Terpapar agen nosokomial",
-        "Ketidakamanan transportasi",
-        "Ketidaknormalan profil darah",
-        "Perubahan orientasi afektif",
-        "Perubahan sensasi",
-        "Disfungsi autoimun",
-        "Disfungsi biokimia",
-        "Hipoksia jaringan",
-        "Kegagalan mekanisme pertahanan tubuh",
-        "Malnutrisi",
-        "Perubahan fungsi psikomotor",
-        "Perubahan fungsi kognitif"
-      ],
       "expected_outcomes": {
         "code": "L.14136",
         "name": "Kejadian cedera menurunLuka/lecet menurun",
@@ -835,52 +820,44 @@
               "Pastikan barang-barang pribadi mudah dijangkau",
               "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
               "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
               "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-            ],
-            "edukasi": [
               "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
               "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
               "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+            ],
+            "edukasi": [
               "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
               "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
             ]
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-cedera/",
+      "risk_factors": [
+        "Terpapar patogen",
+        "Terpapar zat kimia toksik",
+        "Terpapar agen nosokomial",
+        "Ketidakamanan transportasi",
+        "Ketidaknormalan profil darah",
+        "Perubahan orientasi afektif",
+        "Perubahan sensasi",
+        "Disfungsi autoimun",
+        "Disfungsi biokimia",
+        "Hipoksia jaringan",
+        "Kegagalan mekanisme pertahanan tubuh",
+        "Malnutrisi",
+        "Perubahan fungsi psikomotor",
+        "Perubahan fungsi kognitif"
+      ]
     },
     "D.0137": {
       "code": "D.0137",
       "name": "Risiko Cedera Pada Ibu",
       "definition": "Berisiko mengalami bahaya atau kerusakan fisik pada ibu selama masa kehamilan sampai dengan proses persalinan.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Besarnya ukuran janin",
-        "Malposisi janin (posisi posterior)",
-        "Induksi persalinan",
-        "Persalinan lama kala I, II, dan III",
-        "Disfungsi uterus",
-        "Efek metode/intervensi bedah selama persalinan",
-        "Kurangnya dukungan keluarga dan orang tua",
-        "Kurang adekuatnya observasi dan antisipasi",
-        "Keterlambatan pengambilan keputusan dan manajemen",
-        "Skrining dan perawatan prenatal yang tidak adekuat",
-        "Kecemasan berlebihan pada proses persalinan",
-        "Riwayat cedera pada persalinan sebelumnya",
-        "Usia ibu (< 15 tahun atau > 35 tahun)",
-        "Paritas banyak",
-        "Perubahan hormonal",
-        "Perubahan postur tubuh",
-        "Ketuban pecah",
-        "Proses infeksi",
-        "Penyakit penyerta",
-        "Masalah kontraksi"
-      ],
       "expected_outcomes": {
         "code": "L.14136",
         "name": "Kejadian cedera menurunLuka/lecet menurun",
@@ -910,14 +887,14 @@
               "Pastikan barang-barang pribadi mudah dijangkau",
               "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
               "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
               "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-            ],
-            "edukasi": [
               "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
               "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
               "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+            ],
+            "edukasi": [
               "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
               "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
             ]
@@ -947,14 +924,14 @@
               "Lakukan resusitasi neonatal, jika perlu",
               "Fasilitasi ibu pulih dari anestesi, jika perlu",
               "Motivasi interaksi orang tua dengan bayi baru lahir segera setelah persalinan",
-              "Dokumentasikan prosedur (mis: anestesi, forsep, ekstraksi vakum, tekanan suprapubic, manuver McRobert, resusitasi neonatal)",
-              "Koordinasi dengan tim untuk standby (mis: neonatologis, perawat intensif neonatal, anetesiologis)"
+              "Dokumentasikan prosedur (mis: anestesi, forsep, ekstraksi vakum, tekanan suprapubic, manuver McRobert, resusitasi neonatal)"
             ],
             "edukasi": [
               "Jelaskan prosedur Tindakan yang akan dilakukan",
               "Jelaskan karakteristik bayi baru lahir yang terkait dengan kelahiran berisiko tinggi (mis: memar dan tanda forceps)"
             ],
             "kolaborasi": [
+              "Koordinasi dengan tim untuk standby (mis: neonatologis, perawat intensif neonatal, anetesiologis)",
               "Kolaborasi pemberian anestesi maternal, sesuai kebutuhan"
             ]
           }
@@ -970,12 +947,12 @@
               "Monitor status fisik dan psikososial selama kehamilan"
             ],
             "terapeutik": [
-              "Damping ibu saat merasa cemas"
-            ],
-            "edukasi": [
+              "Damping ibu saat merasa cemas",
               "Diskusikan seksualitas aman selama hamil",
               "Diskusikan ketidaknyamanan selama hamil",
-              "Diskusikan persiapan persalinan dan kelahiran",
+              "Diskusikan persiapan persalinan dan kelahiran"
+            ],
+            "edukasi": [
               "Jelaskan risiko janin mengalami kelahiran prematur",
               "Informasikan kemungkinan intervensi selama proses kelahiran (mis: pemantauan janin elektronik intrapartum, induksi, perawatan SC)",
               "Anjurkan melakukan perawatan diri untuk meningkatkan Kesehatan",
@@ -990,39 +967,36 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
-    },
-    "D.0138": {
-      "code": "D.0138",
-      "name": "Risiko Cedera Pada Janin",
-      "definition": "Berisiko mengalami bahaya atau kerusakan fisik pada janin selama proses kehamilan dan persalinan.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-cedera-pada-ibu/",
+      "risk_factors": [
         "Besarnya ukuran janin",
         "Malposisi janin (posisi posterior)",
         "Induksi persalinan",
         "Persalinan lama kala I, II, dan III",
         "Disfungsi uterus",
-        "Kecemasan yang berlebihan tentang proses persalinan",
-        "Riwayat persalinan sebelumnya",
+        "Efek metode/intervensi bedah selama persalinan",
+        "Kurangnya dukungan keluarga dan orang tua",
+        "Kurang adekuatnya observasi dan antisipasi",
+        "Keterlambatan pengambilan keputusan dan manajemen",
+        "Skrining dan perawatan prenatal yang tidak adekuat",
+        "Kecemasan berlebihan pada proses persalinan",
+        "Riwayat cedera pada persalinan sebelumnya",
         "Usia ibu (< 15 tahun atau > 35 tahun)",
         "Paritas banyak",
-        "Efek metode/intervensi bedah selama persalinan",
-        "Nyeri pada abdomen",
-        "Nyeri pada jalan lahir",
-        "Penggunaan alat bantu persalinan",
-        "Kelelahan",
-        "Merokok",
-        "Efek agen farmakologis",
-        "Pengaruh budaya",
-        "Pola makan yang tidak sehat",
-        "Faktor ekonomi",
-        "Konsumsi alkohol",
-        "Terpapar zat teratogen"
-      ],
+        "Perubahan hormonal",
+        "Perubahan postur tubuh",
+        "Ketuban pecah",
+        "Proses infeksi",
+        "Penyakit penyerta",
+        "Masalah kontraksi"
+      ]
+    },
+    "D.0138": {
+      "code": "D.0138",
+      "name": "Risiko Cedera Pada Janin",
+      "definition": "Berisiko mengalami bahaya atau kerusakan fisik pada janin selama proses kehamilan dan persalinan.",
       "expected_outcomes": {
         "code": "L.14136",
         "name": "Kejadian cedera menurunLuka/lecet menurun",
@@ -1075,14 +1049,14 @@
               "Pastikan barang-barang pribadi mudah dijangkau",
               "Pertahankan posisi tempat tidur di posisi terendah saat digunakan",
               "Pastikan roda tempat tidur atau kursi roda dalam kondisi terkunci",
-              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan  Kesehatan",
+              "Gunakan pengaman tempat tidur sesuai dengan kebijakan fasilitas pelayanan Kesehatan",
               "Pertimbangkan penggunaan alarm elektronik pribadi atau alarm sensor pada tempat tidur atau kursi",
-              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
-            ],
-            "edukasi": [
               "Diskusikan mengenai latihan dan terapi fisik yang diperlukan",
               "Diskusikan mengenai alat bantu mobilitas yang sesuai (mis: tongkat atau alat bantu jalan)",
               "Diskusikan Bersama anggota keluarga yang dapat mendampingi pasien",
+              "Tingkatkan frekuensi observasi dan pengawasan pasien, sesuai kebutuhan"
+            ],
+            "edukasi": [
               "Jelaskan alasan intervensi pencegahan jatuh ke pasien dan keluarga",
               "Anjurkan berganti posisi secara perlahan dan duduk selama beberapa menit sebelum berdiri"
             ]
@@ -1115,33 +1089,37 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-cedera-pada-janin/",
+      "risk_factors": [
+        "Besarnya ukuran janin",
+        "Malposisi janin (posisi posterior)",
+        "Induksi persalinan",
+        "Persalinan lama kala I, II, dan III",
+        "Disfungsi uterus",
+        "Kecemasan yang berlebihan tentang proses persalinan",
+        "Riwayat persalinan sebelumnya",
+        "Usia ibu (< 15 tahun atau > 35 tahun)",
+        "Paritas banyak",
+        "Efek metode/intervensi bedah selama persalinan",
+        "Nyeri pada abdomen",
+        "Nyeri pada jalan lahir",
+        "Penggunaan alat bantu persalinan",
+        "Kelelahan",
+        "Merokok",
+        "Efek agen farmakologis",
+        "Pengaruh budaya",
+        "Pola makan yang tidak sehat",
+        "Faktor ekonomi",
+        "Konsumsi alkohol",
+        "Terpapar zat teratogen"
+      ]
     },
     "D.0139": {
       "code": "D.0139",
       "name": "Risiko Gangguan Integritas Kulit/Jaringan",
       "definition": "berisiko mengalami kerusakan kulit (dermis dan/atau epidermis) atau jaringan (membran mukosa, kornea, fasia, otot, tendon, tulang, kartilago, kapsul sendi dan/atau ligamen)",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Perubahan sirkulasi",
-        "Perubahan status nutrisi (kelebihan atau kekurangan)",
-        "Kekurangan/kelebihan volume cairan",
-        "Penurunan mobilitas",
-        "Bahan kimia iritatif",
-        "Suhu lingkungan yang ekstrem",
-        "Faktor mekanis (mis: penekanan, gesekan) atau faktor elektris (elektrodiatermi, energi listrik bertegangan tinggi)",
-        "Terapi radiasi",
-        "Kelembaban",
-        "Proses penuaan",
-        "Neuropati perifer",
-        "Perubahan pigmentasi",
-        "Perubahan hormonal",
-        "Penekanan pada tonjolan tulang",
-        "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
-      ],
       "expected_outcomes": {
         "code": "L.14125",
         "name": "Integritas kulit/jaringan meningkat",
@@ -1178,36 +1156,31 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-gangguan-integritas-kulit-jaringan/",
+      "risk_factors": [
+        "Perubahan sirkulasi",
+        "Perubahan status nutrisi (kelebihan atau kekurangan)",
+        "Kekurangan/kelebihan volume cairan",
+        "Penurunan mobilitas",
+        "Bahan kimia iritatif",
+        "Suhu lingkungan yang ekstrem",
+        "Faktor mekanis (mis: penekanan, gesekan) atau faktor elektris (elektrodiatermi, energi listrik bertegangan tinggi)",
+        "Terapi radiasi",
+        "Kelembaban",
+        "Proses penuaan",
+        "Neuropati perifer",
+        "Perubahan pigmentasi",
+        "Perubahan hormonal",
+        "Penekanan pada tonjolan tulang",
+        "Kurang terpapar informasi tentang upaya mempertahankan/melindungi integritas jaringan"
+      ]
     },
     "D.0140": {
       "code": "D.0140",
       "name": "Risiko Hipotermia",
       "definition": "Berisiko mengalami kegagalan termoregulasi yang dapat mengakibatkan suhu tubuh berada di bawah rentang normal",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Berat badan ekstrem",
-        "Kerusakan hipotalamus",
-        "Konsumsi alkohol",
-        "Kurangnya lapisan lemak subkutan",
-        "Suhu lingkungan rendah",
-        "Malnutrisi",
-        "Pemakaian pakaian yang tipis",
-        "Penurunan laju metabolisme",
-        "Terapi radiasi",
-        "Tidak beraktivitas",
-        "Transfer panas (mis: konduksi, konveksi, evaporasi, radiasi)",
-        "Trauma",
-        "Prematuritas",
-        "Penuaan",
-        "Bayi baru lahir",
-        "Berat badan lahir rendah",
-        "Kurang terpapar informasi tentang pencegahan hipotermia",
-        "Efek agen farmakologis"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Termoregulasi membaik",
@@ -1244,7 +1217,7 @@
           "name": "Regulasi Temperatur",
           "tindakan": {
             "observasi": [
-              "Monitor suhu tubuh  bayi sampai stabil (36,5 – 37,5°C)",
+              "Monitor suhu tubuh bayi sampai stabil (36,5 – 37,5°C)",
               "Monitor suhu tubuh anak tiap 2 jam, jika perlu",
               "Monitor tekanan darah, frekuensi pernapasan dan nadi",
               "Monitor warna dan suhu kulit",
@@ -1263,12 +1236,12 @@
               "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
               "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
               "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-              "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+              "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
             ],
             "edukasi": [
               "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian antipiretik, jika perlu"
@@ -1276,27 +1249,34 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-hipotermia/",
+      "risk_factors": [
+        "Berat badan ekstrem",
+        "Kerusakan hipotalamus",
+        "Konsumsi alkohol",
+        "Kurangnya lapisan lemak subkutan",
+        "Suhu lingkungan rendah",
+        "Malnutrisi",
+        "Pemakaian pakaian yang tipis",
+        "Penurunan laju metabolisme",
+        "Terapi radiasi",
+        "Tidak beraktivitas",
+        "Transfer panas (mis: konduksi, konveksi, evaporasi, radiasi)",
+        "Trauma",
+        "Prematuritas",
+        "Penuaan",
+        "Bayi baru lahir",
+        "Berat badan lahir rendah",
+        "Kurang terpapar informasi tentang pencegahan hipotermia",
+        "Efek agen farmakologis"
+      ]
     },
     "D.0141": {
       "code": "D.0141",
       "name": "Risiko Hipotermia Perioperatif",
       "definition": "Berisiko mengalami penurunan suhu tubuh di bawah 36°C secara tiba-tiba yang terjadi satu jam sebelum pembedahan hingga 24 jam setelah pembedahan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Prosedur pembedahan",
-        "Kombinasi anestesi regional dan umum",
-        "Skor American Society of Anestesiologist (ASA) > 1",
-        "Suhu pra-operasi rendah (< 36°C)",
-        "Berat badan naik",
-        "Neuropati diabetik",
-        "Komplikasi kardiovaskuler",
-        "Suhu lingkungan rendah",
-        "Transfer panas (mis: volume tinggi infus yang tidak dihangatkan, irigasi > 2 liter yang tidak dihangatkan)"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Termoregulasi membaik",
@@ -1361,24 +1341,25 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-hipotermia-perioperatif/",
+      "risk_factors": [
+        "Prosedur pembedahan",
+        "Kombinasi anestesi regional dan umum",
+        "Skor American Society of Anestesiologist (ASA) > 1",
+        "Suhu pra-operasi rendah (< 36°C)",
+        "Berat badan naik",
+        "Neuropati diabetik",
+        "Komplikasi kardiovaskuler",
+        "Suhu lingkungan rendah",
+        "Transfer panas (mis: volume tinggi infus yang tidak dihangatkan, irigasi > 2 liter yang tidak dihangatkan)"
+      ]
     },
     "D.0142": {
       "code": "D.0142",
       "name": "Risiko Infeksi",
       "definition": "Risiko infeksi merupakan diagnosis keperawatan yang didefinisikan sebagai berisiko mengalami peningkatan terserang organisme patogenik.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Penyakit kronis (mis: diabetes melitus)",
-        "Efek prosedur invasif",
-        "Malnutrisi",
-        "Peningkatan paparan organisme patogen lingkungan",
-        "Ketidakadekuatan pertahanan tubuh primer (gangguan peristaltik; kerusakan integritas kulit; perubahan sekresi pH; penurunan kerja siliaris; ketuban pecah lama; ketuban pecah sebelum waktunya; merokok; statis cairan tubuh)",
-        "Ketidakadekuatan pertahanan tubuh sekunder (penurunan hemoglobin; imunosupresi; leukopenia; supresi respon inflamasi; vaksinasi tidak adekuat)"
-      ],
       "expected_outcomes": {
         "code": "L.14137",
         "name": "Demam menurunKemerahan menurunNyeri menurunBengkak menurunKadar sel darah putih membaik",
@@ -1403,12 +1384,12 @@
             "terapeutik": [
               "Berikan suntikan pada bayi di bagian paha anterolateral",
               "Dokumentasikan informasi vaksinasi (mis: nama produsen, tanggal kadaluarsa)",
-              "Jadwalkan imunisasi pada interval waktu yang tepat",
-              "Infromasikan imunisasi yang melindungi terhadap penyakit namun saat ini tidak diwajibkan pemerintah (mis: influenza, pneumokokus)"
+              "Jadwalkan imunisasi pada interval waktu yang tepat"
             ],
             "edukasi": [
               "Jelaskan tujuan, manfaat, reaksi yang terjadi, jadwal, dan efek samping",
               "Informasikan imunisasi yang diwajibkan pemerintah (mis: hepatitis B, BCG, difteri, tetanus, pertussis, H. influenza, polio, campak, measles, rubela)",
+              "Infromasikan imunisasi yang melindungi terhadap penyakit namun saat ini tidak diwajibkan pemerintah (mis: influenza, pneumokokus)",
               "Informasikan vaksinasi untuk kejadian khusus (mis: rabies, tetanus)",
               "Informasikan penundaan pemberian imunisasi tidak berarti mengulang jadwal imunisasi Kembali",
               "Informasikan penyedia layanan Pekan Imunisasi Nasional yang menyediakan vaksin gratis"
@@ -1442,35 +1423,22 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-infeksi/",
+      "risk_factors": [
+        "Penyakit kronis (mis: diabetes melitus)",
+        "Efek prosedur invasif",
+        "Malnutrisi",
+        "Peningkatan paparan organisme patogen lingkungan",
+        "Ketidakadekuatan pertahanan tubuh primer (gangguan peristaltik; kerusakan integritas kulit; perubahan sekresi pH; penurunan kerja siliaris; ketuban pecah lama; ketuban pecah sebelum waktunya; merokok; statis cairan tubuh)",
+        "Ketidakadekuatan pertahanan tubuh sekunder (penurunan hemoglobin; imunosupresi; leukopenia; supresi respon inflamasi; vaksinasi tidak adekuat)"
+      ]
     },
     "D.0143": {
       "code": "D.0143",
       "name": "Risiko Jatuh",
       "definition": "Berisiko mengalami kerusakan fisik dan gangguan kesehatan akibat terjatuh.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Usia ≥  65 tahun (pada dewasa) atau ≤ 2 tahun (pada anak)",
-        "Riwayat jatuh",
-        "Anggota gerak bawah prosthesis (buatan)",
-        "Penggunaan alat bantu berjalan",
-        "Penurunan tingkat kesadaran",
-        "Perubahan fungsi kognitif",
-        "Lingkungan tidak aman (mis: licin, gelap, lingkungan asing)",
-        "Kondisi pasca operasi",
-        "Hipotensi ortostatik",
-        "Perubahan kadar glukosa darah",
-        "Anemia",
-        "Kekuatan otot menurun",
-        "Gangguan pendengaran",
-        "Gangguan keseimbangan",
-        "Gangguan penglihatan (mis: glaucoma, katarak, ablasio retina, neuritis optikus)",
-        "Neuropati",
-        "Efek agen farmakologis (mis: sedasi, alkohol, anestesi umum)"
-      ],
       "expected_outcomes": {
         "code": "L.14138",
         "name": "Jatuh dari tempat tidur menurunJatuh saat berdiri menurunJatuh saat duduk menurunJatuh saat berjalan menurun",
@@ -1490,15 +1458,15 @@
               "Identifikasi faktor jatuh (mis: usia > 65 tahun, penurunan tingkat kesadaran, defisit kognitif, hipotensi ortostatik, gangguan keseimbangan, gangguan penglihatan, neuropati)",
               "Identifikasi risiko jatuh setidaknya sekali setiap shift atau sesuai dengan kebijakan institusi",
               "Identifikasi faktor lingkungan yang meningkatkan risiko jatuh (mis: lantai licin, penerangan kurang)",
+              "Hitung risiko jatuh dengan menggunakan skala (mis: fall morse scale, humpty dumpty scale), jika perlu",
               "Monitor kemampuan berpindah dari tempat tidur ke kursi roda dan sebaliknya"
             ],
             "terapeutik": [
-              "Hitung risiko jatuh dengan menggunakan skala (mis: fall morse scale, humpty dumpty scale), jika perlu",
               "Orientasikan ruangan pada pasien dan keluarga",
               "Pastikan roda tempat tidur dan kursi roda selalu dalam kondisi terkunci",
               "Pasang handrail tempat tidur",
               "Atur tempat tidur mekanis pada posisi terendah",
-              "Tempatkan pasien berisiko tinggi jatuh dekat dengan pantauan  perawat dari nurse station",
+              "Tempatkan pasien berisiko tinggi jatuh dekat dengan pantauan perawat dari nurse station",
               "Gunakan alat bantu berjalan (mis: kursi roda, walker)",
               "Dekatkan bel pemanggil dalam jangkauan pasien"
             ],
@@ -1534,49 +1502,33 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-jatuh/",
+      "risk_factors": [
+        "Usia ≥  65 tahun (pada dewasa) atau ≤ 2 tahun (pada anak)",
+        "Riwayat jatuh",
+        "Anggota gerak bawah prosthesis (buatan)",
+        "Penggunaan alat bantu berjalan",
+        "Penurunan tingkat kesadaran",
+        "Perubahan fungsi kognitif",
+        "Lingkungan tidak aman (mis: licin, gelap, lingkungan asing)",
+        "Kondisi pasca operasi",
+        "Hipotensi ortostatik",
+        "Perubahan kadar glukosa darah",
+        "Anemia",
+        "Kekuatan otot menurun",
+        "Gangguan pendengaran",
+        "Gangguan keseimbangan",
+        "Gangguan penglihatan (mis: glaucoma, katarak, ablasio retina, neuritis optikus)",
+        "Neuropati",
+        "Efek agen farmakologis (mis: sedasi, alkohol, anestesi umum)"
+      ]
     },
     "D.0144": {
       "code": "D.0144",
       "name": "Risiko Luka Tekan",
       "definition": "berisiko mengalami cedera lokal pada kulit dan/atau jaringan, biasanya pada tonjolan tulang akibat tekanan dan/atau gesekan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Skor skala Braden Q ≤ 16 (anak) atau skor skala Braden < 18 (dewasa)",
-        "Perubahan fungsi kognitif",
-        "Perubahan sensasi",
-        "Skor ASA (American in Sensation Anesthesiologist) ≥ 2",
-        "Anemia",
-        "Penurunan mobilisasi",
-        "Penurunan kadar albumin",
-        "Penurunan oksigenasi jaringan",
-        "Penurunan perfusi jaringan",
-        "Dehidrasi",
-        "Kulit kering",
-        "Edema",
-        "Peningkatan suhu kulit 1 – 2°C",
-        "Periode imobilisasi yang lama diatas permukaan yang keras (mis: prosedur operasi ≥ 2 jam)",
-        "Usia ≥ 65 tahun",
-        "Beran badan lebih",
-        "Fraktur tungkai",
-        "Riwayat stroke",
-        "Riwayat luka tekan",
-        "Riwayat trauma",
-        "Hipertermi",
-        "Inkontinensia",
-        "Ketidakadekuatan nutrisi",
-        "Skor RAPS (Risk Assesment Pressure Score) rendah",
-        "Klasifikasi fungsional NYHA (New York Heart Association) ≥ 2",
-        "Efek agen farmakologis (mis: anestesi umum, vasopressor, antidepressant, norepinefrin)",
-        "Imobilisasi fisik",
-        "Penekanan di atas tonjolan tulang",
-        "Penurunan tebal lipatan kulit trisep",
-        "Kulit bersisik",
-        "Gesekan permukaan kulit"
-      ],
       "expected_outcomes": {
         "code": "L.14125",
         "name": "Kerusakan jaringan menurunKerusakan lapisan kulit menurun",
@@ -1650,32 +1602,47 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-luka-tekan/",
+      "risk_factors": [
+        "Skor skala Braden Q ≤ 16 (anak) atau skor skala Braden < 18 (dewasa)",
+        "Perubahan fungsi kognitif",
+        "Perubahan sensasi",
+        "Skor ASA (American in Sensation Anesthesiologist) ≥ 2",
+        "Anemia",
+        "Penurunan mobilisasi",
+        "Penurunan kadar albumin",
+        "Penurunan oksigenasi jaringan",
+        "Penurunan perfusi jaringan",
+        "Dehidrasi",
+        "Kulit kering",
+        "Edema",
+        "Peningkatan suhu kulit 1 – 2°C",
+        "Periode imobilisasi yang lama diatas permukaan yang keras (mis: prosedur operasi ≥ 2 jam)",
+        "Usia ≥ 65 tahun",
+        "Beran badan lebih",
+        "Fraktur tungkai",
+        "Riwayat stroke",
+        "Riwayat luka tekan",
+        "Riwayat trauma",
+        "Hipertermi",
+        "Inkontinensia",
+        "Ketidakadekuatan nutrisi",
+        "Skor RAPS (Risk Assesment Pressure Score) rendah",
+        "Klasifikasi fungsional NYHA (New York Heart Association) ≥ 2",
+        "Efek agen farmakologis (mis: anestesi umum, vasopressor, antidepressant, norepinefrin)",
+        "Imobilisasi fisik",
+        "Penekanan di atas tonjolan tulang",
+        "Penurunan tebal lipatan kulit trisep",
+        "Kulit bersisik",
+        "Gesekan permukaan kulit"
+      ]
     },
     "D.0145": {
       "code": "D.0145",
       "name": "Risiko Mutilasi Diri",
       "definition": "Berisiko sengaja mencederai diri yang menyebabkan kerusakan fisik untuk memperoleh pemulihan ketegangan",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Perkembangan remaja",
-        "Individu autistik",
-        "Gangguan kepribadian",
-        "Penyakit keturunan",
-        "Penganiayaan (mis: fisik, psikologis, seksual)",
-        "Gangguan hubungan interpersonal",
-        "Perceraian keluarga",
-        "Keterlambatan perkembangan",
-        "Riwayat perilaku mencederai diri",
-        "Ancaman kehilangan hubungan yang bermakna",
-        "Ketidakmampuan mengungkapkan ketegangan secara verbal",
-        "Ketidakmampuan mengatasi masalah",
-        "Harga diri rendah",
-        "Peningkatan ketegangan yang tidak dapat ditoleransi"
-      ],
       "expected_outcomes": {
         "code": "L.09076",
         "name": "Verbalisasi melukai diri sendiri menurun\\Alam perasaan depresi menurunPerilaku agresif menurun",
@@ -1725,18 +1692,18 @@
             "terapeutik": [
               "Ciptakan lingkungan yang terbuka untuk membuat kontrak perilaku",
               "Fasilitasi pembuatan kontrak tertulis",
-              "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
-              "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
-              "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu"
-            ],
-            "edukasi": [
-              "Diskusikan perilaku  Kesehatan yang ingin diubah",
+              "Diskusikan perilaku Kesehatan yang ingin diubah",
               "Diskusikan tujuan positif jangka pendek dan jangka Panjang yang realistis dan dapat dicapai",
               "Diskusikan pengembangan rencana perilaku positif",
               "Diskusikan cara mengamati perilaku (mis: tabel kemajuan perilaku)",
               "Diskusikan penghargaan yang diinginkan Ketika tujuan tercapai, jika perlu",
               "Diskusikan konsekuensi atau sanksi tidak memenuhi kontrak",
-              "Libatkan keluarga dalam proses kontrak, jika perlu",
+              "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
+              "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
+              "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu",
+              "Libatkan keluarga dalam proses kontrak, jika perlu"
+            ],
+            "edukasi": [
               "Anjurkan menuliskan tujuan sendiri, jika perlu"
             ]
           }
@@ -1772,35 +1739,30 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-mutilasi-diri/",
+      "risk_factors": [
+        "Perkembangan remaja",
+        "Individu autistik",
+        "Gangguan kepribadian",
+        "Penyakit keturunan",
+        "Penganiayaan (mis: fisik, psikologis, seksual)",
+        "Gangguan hubungan interpersonal",
+        "Perceraian keluarga",
+        "Keterlambatan perkembangan",
+        "Riwayat perilaku mencederai diri",
+        "Ancaman kehilangan hubungan yang bermakna",
+        "Ketidakmampuan mengungkapkan ketegangan secara verbal",
+        "Ketidakmampuan mengatasi masalah",
+        "Harga diri rendah",
+        "Peningkatan ketegangan yang tidak dapat ditoleransi"
+      ]
     },
     "D.0146": {
       "code": "D.0146",
       "name": "Risiko Perilaku Kekerasan",
       "definition": "Berisiko membahayakan secara fisik, emosi, dan/atau seksual pada diri sendiri atau orang lain",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Pemikiran waham/delusi",
-        "Curiga pada orang lain",
-        "Halusinasi",
-        "Berencana bunuh diri",
-        "Disfungsi sistem keluarga",
-        "Kerusakan kognitif",
-        "Disorientasi atau konfusi",
-        "Kerusakan kontrol impuls",
-        "Persepsi pada lingkungan tidak akurat",
-        "Alam perasaan depresi",
-        "Riwayat kekerasan pada hewan",
-        "Kelainan neurologis",
-        "Lingkungan tidak teratur",
-        "Penganiayaan atau pengabaian anak",
-        "Riwayat atau ancaman kekerasan terhadap diri sendiri atau orang lain atau destruksi properti orang lain",
-        "Impulsif",
-        "Ilusi"
-      ],
       "expected_outcomes": {
         "code": "L.09076",
         "name": "Verbalisasi ancaman kepada orang lain menurunVerbalisasi umpatan menurunSuara keras menurunBicara ketus menurun",
@@ -1823,12 +1785,12 @@
             ],
             "terapeutik": [
               "Pertahankan lingkungan bebas dari bahaya secara rutin",
-              "Latih cara mengungkapkan perasaan secara asertif",
-              "Latih mengurangi kemarahan secara verbal dan nonverbal (mis: relaksasi, bercerita)"
+              "Libatkan keluarga dalam perawatan"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam perawatan",
-              "Anjurkan pengunjung dan keluarga untuk mendukung keselamatan pasien"
+              "Anjurkan pengunjung dan keluarga untuk mendukung keselamatan pasien",
+              "Latih cara mengungkapkan perasaan secara asertif",
+              "Latih mengurangi kemarahan secara verbal dan nonverbal (mis: relaksasi, bercerita)"
             ]
           }
         },
@@ -1839,14 +1801,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -1857,56 +1824,49 @@
               "Damping saat berduka (mis: penyakit kronis, kecacatan)",
               "Perkenalkan dengan orang atau kelompok yang berhasil mengalami pengalaman sama",
               "Dukung penggunaan mekanisme pertahanan yang tepat",
-              "Kurangi rangsangan lingkungan yang mengancam",
-              "Latih penggunaan Teknik relaksasi",
-              "Latih keterampilan sosial, sesuai kebutuhan",
-              "Latih mengembangkan penilaian obyektif"
+              "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
               "Anjurkan keluarga terlibat",
               "Anjurkan membuat tujuan yang lebih spesifik",
-              "Ajarkan cara memecahkan masalah secara konstruktif"
+              "Ajarkan cara memecahkan masalah secara konstruktif",
+              "Latih penggunaan Teknik relaksasi",
+              "Latih keterampilan sosial, sesuai kebutuhan",
+              "Latih mengembangkan penilaian obyektif"
             ]
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perilaku-kekerasan/",
+      "risk_factors": [
+        "Pemikiran waham/delusi",
+        "Curiga pada orang lain",
+        "Halusinasi",
+        "Berencana bunuh diri",
+        "Disfungsi sistem keluarga",
+        "Kerusakan kognitif",
+        "Disorientasi atau konfusi",
+        "Kerusakan kontrol impuls",
+        "Persepsi pada lingkungan tidak akurat",
+        "Alam perasaan depresi",
+        "Riwayat kekerasan pada hewan",
+        "Kelainan neurologis",
+        "Lingkungan tidak teratur",
+        "Penganiayaan atau pengabaian anak",
+        "Riwayat atau ancaman kekerasan terhadap diri sendiri atau orang lain atau destruksi properti orang lain",
+        "Impulsif",
+        "Ilusi"
+      ]
     },
     "D.0147": {
       "code": "D.0147",
       "name": "Risiko Perlambatan Pemulihan Pascabedah",
       "definition": "Berisiko mengalami pemanjangan jumlah hari pascabedah untuk memulai dan melakukan aktivitas sehari-hari.",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Skor klasifikasi status fisik American Society of Anesthesiologists (ASA) ≥ 3",
-        "Hiperglikemia",
-        "Edema pada lokasi pembedahan",
-        "Prosedur pembedahan ekstensif (luas)",
-        "Usia ekstrem",
-        "Riwayat perlambatan penyembuhan luka",
-        "Gangguan mobilitas",
-        "Malnutrisi",
-        "Obesitas",
-        "Infeksi luka perioperatif",
-        "Mual/muntah persisten",
-        "Respon emosional pascaoperasi",
-        "Pemanjangan proses operasi",
-        "Gangguan psikologis pascaoperasi",
-        "Kontaminasi bedah",
-        "Trauma pada luka operasi",
-        "Efek agen farmakologis"
-      ],
       "expected_outcomes": {
         "code": "L.14129",
         "name": "Kenyamanan meningkatWaktu penyembuhan menurunArea luka operasi membaik",
@@ -1929,10 +1889,10 @@
             ],
             "terapeutik": [
               "Fasilitasi aktivitas mobilisasi dengan alat bantu (mis: pagar tempat tidur)",
-              "Fasilitasi melakukan pergerakan, jika perlu"
+              "Fasilitasi melakukan pergerakan, jika perlu",
+              "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan"
             ],
             "edukasi": [
-              "Libatkan keluarga untuk membantu pasien dalam meningkatkan pergerakan",
               "Jelaskan tujuan dan prosedur mobilisasi",
               "Anjurkan melakukan mobilisasi dini",
               "Ajarkan mobilisasi sederhana yang harus dilakukan (mis: duduk di tempat tidur, duduk di sisi tempat tidur, pindah dari tempat tidur ke kursi)"
@@ -1970,14 +1930,14 @@
             "terapeutik": [
               "Persiapkan materi dan media seperti jenis-jenis nutrisi, tabel makanan penukar, cara mengelola, cara menakar makanan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
-              "Berikan kesempatan untuk bertanya",
-              "Demonstrasikan cara membersihkan mulut",
-              "Demonstrasikan cara mengatur posisi saat makan"
+              "Berikan kesempatan untuk bertanya"
             ],
             "edukasi": [
               "Jelaskan kepada pasien dan keluarga alergi makanan, makanan yang harus di hindari, kebutuhan jumlah kalori, jenis makanan yang dibutuhkan pasien",
               "Ajarkan cara melaksanakan diet sesuai program (mis: makanan tinggi protein, rendah garam, rendah kalori)",
               "Jelaskan hal-hal yang dilakukan sebelum memberikan makan (mis: perawatan mulut, penggunaan gigi palsu, obat-obat yang harus diberikan sebelum makan)",
+              "Demonstrasikan cara membersihkan mulut",
+              "Demonstrasikan cara mengatur posisi saat makan",
               "Ajarkan pasien/keluarga memonitor asupan kalori dan makanan (mis: menggunakan buku harian)",
               "Ajarkan pasien dan keluarga memantau kondisi kekurangan nutrisi",
               "Anjurkan mendemonstrasikan cara memberi makan, menghitung kalori, menyiapkan makanan sesuai program diet"
@@ -2049,30 +2009,33 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-perlambatan-pemulihan-pascabedah/",
+      "risk_factors": [
+        "Skor klasifikasi status fisik American Society of Anesthesiologists (ASA) ≥ 3",
+        "Hiperglikemia",
+        "Edema pada lokasi pembedahan",
+        "Prosedur pembedahan ekstensif (luas)",
+        "Usia ekstrem",
+        "Riwayat perlambatan penyembuhan luka",
+        "Gangguan mobilitas",
+        "Malnutrisi",
+        "Obesitas",
+        "Infeksi luka perioperatif",
+        "Mual/muntah persisten",
+        "Respon emosional pascaoperasi",
+        "Pemanjangan proses operasi",
+        "Gangguan psikologis pascaoperasi",
+        "Kontaminasi bedah",
+        "Trauma pada luka operasi",
+        "Efek agen farmakologis"
+      ]
     },
     "D.0148": {
       "code": "D.0148",
       "name": "Risiko Termoregulasi Tidak Efektif",
       "definition": "berisiko mengalami kegagalan mempertahankan suhu tubuh dalam rentang normal",
-      "signs_and_symptoms": {
-        "subjective": [],
-        "objective": []
-      },
-      "related_factors": [
-        "Cedera otak akut",
-        "Dehidrasi",
-        "Pakaian yang tidak sesuai untuk suhu lingkungan",
-        "Peningkatan area permukaan tubuh terhadap rasio berat badan",
-        "Kebutuhan oksigen meningkat",
-        "Perubahan laju metabolisme",
-        "Proses penyakit (mis: infeksi)",
-        "Suhu lingkungan ekstrem",
-        "Suplai lemak subkutan tidak memadai",
-        "Proses penuaan",
-        "Berat badan ekstrem",
-        "Efek agen farmakologis (mis: sedasi)"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Menggigil menurunSuhu tubuh membaikSuhu kulit membaik",
@@ -2132,36 +2095,35 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Risiko",
+      "source_url": "https://perawat.org/risiko-termoregulasi-tidak-efektif/",
+      "risk_factors": [
+        "Cedera otak akut",
+        "Dehidrasi",
+        "Pakaian yang tidak sesuai untuk suhu lingkungan",
+        "Peningkatan area permukaan tubuh terhadap rasio berat badan",
+        "Kebutuhan oksigen meningkat",
+        "Perubahan laju metabolisme",
+        "Proses penyakit (mis: infeksi)",
+        "Suhu lingkungan ekstrem",
+        "Suplai lemak subkutan tidak memadai",
+        "Proses penuaan",
+        "Berat badan ekstrem",
+        "Efek agen farmakologis (mis: sedasi)"
+      ]
     },
     "D.0149": {
       "code": "D.0149",
       "name": "Termoregulasi Tidak Efektif",
       "definition": "kegagalan mempertahankan suhu tubuh dalam rentang normal",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Kulit dingin/hangat",
           "Mengigil",
           "Suhu tubuh fluktuatif"
         ]
       },
-      "related_factors": [
-        "Stimulasi pusat termoregulasi hipotalamus",
-        "Fluktuasi suhu lingkungan",
-        "Proses penyakit (mis: infeksi)",
-        "Proses penuaan",
-        "Dehidrasi",
-        "Ketidaksesuaian pakaian untuk suhu lingkungan",
-        "Peningkatan kebutuhan oksigen",
-        "Perubahan laju metabolisme",
-        "Suhu lingkungan ekstrem",
-        "Ketidakadekuatan suplai lemak subkutan",
-        "Berat badan ekstrem",
-        "Efek agen farmakologis (mis: sedasi)"
-      ],
       "expected_outcomes": {
         "code": "L.14134",
         "name": "Termoregulasi membaik",
@@ -2196,12 +2158,12 @@
               "Hindari meletakkan bayi di dekat jendela terbuka atau di area aliran pendingin ruangan atau kipas angin",
               "Gunakan matras penghangat, selimut hangat, dan penghangat ruangan untuk menaikkan suhu tubuh, jika perlu",
               "Gunakan Kasur pendingin, water circulating blankets, ice pack, atau gel pad dan intravascular cooling cathetherization untuk menurunkan suhu tubuh",
-              "Sesuaikan suhu lingkungan dengan kebutuhan pasien",
-              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
+              "Sesuaikan suhu lingkungan dengan kebutuhan pasien"
             ],
             "edukasi": [
               "Jelaskan cara pencegahan heat exhaustion dan heat stroke",
-              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin"
+              "Jelaskan cara pencegahan hipotermi karena terpapar udara dingin",
+              "Demonstrasikan Teknik perawatan metode kanguru (PMK) untuk bayi BBLR"
             ],
             "kolaborasi": [
               "Kolaborasi pemberian antipiretik, jika perlu"
@@ -2209,7 +2171,23 @@
           }
         }
       ],
-      "category": "Keamanan dan Proteksi"
+      "category": "Keamanan dan Proteksi",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/termoregulasi-tidak-efektif/",
+      "related_factors": [
+        "Stimulasi pusat termoregulasi hipotalamus",
+        "Fluktuasi suhu lingkungan",
+        "Proses penyakit (mis: infeksi)",
+        "Proses penuaan",
+        "Dehidrasi",
+        "Ketidaksesuaian pakaian untuk suhu lingkungan",
+        "Peningkatan kebutuhan oksigen",
+        "Perubahan laju metabolisme",
+        "Suhu lingkungan ekstrem",
+        "Ketidakadekuatan suplai lemak subkutan",
+        "Berat badan ekstrem",
+        "Efek agen farmakologis (mis: sedasi)"
+      ]
     }
   }
 }

@@ -7,24 +7,11 @@
       "name": "Defisit Kesehatan komunitas",
       "definition": "Terdapatnya masalah Kesehatan atau faktor risiko yang dapat mengganggu kesejahteraan pada suatu kelompok",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Terjadi masalah Kesehatan yang dialami komunitas",
           "Terdapat faktor risiko fisiologis dan/atau psikologis yang menyebabkan anggota komunitas menjalani perawatan"
         ]
       },
-      "related_factors": [
-        "Hambatan akses ke pemberi pelayanan Kesehatan",
-        "Keterbatasan sumber daya",
-        "Program tidak memiliki anggaran yang cukup",
-        "Proram tidak atau kurang didukung komunitas",
-        "Komunitas kurang puas dengan program yang dijalankan",
-        "Program tidak memiliki rencana evaluasi yang optimal",
-        "Program tidak memiliki data hasil yang memadai",
-        "Program tidak mengatasi seluruh masalah kesehatan komunitas"
-      ],
       "expected_outcomes": {
         "code": "L.12109",
         "name": "Status kesehatan komunitas meningkat",
@@ -103,7 +90,19 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/defisit-kesehatan-komunitas/",
+      "related_factors": [
+        "Hambatan akses ke pemberi pelayanan Kesehatan",
+        "Keterbatasan sumber daya",
+        "Program tidak memiliki anggaran yang cukup",
+        "Proram tidak atau kurang didukung komunitas",
+        "Komunitas kurang puas dengan program yang dijalankan",
+        "Program tidak memiliki rencana evaluasi yang optimal",
+        "Program tidak memiliki data hasil yang memadai",
+        "Program tidak mengatasi seluruh masalah kesehatan komunitas"
+      ]
     },
     "D.0111": {
       "code": "D.0111",
@@ -118,15 +117,6 @@
           "Menunjukkan persepsi yang keliru terhadap masalah"
         ]
       },
-      "related_factors": [
-        "Keterbatasan kognitif",
-        "Gangguan fungsi kognitif",
-        "Kekeliruan mengikuti anjuran",
-        "Kurang terpapar informasi",
-        "Kurang minat dalam belajar",
-        "Kurang mampu mengingat",
-        "Ketidaktahuan menemukan sumber informasi"
-      ],
       "expected_outcomes": {
         "code": "L.12111",
         "name": "Tingkat pengetahuan meningkat",
@@ -162,7 +152,18 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/defisit-pengetahuan/",
+      "related_factors": [
+        "Keterbatasan kognitif",
+        "Gangguan fungsi kognitif",
+        "Kekeliruan mengikuti anjuran",
+        "Kurang terpapar informasi",
+        "Kurang minat dalam belajar",
+        "Kurang mampu mengingat",
+        "Ketidaktahuan menemukan sumber informasi"
+      ]
     },
     "D.0112": {
       "code": "D.0112",
@@ -176,7 +177,6 @@
           "Pilihan hidup sehari-hari tepat untuk memenuhi tujuan program kesehatan"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.12104",
         "name": "Manajemen Kesehatan meningkat",
@@ -198,21 +198,23 @@
             ],
             "terapeutik": [
               "Fasilitasi memutuskan bagaimana masalah akan diselesaikan",
-              "Fasilitasi memutuskan siapa yang akan dilibatkan dalam  menyelesaikan masalah",
+              "Fasilitasi memutuskan siapa yang akan dilibatkan dalam menyelesaikan masalah",
               "Gunakan contoh kasus untuk meningkatkan keterampilan menyelesaikan masalah",
               "Fasilitasi mengidentifikasi sumber daya yang tersedia",
               "Fasilitasi menyesuaikan diri dengan perubahan peran",
               "Jadwalkan kunjungan pada setiap tahap perkembangan atau sesuai kebutuhan",
               "Jadwalkan tindak lanjut untuk memantau atau memberi dukungan",
               "Berikan nomor kontak yang dapat dihubungi, jika perlu",
-              "Berikan referensi baik cetak ataupun elektronik (mis: materi pendidikan, pamflet)",
-              "Latih Teknik koping yang dibutuhkan untuk mengatasi perkembangan atau krisis situasional",
-              "Rujuk ke Lembaga pelayanan masyarakat, jika perlu"
+              "Libatkan keluarga dan pihak terkait, jika perlu",
+              "Berikan referensi baik cetak ataupun elektronik (mis: materi pendidikan, pamflet)"
             ],
             "edukasi": [
-              "Libatkan keluarga dan pihak terkait, jika perlu",
               "Jelaskan perkembangan dan perilaku normal",
-              "Informasikan harapan yang realistis terkait perilaku pasien"
+              "Informasikan harapan yang realistis terkait perilaku pasien",
+              "Latih Teknik koping yang dibutuhkan untuk mengatasi perkembangan atau krisis situasional"
+            ],
+            "kolaborasi": [
+              "Rujuk ke Lembaga pelayanan masyarakat, jika perlu"
             ]
           }
         },
@@ -262,6 +264,7 @@
               "Identifikasi harapan untuk mengendalikan perilaku"
             ],
             "terapeutik": [
+              "Diskusikan tanggung jawab terhadap perilaku",
               "Jadwalkan kegiatan terstruktur",
               "Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas",
               "Tingkatkan aktivitas fisik sesuai kemampuan",
@@ -276,7 +279,6 @@
               "Hindari berdebat atau menawar batas perilaku yang telah ditetapkan"
             ],
             "edukasi": [
-              "Diskusikan tanggung jawab terhadap perilaku",
               "Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif"
             ]
           }
@@ -294,17 +296,17 @@
               "Tetapkan skala pencapaian tujuan, jika perlu",
               "Fasilitasi memecah tujuan kompleks menjadi langkah kecil yang mudah dilakukan",
               "Berikan batasan pada peran perawat dan pasien secara jelas",
+              "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
+              "Diskusikan pengembangan rencana untuk memenuhi tujuan",
               "Prioritaskan aktivitas yang dapat membantu pencapaian tujuan",
               "fasilitasi dalam mengidentifikasi hasil yang diharapkan untuk setiap tujuan",
               "Tetapkan batas waktu yang realistis",
+              "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
               "Tetapkan evaluasi secara periodik untuk menilai kemajuan sesuai tujuan",
               "HItung skor pencapaian tujuan",
               "Modifikasi rencana jika tujuan tidak tercapai"
             ],
             "edukasi": [
-              "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
-              "Diskusikan pengembangan rencana untuk memenuhi tujuan",
-              "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
               "Anjurkan mengenal masalah yang dialami",
               "Anjurkan mengembangkan harapan realistis",
               "Anjurkan mengidentifikasi kekuatan dan kemampuan sendiri",
@@ -314,7 +316,9 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-manajemen-kesehatan/"
     },
     "D.0113": {
       "code": "D.0113",
@@ -330,7 +334,6 @@
           "Perilaku sesuai dengan pengetahuan"
         ]
       },
-      "related_factors": [],
       "expected_outcomes": {
         "code": "L.12111",
         "name": "Tingkat pengetahuan meningkat",
@@ -376,21 +379,23 @@
             ],
             "terapeutik": [
               "Lakukan penguatan potensi pasien dan keluarga untuk menerima informasi",
+              "Libatkan pengambil keputusan dalam keluarga untuk menerima informasi",
               "Fasilitasi mengenali kondisi tubuh yang membutuhkan layanan keperawatan",
               "Dahulukan menyampaikan informasi baik (positif) sebelum menyampaikan informasi kurang baik (negatif) terkait kondisi pasien",
               "Berikan nomor kontak yang dapat dihubungi jika pasien membutuhkan bantuan",
               "Catat identitas dan nomor kontak pasien untuk mengingatkan atau follow up kondisi pasien",
-              "Fasilitasi akses pelayanan pada saat dibutuhkan",
-              "Berikan informasi berupa alur, leaflet, atau gambar untuk memudahkan pasien mendapatkan informasi Kesehatan"
+              "Fasilitasi akses pelayanan pada saat dibutuhkan"
             ],
             "edukasi": [
-              "Libatkan pengambil keputusan dalam keluarga untuk menerima informasi",
+              "Berikan informasi berupa alur, leaflet, atau gambar untuk memudahkan pasien mendapatkan informasi Kesehatan",
               "Anjurkan keluarga mendampingi pasien selama fase akut, progresif, atau terminal, jika memungkinkan"
             ]
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Promosi Kesehatan",
+      "source_url": "https://perawat.org/kesiapan-peningkatan-pengetahuan/"
     },
     "D.0114": {
       "code": "D.0114",
@@ -406,16 +411,6 @@
           "Perilaku tidak menjalankan anjuran"
         ]
       },
-      "related_factors": [
-        "Disabilitas (mis: penurunan daya ingat, defisit sensorik/motorik)",
-        "Efek samping program perawatan/pengobatan",
-        "Beban pembiayaan program perawatan/pengobatan",
-        "Lingkungan tidak terapeutik",
-        "Program terapi kompleks dan/atau lama",
-        "Hambatan mengakses pelayanan Kesehatan (mis: gangguan mobilisasi, masalah transportasi, ketiadaan orang merawat anak di rumah, cuaca tidak menentu)",
-        "Program terapi tidak ditanggung asuransi",
-        "Ketidakadekuatan pemahaman (sekunder akibat defisit kognitif, kecemasan, gangguan penglihatan/pendengaran, kelelahan, kurang motivasi)"
-      ],
       "expected_outcomes": {
         "code": "L.12110",
         "name": "Tingkat kepatuhan meningkat",
@@ -437,15 +432,15 @@
             "terapeutik": [
               "Buat komitmen menjalani program pengobatan dengan baik",
               "Buat jadwal pendampingan keluarga untuk bergantian menemani pasien selama menjalani program pengobatan, jika perlu",
-              "Dokumentasikan aktivitas selama menjalani program pengobatan"
+              "Dokumentasikan aktivitas selama menjalani program pengobatan",
+              "Diskusikan hal-hal yang dapat mendukung atau menghambat berjalannya program pengobatan",
+              "Libatkan keluarga untuk mendukung program pengobatan yang dijalani"
             ],
             "edukasi": [
-              "Diskusikan hal-hal yang dapat mendukung atau menghambat berjalannya program pengobatan",
-              "Libatkan keluarga untuk mendukung program pengobatan yang dijalani",
               "Informasikan program pengobatan yang harus dijalani",
               "Informasikan manfaat yang akan diperoleh jika teratur menjalani program pengobatan",
               "Anjurkan keluarga untuk mendampingi dan merawat pasien selama menjalani program pengobatan",
-              "Anjurkan pasien dan keluarga melakukan konsultasi ke pelayanan  Kesehatan terdekat, jika perlu"
+              "Anjurkan pasien dan keluarga melakukan konsultasi ke pelayanan Kesehatan terdekat, jika perlu"
             ]
           }
         },
@@ -478,14 +473,13 @@
               "Identifikasi respons yang ditunjukkan berbagai situasi"
             ],
             "terapeutik": [
-              "Ungkapkan penyangkalan tentang kenyataan",
-              "Motivasi dalam meningkatkan kemampuan belajar",
-              "Latih kemampuan positif diri yang dimiliki"
-            ],
-            "edukasi": [
               "Diskusikan nilai-nilai yang berkontribusi terhadap konsep diri",
               "Diskusikan tentang pikiran, perilaku, atau respons terhadap kondisi",
               "Diskusikan dampak penyakit pada konsep diri",
+              "Ungkapkan penyangkalan tentang kenyataan",
+              "Motivasi dalam meningkatkan kemampuan belajar"
+            ],
+            "edukasi": [
               "Anjurkan mengenali pikiran dan perasaan tentang diri",
               "Anjurkan menyadari bahwa setiap orang unik",
               "Anjurkan mengungkapkan perasaan (mis: marah atau depresi)",
@@ -495,7 +489,8 @@
               "Anjurkan mengidentifikasi situasi yang memicu kecemasan",
               "Anjurkan mengevaluasi Kembali persepsi negatif tentang diri",
               "Anjurkan dalam mengekspresikan diri dengan kelompok sebaya",
-              "Ajarkan cara membuat prioritas hidup"
+              "Ajarkan cara membuat prioritas hidup",
+              "Latih kemampuan positif diri yang dimiliki"
             ]
           }
         },
@@ -506,14 +501,19 @@
             "observasi": [
               "Identifikasi kegiatan jangka pendek dan Panjang sesuai tujuan",
               "Identifikasi kemampuan yang dimiliki",
-              "Identifikasi  sumber daya yang tersedia untuk memenuhi tujuan",
+              "Identifikasi sumber daya yang tersedia untuk memenuhi tujuan",
               "Identifikasi pemahaman proses penyakit",
               "Identifikasi dampak situasi terhadap peran dan hubungan",
               "Identifikasi metode penyelesaian masalah",
               "Identifikasi kebutuhan dan keinginan terhadap dukungan sosial"
             ],
             "terapeutik": [
+              "Diskusikan perubahan peran yang dialami",
               "Gunakan pendekatan yang tenang dan meyakinkan",
+              "Diskusikan alasan mengkritik diri sendiri",
+              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
+              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
+              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Fasilitasi dalam memperoleh informasi yang dibutuhkan",
               "Berikan pilihan realistis mengenai aspek-aspek tertentu dalam perawatan",
               "Motivasi untuk menentukan harapan yang realistis",
@@ -527,11 +527,6 @@
               "Kurangi rangsangan lingkungan yang mengancam"
             ],
             "edukasi": [
-              "Diskusikan perubahan peran yang dialami",
-              "Diskusikan alasan mengkritik diri sendiri",
-              "Diskusikan untuk mengklarifikasi kesalahpahaman dan mengevaluasi perilaku sendiri",
-              "Diskusikan konsekuensi tidak menggunakan rasa bersalah dan rasa malu",
-              "Diskusikan risiko yang menimbulkan bahaya pada diri sendiri",
               "Anjurkan menjalin hubungan yang memiliki kepentingan dan tujuan sama",
               "Anjurkan penggunaan sumber spiritual, jika perlu",
               "Anjurkan mengungkapkan perasaan dan persepsi",
@@ -541,7 +536,19 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/ketidakpatuhan/",
+      "related_factors": [
+        "Disabilitas (mis: penurunan daya ingat, defisit sensorik/motorik)",
+        "Efek samping program perawatan/pengobatan",
+        "Beban pembiayaan program perawatan/pengobatan",
+        "Lingkungan tidak terapeutik",
+        "Program terapi kompleks dan/atau lama",
+        "Hambatan mengakses pelayanan Kesehatan (mis: gangguan mobilisasi, masalah transportasi, ketiadaan orang merawat anak di rumah, cuaca tidak menentu)",
+        "Program terapi tidak ditanggung asuransi",
+        "Ketidakadekuatan pemahaman (sekunder akibat defisit kognitif, kecemasan, gangguan penglihatan/pendengaran, kelelahan, kurang motivasi)"
+      ]
     },
     "D.0115": {
       "code": "D.0115",
@@ -557,14 +564,6 @@
           "Aktivitas keluarga untuk mengatasi masalah Kesehatan tidak tepat"
         ]
       },
-      "related_factors": [
-        "Kompleksitas sistem pelayanan Kesehatan",
-        "Kompleksitas program perawatan/pengobatan",
-        "Konflik pengambilan keputusan",
-        "Kesulitan ekonomi",
-        "Banyak tuntutan",
-        "Konflik keluarga"
-      ],
       "expected_outcomes": {
         "code": "L.12105",
         "name": "Manajemen kesehatan keluarga meningkat",
@@ -588,6 +587,7 @@
             "terapeutik": [
               "Dengarkan masalah, perasaan, dan pertanyaan keluarga",
               "Terima nilai-nilai keluarga dengan cara yang tidak menghakimi",
+              "Diskusikan rencana medis dan perawatan",
               "Fasilitasi pengungkapan perasaan antara pasien dan keluarga atau antar anggota keluarga",
               "Fasilitasi pengambilan keputusan dalam merencanakan perawatan jangka Panjang, jika perlu",
               "Fasilitasi anggota keluarga dalam mengidentifikasi dan menyelesaikan konflik nilai",
@@ -596,13 +596,14 @@
               "Fasilitasi memperoleh pengetahuan, keterampilan, dan peralatan yang diperlukan untuk mempertahankan keputusan perawatan pasien",
               "Bersikap sebagai pengganti keluarga untuk menenangkan pasien dan/atau jika keluarga tidak dapat memberikan perawatan",
               "Hargai dan dukung mekanisme koping adaptif yang digunakan",
-              "Berikan kesempatan berkunjung bagi anggota keluarga",
-              "Rujuk untuk terapi keluarga, jika perlu"
+              "Berikan kesempatan berkunjung bagi anggota keluarga"
             ],
             "edukasi": [
-              "Diskusikan rencana medis dan perawatan",
               "Informasikan kemajuan pasien secara berkala",
               "Informasikan fasilitas perawatan Kesehatan yang tersedia"
+            ],
+            "kolaborasi": [
+              "Rujuk untuk terapi keluarga, jika perlu"
             ]
           }
         },
@@ -639,10 +640,10 @@
               "Ciptakan suasana rumah yang sehat dan mendukung perkembangan kepribadian anggota keluarga",
               "Fasilitasi keluarga mendiskusikan masalah Kesehatan yang sedang dialami",
               "Pertahankan hubungan timbal balik antara keluarga dan fasilitas Kesehatan",
+              "Libatkan keluarga dalam mengambil keputusan untuk melakukan Tindakan yang tepat",
               "Berikan perawatan kepada anggota keluarga yang sakit"
             ],
             "edukasi": [
-              "Libatkan keluarga dalam mengambil keputusan untuk melakukan Tindakan yang tepat",
               "Anjurkan anggota keluarga dalam memanfaatkan sumber-sumber yang ada dalam masyarakat"
             ]
           }
@@ -670,7 +671,17 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/manajemen-kesehatan-keluarga-tidak-efektif/",
+      "related_factors": [
+        "Kompleksitas sistem pelayanan Kesehatan",
+        "Kompleksitas program perawatan/pengobatan",
+        "Konflik pengambilan keputusan",
+        "Kesulitan ekonomi",
+        "Banyak tuntutan",
+        "Konflik keluarga"
+      ]
     },
     "D.0116": {
       "code": "D.0116",
@@ -686,18 +697,6 @@
           "Aktivitas hidup sehari-hari tidak efektif untuk memenuhi tujuan kesehatan"
         ]
       },
-      "related_factors": [
-        "Kompleksitas sistem pelayanan Kesehatan",
-        "Kompleksitas program perawatan/pengobatan",
-        "Konflik pengambilan keputusan",
-        "Kurang terpapar informasi",
-        "Kesulitan ekonomi",
-        "Tuntutan berlebih",
-        "Konflik keluarga",
-        "Ketidakefektifan pola perawatan Kesehatan keluarga",
-        "Ketidakcukupan petunjuk untuk bertindak",
-        "Kekurangan dukungan sosial"
-      ],
       "expected_outcomes": {
         "code": "L.12104",
         "name": "Manajemen kesehatan meningkat",
@@ -718,17 +717,17 @@
             ],
             "terapeutik": [
               "Fasilitasi mengklarifikasi nilai dan harapan yang membantu membuat pilihan",
+              "Diskusikan kelebihan dan kekurangan dari setiap solusi",
               "Fasilitasi melihat situasi secara realistic",
               "Motivasi mengungkapkan tujuan perawatan yang diharapkan",
               "Fasilitasi pengambilan keputusan secara kolaboratif",
               "Hormati hak pasien untuk menerima atau menolak informasi",
               "Fasilitasi menjelaskan keputusan kepada orang lain, jika perlu",
-              "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya",
-              "Berikan informasi yang diminta pasien"
+              "Fasilitasi hubungan antara pasien, keluarga, dan tenaga Kesehatan lainnya"
             ],
             "edukasi": [
-              "Diskusikan kelebihan dan kekurangan dari setiap solusi",
-              "Jelaskan alternatif solusi secara jelas"
+              "Jelaskan alternatif solusi secara jelas",
+              "Berikan informasi yang diminta pasien"
             ],
             "kolaborasi": [
               "Kolaborasi dengan tenaga Kesehatan lain dalam memfasilitasi pengambilan keputusan"
@@ -784,11 +783,11 @@
             ],
             "terapeutik": [
               "Ciptakan hubungan terapeutik pasien dengan keluarga dalam perawatan",
+              "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
               "Motivasi keluarga mengembangkan aspek positif rencana perawatan",
               "Fasilitasi keluarga membuat keputusan perawatan"
             ],
             "edukasi": [
-              "Diskusikan cara perawatan di rumah (mis: kelompok, perawatan di rumah, atau rumah singgah)",
               "Jelaskan kondisi pasien kepada keluarga",
               "Informasikan tingkat ketergantungan pasien kepada keluarga",
               "Informasikan harapan pasien kepada keluarga",
@@ -798,33 +797,33 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/manajemen-kesehatan-tidak-efektif/",
+      "related_factors": [
+        "Kompleksitas sistem pelayanan Kesehatan",
+        "Kompleksitas program perawatan/pengobatan",
+        "Konflik pengambilan keputusan",
+        "Kurang terpapar informasi",
+        "Kesulitan ekonomi",
+        "Tuntutan berlebih",
+        "Konflik keluarga",
+        "Ketidakefektifan pola perawatan Kesehatan keluarga",
+        "Ketidakcukupan petunjuk untuk bertindak",
+        "Kekurangan dukungan sosial"
+      ]
     },
     "D.0117": {
       "code": "D.0117",
       "name": "Pemeliharaan Kesehatan Tidak Efektif",
       "definition": "Ketidakmampuan mengidentifikasi, mengelola, dan/atau menemukan bantuan untuk mempertahankan kesehatan",
       "signs_and_symptoms": {
-        "subjective": [
-          "Tidak tersedia"
-        ],
         "objective": [
           "Kurang menunjukkan perilaku adaptif terhadap perubahan lingkungan",
           "Kurang menunjukkan pemahaman tentang perilaku sehat",
           "Tidak mampu menjalankan perilaku sehat"
         ]
       },
-      "related_factors": [
-        "Hambatan kognitif",
-        "Ketidaktuntasan proses berduka",
-        "Ketidakadekuatan keterampilan berkomunikasi",
-        "Kurangnya keterampilan motoric halus/kasar",
-        "Ketidakmampuan membuat penilaian yang tepat",
-        "Ketidakmampuan mengatasi masalah (individu atau keluarga)",
-        "Ketidakcukupan sumber daya (mis: keuangan, fasilitas)",
-        "Gangguan persepsi",
-        "Tidak terpenuhinya tugas perkembangan"
-      ],
       "expected_outcomes": {
         "code": "L.12106",
         "name": "Pemeliharaan kesehatan meningkat",
@@ -844,7 +843,7 @@
               "Identifikasi faktor-faktor yang dapat meningkatkan dan menurunkan motivasi perilaku hidup bersih dan sehat"
             ],
             "terapeutik": [
-              "Sediakan materi dan media Pendidikan  Kesehatan",
+              "Sediakan materi dan media Pendidikan Kesehatan",
               "Jadwalkan Pendidikan Kesehatan sesuai kesepakatan",
               "Berikan kesempatan untuk bertanya"
             ],
@@ -868,18 +867,18 @@
             "terapeutik": [
               "Ciptakan lingkungan yang terbuka untuk membuat kontrak perilaku",
               "Fasilitasi pembuatan kontrak tertulis",
-              "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
-              "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
-              "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu"
-            ],
-            "edukasi": [
               "Diskusikan perilaku Kesehatan yang ingin diubah",
               "Diskusikan tujuan positif jangka pendek dan jangka Panjang yang realistis dan dapat dicapai",
               "Diskusikan pengembangan rencana perilaku positif",
               "Diskusikan cara mengamati perilaku (mis: tabel kemajuan perilaku)",
               "Diskusikan penghargaan yang diinginkan Ketika tujuan tercapai, jika perlu",
               "Diskusikan konsekuensi atau sanksi tidak memenuhi kontrak",
-              "Libatkan keluarga dalam proses kontrak, jika perlu",
+              "Tetapkan batas waktu yang dibutuhkan untuk pelaksanaan Tindakan yang realistis",
+              "Fasilitasi meninjau ulang kontrak dan tujuan, jika perlu",
+              "Pastikan kontrak ditandatangani oleh semua pihak yang terlibat, jika perlu",
+              "Libatkan keluarga dalam proses kontrak, jika perlu"
+            ],
+            "edukasi": [
               "Anjurkan menuliskan tujuan sendiri, jika perlu"
             ]
           }
@@ -897,17 +896,17 @@
               "Tetapkan skala pencapaian tujuan, jika perlu",
               "Fasilitasi memecah tujuan kompleks menjadi langkah kecil yang mudah dilakukan",
               "Berikan batasan pada peran perawat dan pasien secara jelas",
+              "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
+              "Diskusikan pengembangan rencana untuk memenuhi tujuan",
               "Prioritaskan aktivitas yang dapat membantu pencapaian tujuan",
               "fasilitasi dalam mengidentifikasi hasil yang diharapkan untuk setiap tujuan",
               "Tetapkan batas waktu yang realistis",
+              "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
               "Tetapkan evaluasi secara periodik untuk menilai kemajuan sesuai tujuan",
               "HItung skor pencapaian tujuan",
               "Modifikasi rencana jika tujuan tidak tercapai"
             ],
             "edukasi": [
-              "Diskusikan sumber daya yang ada untuk memenuhi tujuan",
-              "Diskusikan pengembangan rencana untuk memenuhi tujuan",
-              "Diskusikan indikator pengukuran untuk setiap tujuan (mis: perilaku)",
               "Anjurkan mengenal masalah yang dialami",
               "Anjurkan mengembangkan harapan realistis",
               "Anjurkan mengidentifikasi kekuatan dan kemampuan sendiri",
@@ -942,7 +941,20 @@
           }
         }
       ],
-      "category": "Penyuluhan dan Pembelajaran"
+      "category": "Penyuluhan dan Pembelajaran",
+      "type": "Aktual",
+      "source_url": "https://perawat.org/pemeliharaan-kesehatan-tidak-efektif/",
+      "related_factors": [
+        "Hambatan kognitif",
+        "Ketidaktuntasan proses berduka",
+        "Ketidakadekuatan keterampilan berkomunikasi",
+        "Kurangnya keterampilan motoric halus/kasar",
+        "Ketidakmampuan membuat penilaian yang tepat",
+        "Ketidakmampuan mengatasi masalah (individu atau keluarga)",
+        "Ketidakcukupan sumber daya (mis: keuangan, fasilitas)",
+        "Gangguan persepsi",
+        "Tidak terpenuhinya tugas perkembangan"
+      ]
     }
   }
 }
